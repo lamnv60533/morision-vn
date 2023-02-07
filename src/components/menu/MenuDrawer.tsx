@@ -1,0 +1,165 @@
+import {
+  Box,
+  Button,
+  Drawer,
+  DrawerBody,
+  DrawerCloseButton,
+  DrawerContent,
+  DrawerHeader,
+  DrawerOverlay,
+  Image,
+  Input,
+  Link,
+  useDisclosure,
+  VStack,
+} from "@chakra-ui/react";
+import MenuCollapse from "components/menu/MenuCollapse";
+import React from "react";
+import { MdOutlineMenu } from "react-icons/md";
+
+const MenuDrawer = () => {
+  const { isOpen, onOpen, onClose } = useDisclosure();
+  const btnRef = React.useRef(null);
+  return (
+    <Box display={{ base: "flex", md: "none !important" }}>
+      <Button
+        fontWeight="bold"
+        padding="0 1.5rem"
+        fontSize="1.4rem"
+        _hover={{
+          color: "#f68e13",
+        }}
+        display="flex"
+        bg="transparent"
+        _active={{}}
+        onClick={onOpen}
+      >
+        <MdOutlineMenu size={"2.5rem"} />
+      </Button>
+      <Drawer
+        isOpen={isOpen}
+        placement="right"
+        onClose={onClose}
+        finalFocusRef={btnRef}
+        variant="base"
+      >
+        <DrawerOverlay />
+        <DrawerContent minWidth={"30rem"}>
+          <DrawerCloseButton />
+          <DrawerHeader>
+            <Image h="4.5rem" src="/img/logo-tax-1.png"></Image>
+          </DrawerHeader>
+
+          <DrawerBody>
+            <Input
+              w="21rem"
+              h="3.8rem"
+              placeholder="Search..."
+              fontSize={"1.6rem"}
+              mb="1rem"
+            />
+            <VStack alignItems={"flex-start"}>
+              <Link variant={"linkDrawer"} href="#">
+                Home
+              </Link>
+
+              <MenuCollapse
+                title="Pages"
+                items={[
+                  { title: "About us" },
+                  { title: "Services" },
+                  { title: "Our Projects" },
+                  { title: "Our Pricing" },
+                  { title: "Portforlio" },
+                  { title: "Gallery" },
+                ]}
+              />
+              <Link variant={"linkDrawer"} href="#">
+                Blog
+              </Link>
+              <MenuCollapse
+                title="User"
+                items={[{ title: "Login" }, { title: "Registration" }]}
+              />
+              <MenuCollapse
+                title="Futures"
+                listProps={{
+                  divider: undefined,
+                }}
+                items={[
+                  {
+                    title: "Core Future",
+                    items: [
+                      { title: "Modern Design" },
+                      { title: "Responsive Layout" },
+                      { title: "Layout Builder" },
+                    ],
+                  },
+                  {
+                    title: "Layout Builder",
+                    items: [
+                      { title: "Advanced Layout Manager" },
+                      { title: "Mega Menu Generator" },
+                      { title: "Easy Drag & Drop" },
+                    ],
+                  },
+                  {
+                    title: "Easy Customization",
+                    items: [
+                      { title: "Advanced Typography Options" },
+                      { title: "Custom 404 Page and Offline Page" },
+                      { title: "Custom CSS/JS Code fields" },
+                    ],
+                  },
+                  {
+                    title: "Powerful Features",
+                    items: [
+                      { title: "Font Awesome" },
+                      { title: "Bootstrap 4" },
+                      { title: "Off-Canvas Menu" },
+                    ],
+                  },
+                  {
+                    title: "Latest Articles",
+                    items: [
+                      {
+                        title:
+                          "Peter Thiel would likely make $5 billion IRA withdrawal in 2022 under House bill",
+                      },
+                      {
+                        title:
+                          "SpaceX’s Inspiration4 crew speaks from orbit, with return slated for Saturday",
+                      },
+                    ],
+                  },
+                  {
+                    title: "MegaMenu Options",
+                    items: [
+                      {
+                        title: "Styling Menus",
+                      },
+                      {
+                        title: "Menu Animation",
+                      },
+                      {
+                        title: "Drag & Drop Menu Builder",
+                      },
+                      {
+                        title: "Styling Options",
+                      },
+                    ],
+                  },
+                ]}
+              />
+              <Link variant={"linkDrawer"} href="#">
+                Contact
+              </Link>
+            </VStack>
+          </DrawerBody>
+        </DrawerContent>
+      </Drawer>
+    </Box>
+  );
+};
+
+export default MenuDrawer;

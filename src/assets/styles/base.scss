@@ -1,0 +1,39 @@
+//This css remove focus
+*:focus {
+  box-shadow: none !important;
+  outline: none;
+}
+
+*[data-focus] {
+  box-shadow: none !important;
+  outline: none;
+}
+.disable-dbl-tap-zoom {
+  touch-action: manipulation;
+}
+
+html {
+  font-size: 7px;
+  overflow: hidden;
+  @media screen and (min-width: 280px) {
+    font-size: 7.5px;
+  }
+  @media screen and (min-width: 320px) {
+    font-size: 8.5px;
+  }
+  @media screen and (min-width: 375px) {
+    font-size: 10px;
+  }
+}
+
+.mask-image {
+  -webkit-mask-image: url("../../../public/img/mask.png");
+  -webkit-mask-size: contain;
+  -webkit-mask-position: custom;
+  -webkit-mask-position-x: 0%;
+  -webkit-mask-position-y: 2%;
+  -webkit-mask-repeat: no-repeat;
+  width: 80%;
+  vertical-align: middle;
+  display: inline-block;
+}
