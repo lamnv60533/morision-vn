@@ -364,7 +364,7 @@ const Home = () => {
           </Stack>
         </Box>
         {/* WHY CHOOSE US */}
-        <Box pt="9rem" w={{ base: "100%", md: "85%" }}>
+        <Box py="9rem" w={{ base: "100%", md: "85%" }}>
           <Stack
             direction={{ md: "row", base: "column" }}
             spacing={"1rem"}
