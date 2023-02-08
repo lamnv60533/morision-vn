@@ -31,7 +31,7 @@ const SocialWraper: React.FC<CenterProps> = ({ children }) => {
 const Footer = () => {
   return (
     <Flex
-      w={"100"}
+      w={"100%"}
       position={"relative"}
       margin="0 auto"
       justifyContent={"center"}
@@ -131,7 +131,8 @@ const Footer = () => {
                 spacing="2rem"
               >
                 <Flex alignItems={"center"}>
-                  <FaClock />9 AM - 5 PM , Monday - Saturday
+                  <FaClock />{" "}
+                  <Text ml="0.5rem">9 AM - 5 PM , Monday - Saturday</Text>
                 </Flex>
                 <Text>
                   Lorem ipsum dolor sit amet, consecte adipiscing elit, sed do

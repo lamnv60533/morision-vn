@@ -12,7 +12,7 @@ import {
 import MenuListItem from "components/menu/MenuList";
 import FeatureMenu from "components/menu/FeatureMenu";
 import MenuDrawer from "components/menu/MenuDrawer";
-import { FaConnectdevelop } from "react-icons/fa";
+import { FaConnectdevelop, FaRegUser } from "react-icons/fa";
 
 const Header = ({ isFixed }: { isFixed?: boolean }) => {
   return (
@@ -84,7 +84,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
           <MenuListItem
             name={
               <HStack alignItems="center">
-                <FaConnectdevelop />
+                <FaRegUser />
                 <Text>USER</Text> <ChevronDownIcon />
               </HStack>
             }
