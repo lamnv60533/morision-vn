@@ -46,10 +46,8 @@ const Footer = () => {
             title="Information"
             content={
               <>
-                <Text mb="1.6rem">
-                  Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do
-                  eiusmod tempor incididunt ut labore et dolore
-                </Text>
+                <Text mb="1.6rem">Email: info@hqco.com.vn</Text>
+                <Text mb="1.6rem">Telephone: 028.3826.8276</Text>
                 <HStack>
                   <SocialWraper>
                     <FaFacebookF size={"1.5rem"} />
@@ -67,33 +65,7 @@ const Footer = () => {
               </>
             }
           />
-          <CellFooter
-            title="Quick Links"
-            content={
-              <VStack
-                alignSelf={"flex-start"}
-                textAlign="left"
-                alignItems={"flex-start"}
-                spacing="2rem"
-              >
-                <Link variant={"footerLink"} href="#">
-                  About Us
-                </Link>
-                <Link variant={"footerLink"} href="#">
-                  Services
-                </Link>
-                <Link variant={"footerLink"} href="#">
-                  Projects
-                </Link>
-                <Link variant={"footerLink"} href="#">
-                  Pricing
-                </Link>
-                <Link variant={"footerLink"} href="#">
-                  Contact Us
-                </Link>
-              </VStack>
-            }
-          />
+
           <CellFooter
             title="Our Services"
             content={
@@ -104,19 +76,22 @@ const Footer = () => {
                 spacing="2rem"
               >
                 <Link variant={"footerLink"} href="#">
-                  Individual Tax
+                  Financial
                 </Link>
                 <Link variant={"footerLink"} href="#">
-                  Business Tax
+                  Auditing
                 </Link>
                 <Link variant={"footerLink"} href="#">
                   Accounting
                 </Link>
                 <Link variant={"footerLink"} href="#">
-                  Insurance Tax
+                  Taxation
                 </Link>
                 <Link variant={"footerLink"} href="#">
-                  Finance Secure
+                  Management
+                </Link>
+                <Link variant={"footerLink"} href="#">
+                  Business
                 </Link>
               </VStack>
             }
@@ -135,8 +110,8 @@ const Footer = () => {
                   <Text ml="0.5rem">9 AM - 5 PM , Monday - Saturday</Text>
                 </Flex>
                 <Text>
-                  Lorem ipsum dolor sit amet, consecte adipiscing elit, sed do
-                  eiusmod
+                  Adrress: 3/F, Win Home Building 39-41 Le Thach, District 4, Ho
+                  Chi Minh City, Vietnam
                 </Text>
                 <Button variant={"btnContact"} _hover={{}}>
                   MAKE APPOINTMENT
