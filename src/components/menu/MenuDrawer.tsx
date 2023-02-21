@@ -58,7 +58,7 @@ const MenuDrawer = () => {
               fontSize={"1.6rem"}
               mb="1rem"
             />
-            <VStack alignItems={"flex-start"}>
+            {/* <VStack alignItems={"flex-start"}>
               <Link variant={"linkDrawer"} href="#">
                 Home
               </Link>
@@ -154,7 +154,7 @@ const MenuDrawer = () => {
               <Link variant={"linkDrawer"} href="#">
                 Contact
               </Link>
-            </VStack>
+            </VStack> */}
           </DrawerBody>
         </DrawerContent>
       </Drawer>

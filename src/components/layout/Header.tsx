@@ -36,7 +36,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
         <Box>
           <Image h="4.5rem" src="/img/logo-tax-1.png"></Image>
         </Box>
-        <HStack px="1.5rem" display={{ base: "none", md: "flex" }}>
+        {/* <HStack px="1.5rem" display={{ base: "none", md: "flex" }}>
           <Link variant={"overlay"} href="#">
             HOME
           </Link>
@@ -103,7 +103,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
 
           <FeatureMenu />
           <Button variant={"btnContact"}>CONTACT</Button>
-        </HStack>
+        </HStack> */}
         <MenuDrawer />
       </Flex>
     </Flex>
