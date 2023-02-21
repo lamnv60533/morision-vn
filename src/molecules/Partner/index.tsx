@@ -7,12 +7,12 @@ const Partner = ({ src, ...rest }: { src: string } & ImageProps) => {
         src={src}
         zIndex={1}
         w="50%"
-        filter={
-          "brightness( 200% ) contrast( 80% ) saturate( 0% ) blur( 0px ) hue-rotate( 0deg )"
-        }
-        _hover={{
-          filter: "unset",
-        }}
+        // filter={
+        //   "brightness( 200% ) contrast( 80% ) saturate( 0% ) blur( 0px ) hue-rotate( 0deg )"
+        // }
+        // _hover={{
+        //   filter: "unset",
+        // }}
       />
     </Center>
   );

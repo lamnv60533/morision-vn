@@ -306,16 +306,47 @@ const Home = () => {
         </Box>
 
         {/* Partner */}
-        <Box w={{ base: "100%", md: "85%" }} py="9rem">
+        <Box w={{ base: "100%", md: "85%" }} pt="4rem" pb="2rem">
+          <Stack
+            direction={{ md: "row", base: "column" }}
+            spacing={"1rem"}
+            justifyContent="left"
+            alignItems={"left"}
+          >
+            <Box w={{ md: "47%", base: "100%" }}>
+              <Text
+                fontSize={"1.3rem"}
+                fontWeight="bold"
+                color="rgb(246, 142, 19)"
+              >
+                REFERENCES
+              </Text>
+              <Text fontSize={"3.8rem"} fontWeight="bold" color="#122c6c">
+                Our Client
+              </Text>
+            </Box>
+          </Stack>
           <Stack
             direction={{ md: "row", base: "column" }}
             justifyContent="space-between"
           >
-            <Partner src="/img/partner-1.png" />
-            <Partner src="/img/partner-2.png" />
-            <Partner src="/img/partner-3.png" />
-            <Partner src="/img/partner-4.png" />
-            <Partner src="/img/partner-5.png" />
+            <Partner src="https://2.bp.blogspot.com/-Qpa0dc6pCWY/WvLacYACSsI/AAAAAAAADBk/7x6lAeLnp2Mi2J923WDIYjllpy2JTZaDgCPcBGAYYCw/s320/11.jpg" />
+            <Partner src="https://3.bp.blogspot.com/-SCFUD6FK3r0/WvLajOzU2nI/AAAAAAAADBY/EZ1RGwTVlaUS00oUFgvAxbLDAbN1NhwSwCPcBGAYYCw/s320/21.jpg" />
+            <Partner src="https://2.bp.blogspot.com/-6LzvmAzk3ow/WvLakprZDwI/AAAAAAAADBk/Pt46gZF5y0EEJPDNqYviVoU6Ir5WlxWFgCPcBGAYYCw/s320/22.jpg" />
+            <Partner src="https://1.bp.blogspot.com/-ImE9puF3XE0/XNJ60gNeC_I/AAAAAAAADWU/yLmqegbUubsk-zyYh5fyxMLu5P4KDucZACLcBGAs/s320/Logo%2BYan%2BNews.png" />
+            <Partner src="https://1.bp.blogspot.com/--DOmx2NIwFg/WvwIO2a4jcI/AAAAAAAADC0/rzUTMvUMsR0AgpHINCPYlxT-ql5DAA08wCLcBGAs/s320/45.jpg" />
+          </Stack>
+        </Box>
+        <Box w={{ base: "100%", md: "85%" }} py="0rem">
+          <Stack
+            direction={{ md: "row", base: "column" }}
+            justifyContent="space-between"
+          >
+            <Partner src="https://4.bp.blogspot.com/-NcoXRRwIYRw/WvwGVgUJsyI/AAAAAAAADCY/eCNmhk7piL0LPTnDhl38ShLJMR4lx0YUgCLcBGAs/s320/42.jpg" />
+            <Partner src="https://4.bp.blogspot.com/-bJ7cgRB7Sk0/WvLalApCwTI/AAAAAAAADBM/iGBTRJO9Hawg8oGX6-uFR_9ZH8sBF79GgCPcBGAYYCw/s320/24.jpg" />
+            <Partner src="https://4.bp.blogspot.com/-akPXNRq5nBs/WvLawFC6Q4I/AAAAAAAADBk/Cb0vx13bG0QexGjbUdJbUfESln6pzp2HACPcBGAYYCw/s320/9.jpg" />
+            <Partner src="https://4.bp.blogspot.com/-8Cb8b8aNDZA/WvwFpEMZbBI/AAAAAAAADCQ/ue-Jl1Kv7ec_htS4D__M5D9EZCeJ0X9KQCLcBGAs/s320/41.jpg" />
+            <Partner src="https://4.bp.blogspot.com/-48lp4m7gU5o/WvwEJhQOuDI/AAAAAAAADB8/Lkx9G6K7zn0sFN_jduav2rIOUVgCKW3_wCLcBGAs/s320/39.jpg" />
           </Stack>
         </Box>
         {/* Client */}
