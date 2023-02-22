@@ -9,11 +9,8 @@ import {
   DrawerOverlay,
   Image,
   Input,
-  Link,
   useDisclosure,
-  VStack,
 } from "@chakra-ui/react";
-import MenuCollapse from "components/menu/MenuCollapse";
 import React from "react";
 import { MdOutlineMenu } from "react-icons/md";
 

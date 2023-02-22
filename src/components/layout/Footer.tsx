@@ -41,7 +41,7 @@ const Footer = () => {
       bg="#05103F"
     >
       <Box color="white" py="5rem" w={{ base: "100%", md: "85%" }}>
-        <Stack w="100%" direction={{ base: "column", md: "row" }}>
+        <Stack w="100%" direction={{ base: "column", md: "row" }} spacing="0">
           <CellFooter
             title="Information"
             content={
@@ -64,6 +64,7 @@ const Footer = () => {
                 </HStack>
               </>
             }
+            w={{ base: "100%", md: "30%" }}
           />
 
           <CellFooter
@@ -95,6 +96,7 @@ const Footer = () => {
                 </Link>
               </VStack>
             }
+            w={{ base: "100%", md: "30%" }}
           />
           <CellFooter
             title="Work Hours"
@@ -118,6 +120,7 @@ const Footer = () => {
                 </Button>
               </VStack>
             }
+            w={{ base: "100%", md: "40%" }}
           />
         </Stack>
       </Box>

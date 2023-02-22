@@ -11,7 +11,6 @@ import {
   VStack,
 } from "@chakra-ui/react";
 import BlogCard from "molecules/BlogCard";
-import CardPrincing from "molecules/CardPricing";
 import CardService from "molecules/CardService";
 import CardSummary from "molecules/CardSummary";
 import CaseStudies from "molecules/CaseStudies";
@@ -108,14 +107,14 @@ const Home = () => {
           >
             <CardService
               title="FINANCIAL ADVISORY SERVICES"
-              icon={<FaAccusoft color="rgb(246, 142, 19)" size={"4.5rem"} />}
+              icon={<FaAccusoft size={"4.5rem"} />}
               description="Planning financial budget, implementing and monitoring the financial activities;
               Recurrently analyzing the financial status to verify any strength and weakness;
               Researching and raising the capital from investors."
             />
             <CardService
               title="TAXATION SERVICES"
-              icon={<FaChartBar color="white" size={"4.5rem"} />}
+              icon={<FaChartBar size={"4.5rem"} />} //
               description="Assist in preparations and documentations on transfer pricing reports required by the local authorities;
 
               Advice on the direct and indirect tax implications for current and proposed transactions;
@@ -129,13 +128,10 @@ const Home = () => {
               Liaison with and representations to tax authorities;
               
               Provision of tax and compliance requirements."
-              bgImage={"linear-gradient(180deg, #fd7e14 0%, #fb3f3f 100%)"}
-              color="white"
-              titleProps={{ color: "white" }}
             />
             <CardService
               title="Highly Dedicated Worker"
-              icon={<FaHandshake color="rgb(246, 142, 19)" size={"4.5rem"} />}
+              icon={<FaHandshake size={"4.5rem"} />}
               description="Design and implementation of accounting system to meet the Company’s management requirements, specific international requirements of overseas holding company and in accordance with Vietnamese Accounting System and Standards;
 
               Compilation of monthly/quarterly or annually financial statements;
@@ -151,7 +147,7 @@ const Home = () => {
           >
             <CardService
               title="PAYROLL SERVICES"
-              icon={<FaAccusoft color="rgb(246, 142, 19)" size={"4.5rem"} />}
+              icon={<FaAccusoft size={"4.5rem"} />}
               description="Prepare and submit initial declaration to the Social Insurance Department;
 
               Prepare and calculate monthly payroll for the Company’s staff;
@@ -162,19 +158,16 @@ const Home = () => {
             />
             <CardService
               title="BUSINESS START UP SERVICES"
-              icon={<FaChartBar color="white" size={"4.5rem"} />}
+              icon={<FaChartBar size={"4.5rem"} />}
               description="Assisting in deciding the framework through which you have to start-up your business;
 
               Assisting in registration of Limited Liability Companies or Joint Stock Companies;
               
               Assist in registration of Partnership firms."
-              bgImage={"linear-gradient(180deg, #fd7e14 0%, #fb3f3f 100%)"}
-              color="white"
-              titleProps={{ color: "white" }}
             />
             <CardService
               title="DUE DILIGENCE"
-              icon={<FaHandshake color="rgb(246, 142, 19)" size={"4.5rem"} />}
+              icon={<FaHandshake size={"4.5rem"} />}
               description="Special comprehensive or limited review of financial and tax requirements of the Investor, in order to serve the process of investment, acquisition and merger of enterprises;
 
               Financial due diligence including analyzing internal control procedures for accounting and financial reporting systems to provide investors with a certain degree of confidence in the financial reports of the business."
@@ -188,7 +181,7 @@ const Home = () => {
           >
             <CardService
               title="AUDIT SERVICE"
-              icon={<FaAccusoft color="rgb(246, 142, 19)" size={"4.5rem"} />}
+              icon={<FaAccusoft size={"4.5rem"} />}
               description="Statutory and group financial statement audits;
 
               Review engagements and special purpose audits;
@@ -202,18 +195,11 @@ const Home = () => {
 
             <CardService
               title="RISK ADVISORY SERVICES"
-              icon={<FaChartBar color="white" size={"4.5rem"} />}
+              icon={<FaChartBar size={"4.5rem"} />}
               description="Internal audit advisory services on identifying better management practices and implementing effective controls and compliance processes;
               "
-              bgImage={"linear-gradient(180deg, #fd7e14 0%, #fb3f3f 100%)"}
-              color="white"
-              titleProps={{ color: "white" }}
             />
-            <CardService
-              title=""
-              icon={<FaAccusoft color="rgb(246, 142, 19)" size={"4.5rem"} />}
-              description=""
-            />
+            <Box w="100%" p="5rem 3rem" />
           </Stack>
         </Box>
 
@@ -462,6 +448,7 @@ const Home = () => {
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
+              _hover={{}}
             />
             <CardService
               title="Auditing "
@@ -473,6 +460,7 @@ const Home = () => {
               bgImage={"linear-gradient(180deg, #fd7e14 0%, #fb3f3f 100%)"}
               color="white"
               titleProps={{ color: "white", minH: "unset" }}
+              _hover={{}}
             />
             <CardService
               title="Accounting"
@@ -482,6 +470,7 @@ const Home = () => {
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
+              _hover={{}}
             />
           </Stack>
 
@@ -499,6 +488,7 @@ const Home = () => {
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
+              _hover={{}}
             />
             <CardService
               title="Management"
@@ -508,6 +498,7 @@ const Home = () => {
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
               titleProps={{ minH: "unset" }}
+              _hover={{}}
             />
             <CardService
               title="Business"
@@ -517,6 +508,7 @@ const Home = () => {
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
+              _hover={{}}
             />
           </Stack>
         </Box>

@@ -23,10 +23,10 @@ const UserComment = ({
       spacing={"3rem"}
     >
       <Text fontSize={"2.2rem"}>{message}</Text>
-      <HStack w="50%">
+      <HStack>
         <Avatar size="2xl" src={`${imgSrc}`} />
-        <VStack alignItems={"flex-start"} flex={1}>
-          <Text fontSize={"1.8rem"} fontWeight="bold">
+        <VStack alignItems={"flex-starts"} flex={1}>
+          <Text fontSize={"1.8rem"} fontWeight="bold" whiteSpace={"nowrap"}>
             {name}
           </Text>
           <Text fontSize={"1.5rem"}>{position}</Text>
