@@ -27,7 +27,7 @@ const CardService = ({
     <Flex
       w="100%"
       borderRadius={"2rem"}
-      p={{ base: "2rem 3rem", md: "5rem 3rem" }}
+      p={{ base: "2rem 3rem", md: "3rem" }}
       boxShadow={"0px 3px 13px 0px rgb(0 0 0 / 26%)"}
       bg="white"
       zIndex={1}
@@ -43,16 +43,11 @@ const CardService = ({
       {...rest}
     >
       <VStack
-        spacing={{ md: "2rem", base: "1rem" }}
+        spacing={{ md: "1rem", base: "1rem" }}
         justifyContent="flex-start"
         w="100%"
       >
-        <VStack
-          spacing={"2rem"}
-          justifyContent="center"
-          minH={{ md: "12.5rem", base: "10rem" }}
-          alignItems={"center"}
-        >
+        <VStack spacing={"2rem"} justifyContent="center" alignItems={"center"}>
           <Box
             className="icon-color"
             color="rgb(246, 142, 19)"
@@ -63,7 +58,7 @@ const CardService = ({
             {icon}
           </Box>
           <Text
-            minH={"6rem"}
+            minH={{ md: "6rem", base: "unset" }}
             fontSize={"2rem"}
             color="#0a1b65"
             fontWeight={"bold"}
