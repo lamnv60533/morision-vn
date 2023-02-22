@@ -12,7 +12,7 @@ import {
 import MenuListItem from "components/menu/MenuList";
 import FeatureMenu from "components/menu/FeatureMenu";
 import MenuDrawer from "components/menu/MenuDrawer";
-import { FaConnectdevelop, FaRegUser } from "react-icons/fa";
+import { FaRegUser } from "react-icons/fa";
 
 const Header = ({ isFixed }: { isFixed?: boolean }) => {
   return (

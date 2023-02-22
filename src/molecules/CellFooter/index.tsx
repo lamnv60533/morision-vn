@@ -1,15 +1,16 @@
-import { Flex, Text } from "@chakra-ui/react";
+import { Flex, StackProps, Text } from "@chakra-ui/react";
 import React from "react";
 
 const CellFooter = ({
   title,
   content,
+  ...rest
 }: {
   title: string;
   content: React.ReactNode;
-}) => {
+} & StackProps) => {
   return (
-    <Flex flexDirection={"column"} w={{ base: "100%", md: "25%" }}>
+    <Flex flexDirection={"column"} w={{ base: "100%", md: "33.33%" }} {...rest}>
       <Text
         as="h3"
         _before={{
