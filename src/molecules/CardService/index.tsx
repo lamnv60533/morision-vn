@@ -20,7 +20,7 @@ const CardService = ({
   title?: string;
   titleProps?: TextProps;
   icon: React.ReactNode;
-  description?: string;
+  description?: string | string[];
   imgWrapper?: BoxProps;
 } & FlexProps) => {
   return (
@@ -45,6 +45,7 @@ const CardService = ({
       <VStack
         spacing={{ md: "2rem", base: "1rem" }}
         justifyContent="flex-start"
+        w="100%"
       >
         <VStack
           spacing={"2rem"}
@@ -72,9 +73,25 @@ const CardService = ({
             {title}
           </Text>
         </VStack>
-        <Text fontSize={"1.6rem"} textAlign="center">
-          {description}
-        </Text>
+
+        {typeof description === "string" ? (
+          <Text fontSize={"1.6rem"} lineHeight="2.2rem" textAlign="left">
+            {description}
+          </Text>
+        ) : (
+          <VStack
+            w="100%"
+            fontSize={"1.6rem"}
+            spacing="1.5rem"
+            alignItems="flex-start"
+          >
+            {description?.map((el) => (
+              <Text lineHeight={"2.2rem"} key={el}>
+                {el}
+              </Text>
+            ))}
+          </VStack>
+        )}
       </VStack>
     </Flex>
   );

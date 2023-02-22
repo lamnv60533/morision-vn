@@ -113,35 +113,33 @@ const Home = () => {
             <CardService
               title="FINANCIAL ADVISORY SERVICES"
               icon={<FaAccusoft size={"4.5rem"} />}
-              description="Planning financial budget, implementing and monitoring the financial activities;
-              Recurrently analyzing the financial status to verify any strength and weakness;
-              Researching and raising the capital from investors."
+              description={[
+                "Planning financial budget, implementing and monitoring the financial activities;",
+                " Recurrently analyzing the financial status to verify any strength and weakness;",
+                "Researching and raising the capital from investors.",
+              ]}
             />
             <CardService
               title="TAXATION SERVICES"
               icon={<FaChartBar size={"4.5rem"} />} //
-              description="Assist in preparations and documentations on transfer pricing reports required by the local authorities;
-
-              Advice on the direct and indirect tax implications for current and proposed transactions;
-              
-              Value added tax, corporate income tax and personal income tax planning, computation and filing;
-              
-              Plan for tax minimization as well as tax effective business structuring;
-              
-              Preparation and lodging of submissions by industry;
-              
-              Liaison with and representations to tax authorities;
-              
-              Provision of tax and compliance requirements."
+              description={[
+                "Assist in preparations and documentations on transfer pricing reports required by the local authorities;",
+                "Advice on the direct and indirect tax implications for current and proposed transactions;",
+                "Value added tax, corporate income tax and personal income tax planning, computation and filing;",
+                "Plan for tax minimization as well as tax effective business structuring;",
+                "Preparation and lodging of submissions by industry;",
+                "Liaison with and representations to tax authorities;",
+                "Provision of tax and compliance requirements.",
+              ]}
             />
             <CardService
               title="Highly Dedicated Worker"
               icon={<FaHandshake size={"4.5rem"} />}
-              description="Design and implementation of accounting system to meet the Company’s management requirements, specific international requirements of overseas holding company and in accordance with Vietnamese Accounting System and Standards;
-
-              Compilation of monthly/quarterly or annually financial statements;
-              
-              International and Vietnamese accounting advice and assistance."
+              description={[
+                "Design and implementation of accounting system to meet the Company’s management requirements, specific international requirements of overseas holding company and in accordance with Vietnamese Accounting System and Standards;",
+                "Compilation of monthly/quarterly or annually financial statements;",
+                "International and Vietnamese accounting advice and assistance.",
+              ]}
             />
           </Stack>
           <Stack
@@ -153,29 +151,29 @@ const Home = () => {
             <CardService
               title="PAYROLL SERVICES"
               icon={<FaAccusoft size={"4.5rem"} />}
-              description="Prepare and submit initial declaration to the Social Insurance Department;
-
-              Prepare and calculate monthly payroll for the Company’s staff;
-              
-              Prepare monthly social insurance and health insurance declaration and advise you on the obligation to pay to the Social Insurance Department;
-              
-              Other legal matters on the labor of the Company."
+              description={[
+                "Prepare and submit initial declaration to the Social Insurance Department;",
+                "Prepare and calculate monthly payroll for the Company’s staff;",
+                "Prepare monthly social insurance and health insurance declaration and advise you on the obligation to pay to the Social Insurance Department;",
+                "Other legal matters on the labor of the Company.",
+              ]}
             />
             <CardService
               title="BUSINESS START UP SERVICES"
               icon={<FaChartBar size={"4.5rem"} />}
-              description="Assisting in deciding the framework through which you have to start-up your business;
-
-              Assisting in registration of Limited Liability Companies or Joint Stock Companies;
-              
-              Assist in registration of Partnership firms."
+              description={[
+                "Assisting in deciding the framework through which you have to start-up your business;",
+                "Assisting in registration of Limited Liability Companies or Joint Stock Companies;",
+                "Assist in registration of Partnership firms.",
+              ]}
             />
             <CardService
               title="DUE DILIGENCE"
               icon={<FaHandshake size={"4.5rem"} />}
-              description="Special comprehensive or limited review of financial and tax requirements of the Investor, in order to serve the process of investment, acquisition and merger of enterprises;
-
-              Financial due diligence including analyzing internal control procedures for accounting and financial reporting systems to provide investors with a certain degree of confidence in the financial reports of the business."
+              description={[
+                "Special comprehensive or limited review of financial and tax requirements of the Investor, in order to serve the process of investment, acquisition and merger of enterprises;",
+                "Financial due diligence including analyzing internal control procedures for accounting and financial reporting systems to provide investors with a certain degree of confidence in the financial reports of the business.",
+              ]}
             />
           </Stack>
           <Stack
@@ -187,22 +185,21 @@ const Home = () => {
             <CardService
               title="AUDIT SERVICE"
               icon={<FaAccusoft size={"4.5rem"} />}
-              description="Statutory and group financial statement audits;
-
-              Review engagements and special purpose audits;
-              
-              Diagnostic studies;
-              
-              Internal audit;
-              
-              Construction audits."
+              description={[
+                "Statutory and group financial statement audits;",
+                "Review engagements and special purpose audits;",
+                "Diagnostic studies;",
+                "Internal audit;",
+                "Construction audits.",
+              ]}
             />
 
             <CardService
               title="RISK ADVISORY SERVICES"
               icon={<FaChartBar size={"4.5rem"} />}
-              description="Internal audit advisory services on identifying better management practices and implementing effective controls and compliance processes;
-              "
+              description={[
+                "Internal audit advisory services on identifying better management practices and implementing effective controls and compliance processes;",
+              ]}
             />
             <Box w="100%" p={{ md: "5rem 3rem", base: 0 }} />
           </Stack>
