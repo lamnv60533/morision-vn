@@ -40,8 +40,17 @@ const Footer = () => {
       boxShadow={"0 0 4px 0 rgb(0 0 0 / 10%)"}
       bg="#05103F"
     >
-      <Box color="white" py="5rem" w={{ base: "100%", md: "85%" }}>
-        <Stack w="100%" direction={{ base: "column", md: "row" }} spacing="0">
+      <Box
+        color="white"
+        py="5rem"
+        w={{ base: "100%", md: "85%" }}
+        px={{ base: "2rem", md: 0 }}
+      >
+        <Stack
+          w="100%"
+          direction={{ base: "column", md: "row" }}
+          spacing={{ base: "2rem", md: 0 }}
+        >
           <CellFooter
             title="Information"
             content={
