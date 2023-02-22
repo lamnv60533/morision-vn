@@ -49,7 +49,7 @@ const CardService = ({
         <VStack
           spacing={"2rem"}
           justifyContent="center"
-          maxH={{ md: "12.5rem", base: "10rem" }}
+          minH={{ md: "12.5rem", base: "10rem" }}
           alignItems={"center"}
         >
           <Box

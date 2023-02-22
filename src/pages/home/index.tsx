@@ -449,7 +449,7 @@ const Home = () => {
               _hover={{}}
             />
             <CardService
-              title="Auditing "
+              title="Auditing"
               icon={<Image src="/img/brand.png" maxW="100%" />}
               imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
