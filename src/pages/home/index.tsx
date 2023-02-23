@@ -37,16 +37,21 @@ const Home = () => {
         py="10rem"
         w={{ base: "100%", md: "85%" }}
         position={"relative"}
+        px={{ base: "2rem", md: "0" }}
       >
         <Stack direction={{ md: "row", base: "column" }} spacing={"1rem"}>
           <VStack alignItems={"flex-start"} spacing="2rem" color="white">
             <Text fontSize={"2rem"} fontWeight="bold" color="rgb(246, 142, 19)">
               WE'RE FINANCIAL ADVISORY SERVICES
             </Text>
-            <Text fontSize={"7rem"} lineHeight="6.5rem" fontWeight="bold">
+            <Text
+              fontSize={{ base: "5rem", md: "7rem" }}
+              lineHeight="6.5rem"
+              fontWeight="bold"
+            >
               H&Q Advisory Limited
             </Text>
-            <Text fontSize={"2rem"}>
+            <Text fontSize={{ base: "1.3rem", md: "2rem" }}>
               H&Q Advisory Limited was founded by a number of rich experienced
               business advisors on finance, auditing and accounting, taxation
               and management; providing accounting, business, financial, tax
@@ -83,7 +88,7 @@ const Home = () => {
       </Box>
 
       <Flex
-        w={"100"}
+        w={"100%"}
         minH="50rem"
         position={"relative"}
         bg="#fff"
@@ -97,7 +102,7 @@ const Home = () => {
           h="fit-content"
           mt="-6rem"
           bg="transparent"
-          px={{ base: "5rem", md: 0 }}
+          px={{ base: "2rem", md: 0 }}
         >
           <Stack
             direction={{ base: "column", md: "row" }}
@@ -108,35 +113,33 @@ const Home = () => {
             <CardService
               title="FINANCIAL ADVISORY SERVICES"
               icon={<FaAccusoft size={"4.5rem"} />}
-              description="Planning financial budget, implementing and monitoring the financial activities;
-              Recurrently analyzing the financial status to verify any strength and weakness;
-              Researching and raising the capital from investors."
+              description={[
+                "Planning financial budget, implementing and monitoring the financial activities;",
+                " Recurrently analyzing the financial status to verify any strength and weakness;",
+                "Researching and raising the capital from investors.",
+              ]}
             />
             <CardService
               title="TAXATION SERVICES"
               icon={<FaChartBar size={"4.5rem"} />} //
-              description="Assist in preparations and documentations on transfer pricing reports required by the local authorities;
-
-              Advice on the direct and indirect tax implications for current and proposed transactions;
-              
-              Value added tax, corporate income tax and personal income tax planning, computation and filing;
-              
-              Plan for tax minimization as well as tax effective business structuring;
-              
-              Preparation and lodging of submissions by industry;
-              
-              Liaison with and representations to tax authorities;
-              
-              Provision of tax and compliance requirements."
+              description={[
+                "Assist in preparations and documentations on transfer pricing reports required by the local authorities;",
+                "Advice on the direct and indirect tax implications for current and proposed transactions;",
+                "Value added tax, corporate income tax and personal income tax planning, computation and filing;",
+                "Plan for tax minimization as well as tax effective business structuring;",
+                "Preparation and lodging of submissions by industry;",
+                "Liaison with and representations to tax authorities;",
+                "Provision of tax and compliance requirements.",
+              ]}
             />
             <CardService
               title="Highly Dedicated Worker"
               icon={<FaHandshake size={"4.5rem"} />}
-              description="Design and implementation of accounting system to meet the Company’s management requirements, specific international requirements of overseas holding company and in accordance with Vietnamese Accounting System and Standards;
-
-              Compilation of monthly/quarterly or annually financial statements;
-              
-              International and Vietnamese accounting advice and assistance."
+              description={[
+                "Design and implementation of accounting system to meet the Company’s management requirements, specific international requirements of overseas holding company and in accordance with Vietnamese Accounting System and Standards;",
+                "Compilation of monthly/quarterly or annually financial statements;",
+                "International and Vietnamese accounting advice and assistance.",
+              ]}
             />
           </Stack>
           <Stack
@@ -148,29 +151,29 @@ const Home = () => {
             <CardService
               title="PAYROLL SERVICES"
               icon={<FaAccusoft size={"4.5rem"} />}
-              description="Prepare and submit initial declaration to the Social Insurance Department;
-
-              Prepare and calculate monthly payroll for the Company’s staff;
-              
-              Prepare monthly social insurance and health insurance declaration and advise you on the obligation to pay to the Social Insurance Department;
-              
-              Other legal matters on the labor of the Company."
+              description={[
+                "Prepare and submit initial declaration to the Social Insurance Department;",
+                "Prepare and calculate monthly payroll for the Company’s staff;",
+                "Prepare monthly social insurance and health insurance declaration and advise you on the obligation to pay to the Social Insurance Department;",
+                "Other legal matters on the labor of the Company.",
+              ]}
             />
             <CardService
               title="BUSINESS START UP SERVICES"
               icon={<FaChartBar size={"4.5rem"} />}
-              description="Assisting in deciding the framework through which you have to start-up your business;
-
-              Assisting in registration of Limited Liability Companies or Joint Stock Companies;
-              
-              Assist in registration of Partnership firms."
+              description={[
+                "Assisting in deciding the framework through which you have to start-up your business;",
+                "Assisting in registration of Limited Liability Companies or Joint Stock Companies;",
+                "Assist in registration of Partnership firms.",
+              ]}
             />
             <CardService
               title="DUE DILIGENCE"
               icon={<FaHandshake size={"4.5rem"} />}
-              description="Special comprehensive or limited review of financial and tax requirements of the Investor, in order to serve the process of investment, acquisition and merger of enterprises;
-
-              Financial due diligence including analyzing internal control procedures for accounting and financial reporting systems to provide investors with a certain degree of confidence in the financial reports of the business."
+              description={[
+                "Special comprehensive or limited review of financial and tax requirements of the Investor, in order to serve the process of investment, acquisition and merger of enterprises;",
+                "Financial due diligence including analyzing internal control procedures for accounting and financial reporting systems to provide investors with a certain degree of confidence in the financial reports of the business.",
+              ]}
             />
           </Stack>
           <Stack
@@ -182,28 +185,27 @@ const Home = () => {
             <CardService
               title="AUDIT SERVICE"
               icon={<FaAccusoft size={"4.5rem"} />}
-              description="Statutory and group financial statement audits;
-
-              Review engagements and special purpose audits;
-              
-              Diagnostic studies;
-              
-              Internal audit;
-              
-              Construction audits."
+              description={[
+                "Statutory and group financial statement audits;",
+                "Review engagements and special purpose audits;",
+                "Diagnostic studies;",
+                "Internal audit;",
+                "Construction audits.",
+              ]}
             />
 
             <CardService
               title="RISK ADVISORY SERVICES"
               icon={<FaChartBar size={"4.5rem"} />}
-              description="Internal audit advisory services on identifying better management practices and implementing effective controls and compliance processes;
-              "
+              description={[
+                "Internal audit advisory services on identifying better management practices and implementing effective controls and compliance processes;",
+              ]}
             />
-            <Box w="100%" p="5rem 3rem" />
+            <Box w="100%" p={{ md: "5rem 3rem", base: 0 }} />
           </Stack>
         </Box>
 
-        <Box pt="9rem" w={{ base: "100%", md: "85%" }}>
+        <Box pt={{ base: "2rem", md: "9rem" }} w={{ base: "100%", md: "85%" }}>
           <Stack
             direction={{ md: "row", base: "column" }}
             spacing={"1rem"}
@@ -221,10 +223,10 @@ const Home = () => {
               >
                 ABOUT US
               </Text>
-              <Text fontSize={"3.8rem"} fontWeight="bold" color="#122c6c">
+              <Text variant={"header"} color="#122c6c">
                 We Have 20+ Years Of Experience In Accounting & Tax Service
               </Text>
-              <Text fontSize={"1.6rem"}>
+              <Text variant={"description"}>
                 We commit to aligning all H&Q’s relevant resources to meet the
                 Company’s needs. The service team understands the industry in
                 which the Company operates and the requirements of being a fast
@@ -241,51 +243,43 @@ const Home = () => {
                 eiusmod tempor incididunt ut labore et dolore magna aliqua
                 Utenimad minim veniam, quis nostrud exercitation dolore magna
               </Text> */}
-              <HStack w="100%" justifyContent={"space-between"}>
-                <HStack w="50%">
-                  <Avatar size="2xl" src="/img/senior-traveler-suluf4p.jpeg" />
-                  <VStack alignItems={"flex-start"}>
-                    <Text fontSize={"1.7rem"} fontWeight="bold" color="#122c6c">
-                      Mr. Nguyen Huy Hoang
-                    </Text>
-                    <Text fontSize={"1.5rem"}>
-                      Partner, MIntA (Australia), CPA
-                    </Text>
-                  </VStack>
-                </HStack>
+              <HStack w="100%">
+                <Avatar size="2xl" src="/img/senior-traveler-suluf4p.jpeg" />
+                <VStack alignItems={"flex-start"}>
+                  <Text fontSize={"1.7rem"} fontWeight="bold" color="#122c6c">
+                    Mr. Nguyen Huy Hoang
+                  </Text>
+                  <Text fontSize={"1.5rem"}>
+                    Partner, MIntA (Australia), CPA
+                  </Text>
+                </VStack>
               </HStack>
-              <HStack w="100%" justifyContent={"space-between"}>
-                <HStack w="50%">
-                  <Avatar size="2xl" src="/img/senior-traveler-suluf4p.jpeg" />
-                  <VStack alignItems={"flex-start"}>
-                    <Text fontSize={"1.7rem"} fontWeight="bold" color="#122c6c">
-                      Mr. Huynh Phat An
-                    </Text>
-                    <Text fontSize={"1.5rem"}>Partner, CPA</Text>
-                  </VStack>
-                </HStack>
+              <HStack w="100%">
+                <Avatar size="2xl" src="/img/senior-traveler-suluf4p.jpeg" />
+                <VStack alignItems={"flex-start"}>
+                  <Text fontSize={"1.7rem"} fontWeight="bold" color="#122c6c">
+                    Mr. Huynh Phat An
+                  </Text>
+                  <Text fontSize={"1.5rem"}>Partner, CPA</Text>
+                </VStack>
               </HStack>
-              <HStack w="100%" justifyContent={"space-between"}>
-                <HStack w="50%">
-                  <Avatar size="2xl" src="/img/senior-traveler-suluf4p.jpeg" />
-                  <VStack alignItems={"flex-start"}>
-                    <Text fontSize={"1.7rem"} fontWeight="bold" color="#122c6c">
-                      Mr. Nguyen Le Hoang Minh
-                    </Text>
-                    <Text fontSize={"1.5rem"}>Partner, MBA</Text>
-                  </VStack>
-                </HStack>
+              <HStack w="100%">
+                <Avatar size="2xl" src="/img/senior-traveler-suluf4p.jpeg" />
+                <VStack alignItems={"flex-start"}>
+                  <Text fontSize={"1.7rem"} fontWeight="bold" color="#122c6c">
+                    Mr. Nguyen Le Hoang Minh
+                  </Text>
+                  <Text fontSize={"1.5rem"}>Partner, MBA</Text>
+                </VStack>
               </HStack>
-              <HStack w="100%" justifyContent={"space-between"}>
-                <HStack w="50%">
-                  <Avatar size="2xl" src="/img/senior-traveler-suluf4p.jpeg" />
-                  <VStack alignItems={"flex-start"}>
-                    <Text fontSize={"1.7rem"} fontWeight="bold" color="#122c6c">
-                      Mr. Dang Tran Hung
-                    </Text>
-                    <Text fontSize={"1.5rem"}>Partner, MBA</Text>
-                  </VStack>
-                </HStack>
+              <HStack w="100%">
+                <Avatar size="2xl" src="/img/senior-traveler-suluf4p.jpeg" />
+                <VStack alignItems={"flex-start"}>
+                  <Text fontSize={"1.7rem"} fontWeight="bold" color="#122c6c">
+                    Mr. Dang Tran Hung
+                  </Text>
+                  <Text fontSize={"1.5rem"}>Partner, MBA</Text>
+                </VStack>
               </HStack>
             </VStack>
           </Stack>
@@ -299,7 +293,7 @@ const Home = () => {
             justifyContent="left"
             alignItems={"left"}
           >
-            <Box w={{ md: "47%", base: "100%" }}>
+            <Box px={{ base: "2rem", md: 0 }}>
               <Text
                 fontSize={"1.3rem"}
                 fontWeight="bold"
@@ -307,7 +301,7 @@ const Home = () => {
               >
                 REFERENCES
               </Text>
-              <Text fontSize={"3.8rem"} fontWeight="bold" color="#122c6c">
+              <Text variant={"header"} fontWeight="bold" color="#122c6c">
                 Our Client
               </Text>
             </Box>
@@ -337,7 +331,7 @@ const Home = () => {
         </Box>
         {/* Client */}
         <Box
-          w={{ base: "100%", md: "85%" }}
+          w={{ base: "90%", md: "85%" }}
           padding="6rem 1rem"
           my="5rem"
           borderRadius={"1.5rem"}
@@ -355,6 +349,7 @@ const Home = () => {
             backgroundSize: "cover",
             opacity: "0.08",
             borderRadius: "1rem",
+            zIndex: "-1",
           }}
         >
           <Stack
@@ -392,7 +387,7 @@ const Home = () => {
           </Stack>
         </Box>
         {/* Services */}
-        <Box pt="9rem" w={{ base: "100%", md: "85%" }}>
+        <Box pt="9rem" w={{ base: "90%", md: "85%" }}>
           <Stack
             direction={{ md: "row", base: "column" }}
             spacing={"1rem"}
@@ -407,7 +402,7 @@ const Home = () => {
               >
                 OUR SERVICES
               </Text>
-              <Text fontSize={"3.8rem"} fontWeight="bold" color="#122c6c">
+              <Text variant={"header"} color="#122c6c">
                 What Service We Offer
               </Text>
             </Box>
@@ -443,7 +438,7 @@ const Home = () => {
             <CardService
               title="Finance"
               icon={<Image src="/img/digital-1.png" maxW="100%" />}
-              imgWrapper={{ w: "15rem", h: "auto" }}
+              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
               titleProps={{ minH: "unset" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
@@ -451,9 +446,9 @@ const Home = () => {
               _hover={{}}
             />
             <CardService
-              title="Auditing "
+              title="Auditing"
               icon={<Image src="/img/brand.png" maxW="100%" />}
-              imgWrapper={{ w: "15rem", h: "auto" }}
+              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
@@ -465,7 +460,7 @@ const Home = () => {
             <CardService
               title="Accounting"
               icon={<Image src="/img/digital-product.png" maxW="100%" />}
-              imgWrapper={{ w: "15rem", h: "auto" }}
+              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
               titleProps={{ minH: "unset" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
@@ -483,7 +478,7 @@ const Home = () => {
             <CardService
               title="Taxation"
               icon={<Image src="/img/ppc.png" maxW="100%" />}
-              imgWrapper={{ w: "15rem", h: "auto" }}
+              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
               titleProps={{ minH: "unset" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
@@ -493,7 +488,7 @@ const Home = () => {
             <CardService
               title="Management"
               icon={<Image src="/img/web.png" maxW="100%" />}
-              imgWrapper={{ w: "15rem", h: "auto" }}
+              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
@@ -503,7 +498,7 @@ const Home = () => {
             <CardService
               title="Business"
               icon={<Image src="/img/content.png" maxW="100%" />}
-              imgWrapper={{ w: "15rem", h: "auto" }}
+              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
               titleProps={{ minH: "unset" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
@@ -528,10 +523,10 @@ const Home = () => {
               >
                 WHY CHOOSE US
               </Text>
-              <Text fontSize={"3.8rem"} fontWeight="bold" color="#122c6c">
+              <Text variant={"header"} color="#122c6c">
                 We Are The Best Solution For Your Tax Services
               </Text>
-              <Text fontSize={"1.6rem"}>
+              <Text variant={"description"}>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
                 eiusmod tempor incididunt ut labore et dolore magna aliqua
                 Utenimad minim veniam, quis nostrud exercitation dolore magna
@@ -584,20 +579,22 @@ const Home = () => {
             >
               CASE STUDIES
             </Text>
-            <Text fontSize={"3.8rem"} fontWeight="bold" my="2rem">
+            <Text variant={"header"} my="2rem">
               Let’s See Our Latest Project
             </Text>
-            <Text fontSize={"1.6rem"}>
+            <Text variant={"description"}>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna
             </Text>
           </Flex>
           <Stack
-            direction={"row"}
+            direction={{ base: "column", md: "row" }}
             w="100%"
             spacing={"2rem"}
             justifyContent={"space-between"}
+            px={{ md: 0, base: "2rem" }}
+            mt="2rem"
           >
             <CaseStudies
               title="Permissive Tax Planning"
@@ -748,10 +745,10 @@ const Home = () => {
             >
               TESTIMONIALS
             </Text>
-            <Text fontSize={"3.8rem"} fontWeight="bold" my="2rem">
+            <Text variant={"header"} my="2rem">
               What They Say About Us
             </Text>
-            <Text fontSize={"1.6rem"}>
+            <Text variant={"description"}>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </Text>
@@ -762,6 +759,7 @@ const Home = () => {
             spacing={"3rem"}
             justifyContent={"space-between"}
             my="5rem"
+            px={{ base: "2rem", md: 0 }}
           >
             <UserComment
               name="John Doe"
@@ -810,15 +808,10 @@ const Home = () => {
             >
               OUR BLOG
             </Text>
-            <Text
-              fontSize={"3.8rem"}
-              fontWeight="bold"
-              my="2rem"
-              color="#122c6c"
-            >
+            <Text variant={"header"} my="2rem" color="#122c6c">
               Latest Blog & Articles
             </Text>
-            <Text fontSize={"1.6rem"} color="black">
+            <Text variant={"description"} color="black">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </Text>
@@ -829,6 +822,7 @@ const Home = () => {
             spacing={"3rem"}
             justifyContent={"space-between"}
             mt="5rem"
+            px={{ base: "2rem", md: 0 }}
           >
             <BlogCard
               title="Peter Thiel Would Likely Make $5 Billion IRA Withdrawal In 2022 Under House Bill"

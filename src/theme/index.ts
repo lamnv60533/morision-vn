@@ -2,6 +2,7 @@ import { extendTheme } from "@chakra-ui/react";
 import { buttonStyle } from "theme/button";
 import { drawerStyle } from "theme/drawer";
 import { linkStyle } from "theme/link";
+import { textStyle } from "theme/text";
 
 const config = {
   initialColorMode: "light",
@@ -29,6 +30,7 @@ const theme = extendTheme({
     Link: linkStyle,
     Drawer: drawerStyle,
     Button: buttonStyle,
+    Text: textStyle,
   },
 });
 

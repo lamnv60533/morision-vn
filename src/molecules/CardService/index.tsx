@@ -20,14 +20,14 @@ const CardService = ({
   title?: string;
   titleProps?: TextProps;
   icon: React.ReactNode;
-  description?: string;
+  description?: string | string[];
   imgWrapper?: BoxProps;
 } & FlexProps) => {
   return (
     <Flex
       w="100%"
       borderRadius={"2rem"}
-      p="5rem 3rem"
+      p={{ base: "2rem 3rem", md: "3rem" }}
       boxShadow={"0px 3px 13px 0px rgb(0 0 0 / 26%)"}
       bg="white"
       zIndex={1}
@@ -42,24 +42,23 @@ const CardService = ({
       }}
       {...rest}
     >
-      <VStack spacing={"2rem"} justifyContent="flex-start">
-        <VStack
-          spacing={"2rem"}
-          justifyContent="center"
-          maxH="12.5rem"
-          alignItems={"center"}
-        >
+      <VStack
+        spacing={{ md: "1rem", base: "1rem" }}
+        justifyContent="flex-start"
+        w="100%"
+      >
+        <VStack spacing={"2rem"} justifyContent="center" alignItems={"center"}>
           <Box
             className="icon-color"
             color="rgb(246, 142, 19)"
             w="4.5rem"
-            h="4.5rem"
+            h={{ base: "3.5rem", md: "4.5rem" }}
             {...imgWrapper}
           >
             {icon}
           </Box>
           <Text
-            minH={"6rem"}
+            minH={{ md: "6rem", base: "unset" }}
             fontSize={"2rem"}
             color="#0a1b65"
             fontWeight={"bold"}
@@ -69,9 +68,25 @@ const CardService = ({
             {title}
           </Text>
         </VStack>
-        <Text fontSize={"1.6rem"} textAlign="center">
-          {description}
-        </Text>
+
+        {typeof description === "string" ? (
+          <Text fontSize={"1.6rem"} lineHeight="2.2rem" textAlign="left">
+            {description}
+          </Text>
+        ) : (
+          <VStack
+            w="100%"
+            fontSize={"1.6rem"}
+            spacing="1.5rem"
+            alignItems="flex-start"
+          >
+            {description?.map((el) => (
+              <Text lineHeight={"2.2rem"} key={el}>
+                {el}
+              </Text>
+            ))}
+          </VStack>
+        )}
       </VStack>
     </Flex>
   );
