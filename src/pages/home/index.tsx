@@ -438,34 +438,41 @@ const Home = () => {
             <CardService
               title="Finance"
               icon={<Image src="/img/digital-1.png" maxW="100%" />}
-              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
+              imgWrapper={{
+                w: { md: "15rem", base: "8rem" },
+                h: { base: "auto", md: "12.5rem" },
+              }}
               titleProps={{ minH: "unset" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              _hover={{}}
+              _hover={{ boxShadow: "none", cursor: "pointer" }}
             />
             <CardService
-              title="Auditing"
-              icon={<Image src="/img/brand.png" maxW="100%" />}
-              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
+              title="Business"
+              icon={<Image src="/img/content.png" maxW="100%" />}
+              imgWrapper={{
+                w: { md: "15rem", base: "8rem" },
+                h: { base: "auto", md: "12.5rem" },
+              }}
+              titleProps={{ minH: "unset" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              bgImage={"linear-gradient(180deg, #fd7e14 0%, #fb3f3f 100%)"}
-              color="white"
-              titleProps={{ color: "white", minH: "unset" }}
-              _hover={{}}
+              _hover={{ boxShadow: "none", cursor: "pointer" }}
             />
             <CardService
               title="Accounting"
               icon={<Image src="/img/digital-product.png" maxW="100%" />}
-              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
+              imgWrapper={{
+                w: { md: "15rem", base: "8rem" },
+                h: { base: "auto", md: "12.5rem" },
+              }}
               titleProps={{ minH: "unset" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              _hover={{}}
+              _hover={{ boxShadow: "none", cursor: "pointer" }}
             />
           </Stack>
 
@@ -478,32 +485,42 @@ const Home = () => {
             <CardService
               title="Taxation"
               icon={<Image src="/img/ppc.png" maxW="100%" />}
-              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
+              imgWrapper={{
+                w: { md: "15rem", base: "8rem" },
+                h: { base: "auto", md: "12.5rem" },
+              }}
               titleProps={{ minH: "unset" }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              _hover={{}}
+              _hover={{ boxShadow: "none", cursor: "pointer" }}
             />
             <CardService
               title="Management"
               icon={<Image src="/img/web.png" maxW="100%" />}
-              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
+              imgWrapper={{
+                w: { md: "15rem", base: "8rem" },
+                h: { base: "auto", md: "12.5rem" },
+              }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
               titleProps={{ minH: "unset" }}
-              _hover={{}}
+              _hover={{ boxShadow: "none", cursor: "pointer" }}
             />
+
             <CardService
-              title="Business"
-              icon={<Image src="/img/content.png" maxW="100%" />}
-              imgWrapper={{ w: { md: "15rem", base: "8rem" }, h: "auto" }}
-              titleProps={{ minH: "unset" }}
+              title="Auditing"
+              icon={<Image src="/img/syncrony.png" maxW="100%" />}
+              imgWrapper={{
+                w: { md: "15rem", base: "8rem" },
+                h: { base: "auto", md: "12.5rem" },
+                overflow: "hidden",
+              }}
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              _hover={{}}
+              _hover={{ boxShadow: "none", cursor: "pointer" }}
             />
           </Stack>
         </Box>
