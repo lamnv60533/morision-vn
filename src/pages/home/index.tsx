@@ -437,7 +437,7 @@ const Home = () => {
           >
             <CardService
               title="Finance"
-              icon={<Image src="/img/digital-1.png" maxW="100%" />}
+              icon={<Image src="/img/01/01.png" maxW="100%" />}
               imgWrapper={{
                 w: { md: "15rem", base: "8rem" },
                 h: { base: "auto", md: "12.5rem" },
@@ -446,11 +446,11 @@ const Home = () => {
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              _hover={{ boxShadow: "none", cursor: "pointer" }}
+              srcHoverIcon="/img/02/01.png"
             />
             <CardService
               title="Business"
-              icon={<Image src="/img/content.png" maxW="100%" />}
+              icon={<Image src="/img/01/02.png" maxW="100%" />}
               imgWrapper={{
                 w: { md: "15rem", base: "8rem" },
                 h: { base: "auto", md: "12.5rem" },
@@ -459,11 +459,11 @@ const Home = () => {
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              _hover={{ boxShadow: "none", cursor: "pointer" }}
+              srcHoverIcon="/img/02/02.png"
             />
             <CardService
               title="Accounting"
-              icon={<Image src="/img/digital-product.png" maxW="100%" />}
+              icon={<Image src="/img/01/04.png" maxW="100%" />}
               imgWrapper={{
                 w: { md: "15rem", base: "8rem" },
                 h: { base: "auto", md: "12.5rem" },
@@ -472,7 +472,7 @@ const Home = () => {
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              _hover={{ boxShadow: "none", cursor: "pointer" }}
+              srcHoverIcon="/img/02/04.png"
             />
           </Stack>
 
@@ -484,7 +484,7 @@ const Home = () => {
           >
             <CardService
               title="Taxation"
-              icon={<Image src="/img/ppc.png" maxW="100%" />}
+              icon={<Image src="/img/01/03.png" maxW="100%" />}
               imgWrapper={{
                 w: { md: "15rem", base: "8rem" },
                 h: { base: "auto", md: "12.5rem" },
@@ -493,11 +493,11 @@ const Home = () => {
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              _hover={{ boxShadow: "none", cursor: "pointer" }}
+              srcHoverIcon="/img/02/03.png"
             />
             <CardService
               title="Management"
-              icon={<Image src="/img/web.png" maxW="100%" />}
+              icon={<Image src="/img/01/05.png" maxW="100%" />}
               imgWrapper={{
                 w: { md: "15rem", base: "8rem" },
                 h: { base: "auto", md: "12.5rem" },
@@ -506,12 +506,12 @@ const Home = () => {
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
               titleProps={{ minH: "unset" }}
-              _hover={{ boxShadow: "none", cursor: "pointer" }}
+              srcHoverIcon="/img/02/05.png"
             />
 
             <CardService
               title="Auditing"
-              icon={<Image src="/img/syncrony.png" maxW="100%" />}
+              icon={<Image src="/img/01/06.png" maxW="100%" />}
               imgWrapper={{
                 w: { md: "15rem", base: "8rem" },
                 h: { base: "auto", md: "12.5rem" },
@@ -520,7 +520,7 @@ const Home = () => {
               description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna"
-              _hover={{ boxShadow: "none", cursor: "pointer" }}
+              srcHoverIcon="/img/02/06.png"
             />
           </Stack>
         </Box>
