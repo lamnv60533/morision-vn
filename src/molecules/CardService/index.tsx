@@ -7,7 +7,7 @@ import {
   TextProps,
   VStack,
 } from "@chakra-ui/react";
-import React from "react";
+import React, { useRef } from "react";
 
 const CardService = ({
   title,
@@ -15,6 +15,7 @@ const CardService = ({
   titleProps,
   description,
   imgWrapper,
+  srcHoverIcon,
   ...rest
 }: {
   title?: string;
@@ -22,7 +23,27 @@ const CardService = ({
   icon: React.ReactNode;
   description?: string | string[];
   imgWrapper?: BoxProps;
+  srcHoverIcon?: string;
 } & FlexProps) => {
+  const iconRef = useRef<HTMLDivElement>(null);
+  const srcIcon = useRef<string>("");
+
+  const onMouseOver = () => {
+    const current = iconRef.current;
+    const node = current?.childNodes?.[0] as HTMLElement;
+    if (srcHoverIcon && current && node) {
+      srcIcon.current = node.getAttribute("src") ?? "";
+      node.setAttribute("src", srcHoverIcon);
+    }
+  };
+
+  const onMouseOut = () => {
+    const current = iconRef.current;
+    const node = current?.childNodes?.[0] as HTMLElement;
+    if (srcHoverIcon && current && node) {
+      node.setAttribute("src", srcIcon.current);
+    }
+  };
   return (
     <Flex
       w="100%"
@@ -40,6 +61,8 @@ const CardService = ({
           color: "white !important",
         },
       }}
+      onMouseOver={onMouseOver}
+      onMouseOut={onMouseOut}
       {...rest}
     >
       <VStack
@@ -53,6 +76,7 @@ const CardService = ({
             color="rgb(246, 142, 19)"
             w="4.5rem"
             h={{ base: "3.5rem", md: "4.5rem" }}
+            ref={iconRef}
             {...imgWrapper}
           >
             {icon}
