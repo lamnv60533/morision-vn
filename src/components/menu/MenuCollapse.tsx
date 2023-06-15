@@ -23,9 +23,16 @@ interface Props {
   }[];
   listProps?: StackProps;
   buttonProps?: ButtonProps;
+  onClickItem: (id?: string) => () => void;
 }
 
-const MenuCollapse = ({ title, items, listProps, buttonProps }: Props) => {
+const MenuCollapse = ({
+  title,
+  items,
+  listProps,
+  buttonProps,
+  onClickItem,
+}: Props) => {
   const { isOpen, onToggle } = useDisclosure();
 
   return (
@@ -44,16 +51,18 @@ const MenuCollapse = ({ title, items, listProps, buttonProps }: Props) => {
                   title={el.title}
                   items={el.items ?? []}
                   listProps={{ w: `21rem` }}
+                  onClickItem={onClickItem}
                 />
               );
             }
             return (
               <Link
                 variant={"linkItem"}
-                href={el.url ?? "#"}
+                href={`/#${el.url}`}
                 opacity="0.7"
                 w="100%"
                 key={String(index)}
+                onClick={onClickItem(el.url)}
               >
                 {el.title}
               </Link>

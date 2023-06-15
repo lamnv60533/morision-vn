@@ -1,4 +1,4 @@
-import { Flex } from "@chakra-ui/react";
+import { Divider, Flex } from "@chakra-ui/react";
 import Footer from "components/layout/Footer";
 import Header from "components/layout/Header";
 import { useRef, useState } from "react";
@@ -34,15 +34,17 @@ const LayoutContainer = () => {
       overflowY="auto"
       flexDir={"column"}
       position="relative"
-      bgImage={"url('/img/background-hero.jpeg')"}
-      bgRepeat="no-repeat"
-      bgSize={"cover"}
+      // bgImage={"url('/img/background-hero.jpeg')"}
+      // bgRepeat="no-repeat"
+      // bgSize={"cover"}
       ref={contentRef}
+      id="root-container"
     >
       <Header isFixed={isFixed} />
       <Flex flex={1} flexDir="column" position={"relative"}>
         <Outlet />
       </Flex>
+      <Divider />
       <Footer />
     </Flex>
   );

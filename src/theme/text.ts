@@ -1,4 +1,5 @@
 export const textStyle = {
+  baseStyle: {},
   variants: {
     header: {
       fontWeight: "bold",
@@ -9,8 +10,8 @@ export const textStyle = {
     },
     description: {
       fontSize: {
-        base: "1.3rem",
-        md: "1.6rem",
+        base: "1.6rem",
+        md: "2rem",
       },
     },
   },

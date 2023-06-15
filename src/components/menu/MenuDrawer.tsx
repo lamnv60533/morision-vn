@@ -8,14 +8,23 @@ import {
   DrawerHeader,
   DrawerOverlay,
   Image,
-  Input,
+  Link,
   useDisclosure,
+  VStack,
 } from "@chakra-ui/react";
+import MenuCollapse from "components/menu/MenuCollapse";
 import React from "react";
 import { MdOutlineMenu } from "react-icons/md";
+import { useLocation } from "react-router-dom";
+import { MenuListPage } from "utils/constants";
 
-const MenuDrawer = () => {
+const MenuDrawer = ({
+  onClickItem,
+}: {
+  onClickItem: (id?: string) => () => void;
+}) => {
   const { isOpen, onOpen, onClose } = useDisclosure();
+  const location = useLocation();
   const btnRef = React.useRef(null);
   return (
     <Box display={{ base: "flex", md: "none !important" }}>
@@ -48,13 +57,36 @@ const MenuDrawer = () => {
           </DrawerHeader>
 
           <DrawerBody>
-            <Input
-              w="21rem"
-              h="3.8rem"
-              placeholder="Search..."
-              fontSize={"1.6rem"}
-              mb="1rem"
-            />
+            <VStack>
+              {MenuListPage.map((el) => {
+                if (el.items && el.items.length > 0)
+                  return (
+                    el.items &&
+                    el.items.length > 0 && (
+                      <MenuCollapse
+                        title={el.title}
+                        items={el.items}
+                        onClickItem={onClickItem}
+                      />
+                    )
+                  );
+                return (
+                  <Link
+                    key={el.title}
+                    variant={"linkDrawer"}
+                    href={el.url}
+                    onClick={onClickItem(el.url)}
+                    color={
+                      location.pathname === (el.url ?? "temp")
+                        ? "var( --highlight-color)"
+                        : "#252525"
+                    }
+                  >
+                    {el.title}
+                  </Link>
+                );
+              })}
+            </VStack>
             {/* <VStack alignItems={"flex-start"}>
               <Link variant={"linkDrawer"} href="#">
                 Home

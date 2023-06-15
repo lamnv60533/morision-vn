@@ -1,19 +1,56 @@
-import { Center, Image, ImageProps } from "@chakra-ui/react";
+import { Box, BoxProps, Center, Image, ImageProps } from "@chakra-ui/react";
 
-const Partner = ({ src, ...rest }: { src: string } & ImageProps) => {
+const Partner = ({
+  src,
+  isSelect,
+  imgProps,
+  partnerSite,
+  ...rest
+}: {
+  src: string;
+  imgProps?: ImageProps;
+  isSelect?: boolean;
+  partnerSite?: string;
+} & BoxProps) => {
+  const onNavigate = () => {
+    if (partnerSite) {
+      window.open(partnerSite, "_blank");
+    }
+  };
   return (
-    <Center w="100%">
-      <Image
-        src={src}
-        zIndex={1}
-        w="50%"
-        // filter={
-        //   "brightness( 200% ) contrast( 80% ) saturate( 0% ) blur( 0px ) hue-rotate( 0deg )"
-        // }
-        // _hover={{
-        //   filter: "unset",
-        // }}
-      />
+    <Center
+      w="100%"
+      boxShadow={
+        isSelect
+          ? "0px 3px 13px 0px var(--highlight-color)"
+          : "0px 3px 13px 0px rgb(0 0 0 / 26%)"
+      }
+      padding="1rem"
+      borderRadius={"5px"}
+      cursor="pointer"
+      onClick={onNavigate}
+    >
+      <Box
+        w={"10rem"}
+        h="10rem"
+        display={"flex"}
+        justifyContent="center"
+        alignItems={"center"}
+        {...rest}
+      >
+        <Image
+          src={src}
+          // zIndex={1}
+          w="100%"
+          {...imgProps}
+          // filter={
+          //   "brightness( 200% ) contrast( 80% ) saturate( 0% ) blur( 0px ) hue-rotate( 0deg )"
+          // }
+          // _hover={{
+          //   filter: "unset",
+          // }}
+        />
+      </Box>
     </Center>
   );
 };

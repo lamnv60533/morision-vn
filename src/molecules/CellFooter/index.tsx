@@ -10,7 +10,7 @@ const CellFooter = ({
   content: React.ReactNode;
 } & StackProps) => {
   return (
-    <Flex flexDirection={"column"} w={{ base: "100%", md: "33.33%" }} {...rest}>
+    <Flex flexDirection={"column"} w={"100%"} {...rest}>
       <Text
         as="h3"
         _before={{
@@ -27,6 +27,7 @@ const CellFooter = ({
         pb="2rem"
         mb="2.5rem"
         position={"relative"}
+        color="var(--primary-text-color)"
       >
         {title}
       </Text>
@@ -34,7 +35,7 @@ const CellFooter = ({
         flexDirection={"column"}
         alignItems="flex-start"
         fontSize="1.4rem"
-        color="white"
+        w="100%"
       >
         {content}
       </Flex>
