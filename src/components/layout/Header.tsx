@@ -1,7 +1,6 @@
 import { ChevronDownIcon } from "@chakra-ui/icons";
 import {
   Box,
-  Button,
   Flex,
   HStack,
   Image,
@@ -10,21 +9,37 @@ import {
   Text,
 } from "@chakra-ui/react";
 import MenuListItem from "components/menu/MenuList";
-import FeatureMenu from "components/menu/FeatureMenu";
+// import FeatureMenu from "components/menu/FeatureMenu";
 import MenuDrawer from "components/menu/MenuDrawer";
-import { FaRegUser } from "react-icons/fa";
+import { useLocation } from "react-router-dom";
+import { MenuListPage } from "utils/constants";
 
 const Header = ({ isFixed }: { isFixed?: boolean }) => {
+  const onClickItem = (id?: string) => () => {
+    const current = document.getElementById(id ?? "id");
+    const container = document.getElementById("root-container");
+    const { top } = current?.getBoundingClientRect() ?? { top: 0 };
+
+    if (current && container)
+      container.scrollTo({
+        top: container?.scrollTop + top,
+        behavior: "smooth",
+      });
+  };
+
+  const location = useLocation();
+
   return (
     <Flex
       h="8rem"
       w="100%"
       justifyContent={"center"}
       position={isFixed ? "sticky" : "relative"}
-      top={isFixed ? "0" : { md: "1.5rem", base: 0 }}
+      top={0}
       bg={isFixed ? "#fff" : "transparent"}
       transition={"all 0.5s ease"}
       zIndex="10"
+      boxShadow={isFixed ? undefined : "0px 3px 13px 0px rgb(0 0 0 / 26%)"}
     >
       <Flex
         w={{ base: "100%", md: "85%" }}
@@ -32,6 +47,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
         h="8rem"
         justifyContent="space-between"
         alignItems={"center"}
+        boxShadow={isFixed ? "0px 3px 13px 0px rgb(0 0 0 / 26%)" : undefined}
       >
         <Box>
           <Image
@@ -41,13 +57,58 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
           ></Image>
         </Box>
         <HStack px="1.5rem" display={{ base: "none", md: "flex" }}>
-          <Link variant={"overlay"} href="#">
+          {MenuListPage.map((el) => {
+            if (el.items && el.items.length > 0)
+              return (
+                el.items &&
+                el.items.length > 0 && (
+                  <MenuListItem
+                    key={el.title}
+                    name={
+                      <HStack alignItems={"center"}>
+                        <Text>{el.title} </Text>
+                        <ChevronDownIcon />
+                      </HStack>
+                    }
+                  >
+                    {el.items.map((sub) => (
+                      <MenuItem>
+                        <Link
+                          key={`#${sub.url}`}
+                          variant={"linkItem"}
+                          href={`/#${sub.url}`}
+                          onClick={onClickItem(sub.url)}
+                        >
+                          {sub.title}
+                        </Link>
+                      </MenuItem>
+                    ))}
+                  </MenuListItem>
+                )
+              );
+            return (
+              <Link
+                key={el.title}
+                variant={"overlay"}
+                href={el.url}
+                onClick={onClickItem(el.url)}
+                color={
+                  location.pathname === (el.url ?? "temp")
+                    ? "var( --highlight-color)"
+                    : "#252525"
+                }
+              >
+                {el.title}
+              </Link>
+            );
+          })}
+          {/* <Link variant={"overlay"} href="#">
             HOME
           </Link>
           <MenuListItem
             name={
               <>
-                PAGES <ChevronDownIcon />
+                About us <ChevronDownIcon />
               </>
             }
           >
@@ -58,14 +119,10 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
             </MenuItem>
             <MenuItem>
               <Link variant={"linkItem"} href="#">
-                Services
+                Our team
               </Link>
             </MenuItem>
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                Our Projects
-              </Link>
-            </MenuItem>
+
             <MenuItem>
               <Link variant={"linkItem"} href="#">
                 Our Pricing
@@ -82,33 +139,42 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
               </Link>
             </MenuItem>
           </MenuListItem>
-          <Link variant={"overlay"} href="#">
-            BLOG
-          </Link>
+
           <MenuListItem
             name={
               <HStack alignItems="center">
-                <FaRegUser />
-                <Text>USER</Text> <ChevronDownIcon />
+                <Text>Our services</Text> <ChevronDownIcon />
               </HStack>
             }
           >
             <MenuItem>
               <Link variant={"linkItem"} href="#">
-                Login
+                Corporate Finance
               </Link>
             </MenuItem>
             <MenuItem>
               <Link variant={"linkItem"} href="#">
-                Registration
+                Financial Advisory Services
+              </Link>
+            </MenuItem>
+            <MenuItem>
+              <Link variant={"linkItem"} href="#">
+                Taxation Services
+              </Link>
+            </MenuItem>
+            <MenuItem>
+              <Link variant={"linkItem"} href="#">
+                Accountancy Services
               </Link>
             </MenuItem>
           </MenuListItem>
-
-          <FeatureMenu />
-          <Button variant={"btnContact"}>CONTACT</Button>
+          <Link variant={"overlay"} href="#">
+            BLOG
+          </Link>
+          <FeatureMenu />*/}
+          {/* <Button variant={"btnContact"}>CONTACT</Button> */}
         </HStack>
-        <MenuDrawer />
+        <MenuDrawer onClickItem={onClickItem} />
       </Flex>
     </Flex>
   );

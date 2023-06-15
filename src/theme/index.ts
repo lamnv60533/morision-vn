@@ -19,6 +19,7 @@ const theme = extendTheme({
       body: {
         minHeight: "-webkit-fill-available",
         height: "100vh",
+        color: "var(--main-text-color)",
       },
     },
   },

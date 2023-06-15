@@ -8,6 +8,7 @@ import {
 
 interface Props {
   name: string | React.ReactNode;
+  value?: string;
 }
 
 const MenuListItem: React.FC<MenuListProps & Props> = ({ name, children }) => {

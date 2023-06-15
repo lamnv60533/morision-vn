@@ -1,0 +1,170 @@
+import { Box, Grid, GridItem, Stack, Text } from "@chakra-ui/react";
+import Partner from "molecules/Partner";
+
+const OurClients = () => {
+  const partners = [
+    {
+      image: "1.Kidogrouplogo.png",
+      src: "https://www.kdc.vn/",
+    },
+    {
+      image: "2.VinaCapital.jpg",
+      src: "https://vinacapital.com/",
+    },
+    {
+      image: "3.HungThinhCorp.png",
+      src: "https://hungthinhcorp.com.vn/",
+    },
+    {
+      image: "4.HungThinhLand.png",
+      src: "https://www.hungthinhland.com/",
+    },
+    {
+      image: "5.TTF.jpeg",
+      src: "https://www.truongthanh.com/",
+    },
+    {
+      image: "6.TrungThuy.png",
+      src: "https://trungthuy.com/",
+    },
+    {
+      image: "7.KonanJapan.jpeg",
+      src: "https://www.hc-kohnan.com/eng/president_message/",
+    },
+    {
+      image: "8.NamAnMarket.jpeg",
+      src: "https://namanmarket.com/",
+    },
+    {
+      image: "9.Auchan.png",
+      src: "https://www.auchan.fr/",
+    },
+    {
+      image: "10.Ipsen.jpeg",
+      src: "https://www.ipsen.com/",
+    },
+    {
+      image: "11.Gintell.jpg",
+      src: "",
+    },
+    {
+      image: "12.EQUO.png",
+      src: "https://shopequo.com/vi",
+    },
+    {
+      image: "13.TheCoffeeHouse.jpeg",
+      src: "https://thecoffeehouse.com/",
+    },
+    {
+      image: "14.CoffeeBeanandTeaLeafs.jpeg",
+      src: "https://coffeebean.com.vn/en",
+    },
+    {
+      image: "15.WestWayDental.jpeg",
+      src: "https://westwaydental.vn/",
+    },
+    {
+      image: "16.FusionMaia.png",
+      src: "https://fusionhotelgroup.com/",
+    },
+    {
+      image: "17.LifeResortHoiAn.jpg",
+      src: "",
+    },
+    {
+      image: "18.UtUt.jpeg",
+      src: "https://www.quanutut.com/",
+    },
+    {
+      image: "19.MTPEntertainment.jpeg",
+      src: "https://mtptalent.com/#/about-us",
+    },
+    {
+      image: "20.YanNews.jpeg",
+      src: "https://www.yan.vn/",
+    },
+    {
+      image: "21.Blueseed.jpeg",
+      src: "https://blueseed.tv/",
+    },
+    {
+      image: "22.AprilAdvertising.jpeg",
+      src: "#",
+    },
+    {
+      image: "23.DataFirst.jpg",
+      src: "https://www.datafirst.com/",
+    },
+    {
+      image: "24.Cienco5Land.png",
+      src: "http://cienco5land.com.vn/",
+    },
+    {
+      image: "25.Bootloader.jpeg",
+      src: "#",
+    },
+    {
+      image: "26.Appota.png",
+      src: "https://appota.com/",
+    },
+    {
+      image: "27.InspireVentures.png",
+      src: "https://mobile.inspireventures.com/",
+    },
+    {
+      image: "28.IDGVentures.png",
+      src: "https://idgvv.com.vn/en/",
+    },
+    {
+      image: "29.Deliveree.png",
+      src: "https://www.deliveree.com/",
+    },
+    {
+      image: "30.Giaohangnhanh.webp",
+      src: "https://ghn.vn/",
+    },
+  ];
+  // get all file name in folder /pubic/img/partners
+  return (
+    <>
+      <Box w={"100%"} px={{ base: "2rem", md: "7rem" }} pt="2rem" pb="4rem">
+        <Stack
+          direction={{ md: "row", base: "column" }}
+          spacing={"1rem"}
+          justifyContent="left"
+          alignItems={"left"}
+          mb="4rem"
+        >
+          <Box px={{ base: "2rem", md: 0 }}>
+            <Text
+              fontSize={"1.3rem"}
+              fontWeight="bold"
+              color="rgb(246, 142, 19)"
+            >
+              REFERENCES
+            </Text>
+            <Text variant={"header"} fontWeight="bold" color="#122c6c">
+              Our Major Clients
+            </Text>
+          </Box>
+        </Stack>
+
+        <Grid
+          templateColumns={{
+            base: "repeat(2, 1fr)",
+            md: "repeat(5, 1fr)",
+          }}
+          gap={{ base: 4, sm: 4, md: 10 }}
+        >
+          {partners.map((el) => (
+            <GridItem w="100%" key={el.image}>
+              <Partner src={`/img/partners/${el.image}`} partnerSite={el.src} />
+            </GridItem>
+          ))}
+        </Grid>
+      </Box>
+    </>
+  );
+};
+
+export default OurClients;
