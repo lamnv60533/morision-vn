@@ -1,5 +1,6 @@
-import { Box, Grid, GridItem, Stack, Text } from "@chakra-ui/react";
+import { Box, Stack, Text, Wrap, WrapItem } from "@chakra-ui/react";
 import Partner from "molecules/Partner";
+import ShapeDivider from "molecules/ShapeDivider";
 
 const OurClients = () => {
   const partners = [
@@ -10,6 +11,9 @@ const OurClients = () => {
     {
       image: "2.VinaCapital.jpg",
       src: "https://vinacapital.com/",
+      imgWrapProps: {
+        width: "100%",
+      },
     },
     {
       image: "3.HungThinhCorp.png",
@@ -18,6 +22,9 @@ const OurClients = () => {
     {
       image: "4.HungThinhLand.png",
       src: "https://www.hungthinhland.com/",
+      imgWrapProps: {
+        width: "80%",
+      },
     },
     {
       image: "5.TTF.jpeg",
@@ -62,6 +69,9 @@ const OurClients = () => {
     {
       image: "15.WestWayDental.jpeg",
       src: "https://westwaydental.vn/",
+      imgWrapProps: {
+        width: "100%",
+      },
     },
     {
       image: "16.FusionMaia.png",
@@ -70,6 +80,9 @@ const OurClients = () => {
     {
       image: "17.LifeResortHoiAn.jpg",
       src: "https://www.anantara.com/vi/hoi-an",
+      imgWrapProps: {
+        width: "100%",
+      },
     },
     {
       image: "18.UtUt.jpeg",
@@ -94,6 +107,9 @@ const OurClients = () => {
     {
       image: "23.DataFirst.jpg",
       src: "https://www.datafirst.com/",
+      imgWrapProps: {
+        width: "100%",
+      },
     },
     {
       image: "24.Cienco5Land.png",
@@ -106,6 +122,9 @@ const OurClients = () => {
     {
       image: "26.Appota.png",
       src: "https://appota.com/",
+      imgWrapProps: {
+        width: "100%",
+      },
     },
     {
       image: "27.InspireVentures.png",
@@ -122,12 +141,16 @@ const OurClients = () => {
     {
       image: "30.Giaohangnhanh.webp",
       src: "https://ghn.vn/",
+      imgWrapProps: {
+        width: "100%",
+      },
     },
   ];
   // get all file name in folder /pubic/img/partners
   return (
     <>
       <Box w={"100%"} px={{ base: "2rem", md: "7rem" }} pt="2rem" pb="4rem">
+        <ShapeDivider />
         <Stack
           direction={{ md: "row", base: "column" }}
           spacing={"1rem"}
@@ -149,19 +172,23 @@ const OurClients = () => {
           </Box>
         </Stack>
 
-        <Grid
-          templateColumns={{
-            base: "repeat(2, 1fr)",
-            md: "repeat(5, 1fr)",
-          }}
-          gap={{ base: 4, sm: 4, md: 10 }}
-        >
+        <Wrap align="center" spacing={"0"} spacingY="1.5rem">
           {partners.map((el) => (
-            <GridItem w="100%" key={el.image}>
-              <Partner src={`/img/partners/${el.image}`} partnerSite={el.src} />
-            </GridItem>
+            <WrapItem
+              w={{
+                md: "calc(100% / 6)",
+                base: "calc(100% / 3)",
+              }}
+              h="100%"
+            >
+              <Partner
+                src={`/img/partners/${el.image}`}
+                partnerSite={el.src}
+                {...el.imgWrapProps}
+              />
+            </WrapItem>
           ))}
-        </Grid>
+        </Wrap>
       </Box>
     </>
   );

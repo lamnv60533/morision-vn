@@ -1,4 +1,4 @@
-import { Box, HStack, Image, Text, VStack } from "@chakra-ui/react";
+import { Box, Flex, Image, Link, Text, VStack } from "@chakra-ui/react";
 
 const ServiceCard = ({
   src,
@@ -10,34 +10,34 @@ const ServiceCard = ({
   description?: string;
 }) => {
   return (
-    <HStack
-      w="100%"
+    <VStack
+      w={"100%"}
       h="100%"
-      minH="25rem"
-      spacing={"1.5rem"}
-      boxShadow={"0px 3px 15px 0px rgb(0 0 0 / 50%)"}
-      p="1.5rem"
-      borderRadius={"1.5rem"}
+      bg="white"
+      boxShadow={"0 20px 70px -10px rgba(8,40,85,.4)"}
+      color="black"
       _hover={{
-        ".blog-img": {
-          transform: "scale(1.05) !important",
-          transition: ".2s ease-in-out",
+        transition: ".2s ease-in-out",
+        ".service-img": {
+          transform: "scale(1.2) !important",
         },
-        ".service-title": {
+        ".read-more": {
           color: "var(--orange-color)",
-          transition: ".2s ease-in-out",
         },
       }}
     >
-      <VStack
-        flex={1}
-        h="100%"
-        border="3px solid var(--orange-color)"
-        borderRadius={"1.5rem"}
-        p="1rem"
-        alignItems={"flex-start"}
-        spacing="1.5rem"
-      >
+      <Box w="100%" overflow={"hidden"}>
+        <Image
+          className="service-img"
+          transform="scale(1)"
+          transition=".5s ease-in-out"
+          src={src}
+          w="100%"
+          minH="24rem"
+          maxH="24rem"
+        />
+      </Box>
+      <Flex flexDirection={"column"} padding="2rem" flex={1}>
         <Text
           variant="title"
           fontWeight={"bold"}
@@ -46,39 +46,23 @@ const ServiceCard = ({
         >
           {title}
         </Text>
-        <Text variant={"description"} flex={1}>
+        <Text variant={"sub"} flex={1} py="1rem">
           {description}
         </Text>
-        {/* <Link
-          w="fit-content"
-          alignSelf={"flex-end"}
+
+        <Link
+          href="#"
+          variant={"blogLink"}
           justifySelf="flex-end"
-          variant={"hoverLink"}
-          textDecoration="underline"
+          alignSelf={"flex-end"}
+          className="read-more"
         >
-          <Text as="span" fontStyle={"italic"}>
+          <Text fontSize={"1.6rem"} variant="sub" fontStyle={"italic"}>
             Read more...
           </Text>
-        </Link> */}
-      </VStack>
-      <Box
-        w="40%"
-        h={"100%"}
-        display="flex"
-        justifyContent={"center"}
-        borderRadius="1.5rem"
-        overflow={"hidden"}
-      >
-        <Image
-          fit={"cover"}
-          src={src}
-          w="100%"
-          className="blog-img"
-          transform="scale(1)"
-          transition=".5s ease-in-out"
-        />
-      </Box>
-    </HStack>
+        </Link>
+      </Flex>
+    </VStack>
   );
 };
 

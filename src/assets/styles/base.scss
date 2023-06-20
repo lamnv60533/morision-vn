@@ -38,3 +38,25 @@ html {
   vertical-align: middle;
   display: inline-block;
 }
+
+.custom-shape-divider-bottom-1687279438 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1687279438 svg {
+  position: relative;
+  display: block;
+  width: calc(100% + 1.3px);
+  height: 100px;
+  transform: rotateY(180deg);
+}
+
+.custom-shape-divider-bottom-1687279438 .shape-fill {
+  fill: rgba(246, 142, 19, 0.2);
+}

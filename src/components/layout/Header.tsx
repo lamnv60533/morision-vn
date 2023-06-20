@@ -41,9 +41,10 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
       boxShadow={"0px 3px 13px 0px rgb(0 0 0 / 26%)"}
     >
       <Flex
-        w={{ base: "100%", md: "85%" }}
+        w={{ base: "100%", md: "100%" }}
         bg={"#fff"}
         h="8rem"
+        px="8.5rem"
         justifyContent="space-between"
         alignItems={"center"}
         // boxShadow={isFixed ? "0px 3px 13px 0px rgb(0 0 0 / 26%)" : undefined}

@@ -34,17 +34,17 @@ export const linkStyle = {
       },
     },
     blogLink: {
-      color: "rgb(246, 142, 19)",
+      color: "var(--blue-color)",
       _hover: {
         textDecoration: "none",
         color: "#044CD0 !important",
       },
     },
     footerLink: {
-      color: "white",
+      color: "var(--gray-color)",
       _hover: {
         textDecoration: "none",
-        color: "rgb(246, 142, 19)",
+        color: "var(--orange-color)",
       },
     },
     hoverLink: {

@@ -13,11 +13,18 @@ export const textStyle = {
         base: "1.6rem",
         md: "2.5rem",
       },
+      color: "black",
     },
     description: {
       fontSize: {
         base: "1.6rem",
         md: "2rem",
+      },
+    },
+    sub: {
+      fontSize: {
+        base: "1.4rem",
+        md: "1.6rem",
       },
     },
   },

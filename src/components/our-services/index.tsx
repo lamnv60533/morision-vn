@@ -49,11 +49,11 @@ const OurServices = () => {
 
       <Grid
         templateColumns={{
-          base: "repeat(1, 1fr)",
-          md: "repeat(2, 1fr)",
+          base: "repeat(2, 1fr)",
+          md: "repeat(4, 1fr)",
         }}
-        columnGap={{ base: 4, sm: 4, md: 10 }}
-        rowGap={{ base: 8, md: 12 }}
+        columnGap={{ base: 4, sm: 4, md: 6 }}
+        rowGap={{ base: 10, md: 12 }}
       >
         {services.map((el, index) => (
           <GridItem

@@ -20,23 +20,27 @@ const Partner = ({
   return (
     <Center
       w="100%"
-      boxShadow={
-        isSelect
-          ? "0px 3px 13px 0px var(--highlight-color)"
-          : "0px 3px 13px 0px rgb(0 0 0 / 26%)"
-      }
-      padding="1rem"
-      borderRadius={"5px"}
-      cursor="pointer"
-      transition="transform .2s"
+      // boxShadow={
+      //   isSelect
+      //     ? "0px 3px 13px 0px var(--highlight-color)"
+      //     : "0px 3px 13px 0px rgb(0 0 0 / 26%)"
+      // }
+      h="100%"
       _hover={{
+        boxShadow: isSelect
+          ? "0px 3px 13px 0px var(--highlight-color)"
+          : "0 20px 70px -10px rgba(8,40,85,.4)",
         transform: "scale(1.05)",
       }}
+      padding="1rem"
+      // borderRadius={"5px"}
+      cursor="pointer"
+      transition="transform .2s"
       onClick={onNavigate}
     >
       <Box
-        w={"10rem"}
-        h="10rem"
+        w={"60%"}
+        h="100%"
         display={"flex"}
         justifyContent="center"
         alignItems={"center"}
@@ -46,6 +50,7 @@ const Partner = ({
           src={src}
           // zIndex={1}
           w="100%"
+          fit={"cover"}
           {...imgProps}
           // filter={
           //   "brightness( 200% ) contrast( 80% ) saturate( 0% ) blur( 0px ) hue-rotate( 0deg )"
