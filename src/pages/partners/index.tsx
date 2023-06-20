@@ -67,7 +67,7 @@ const OurPartners = () => {
           <Text variant="description">{item.link}</Text>
         </Link>
         {item.description.map((el, _index) => (
-          <Text variant={"description"} key={String(_index) + "des"}>
+          <Text variant={"title"} key={String(_index) + "des"}>
             {el}
           </Text>
         ))}

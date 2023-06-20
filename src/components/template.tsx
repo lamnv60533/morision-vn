@@ -111,7 +111,7 @@ const Template = () => {
               <Text variant={"header"} color="#122c6c">
                 We Are The Best Solution For Your Tax Services
               </Text>
-              <Text variant={"description"}>
+              <Text variant={"title"}>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
                 eiusmod tempor incididunt ut labore et dolore magna aliqua
                 Utenimad minim veniam, quis nostrud exercitation dolore magna
@@ -167,7 +167,7 @@ const Template = () => {
             <Text variant={"header"} my="2rem">
               Let’s See Our Latest Project
             </Text>
-            <Text variant={"description"}>
+            <Text variant={"title"}>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua
               Utenimad minim veniam, quis nostrud exercitation dolore magna
@@ -232,7 +232,7 @@ const Template = () => {
             <Text variant={"header"} my="2rem">
               What They Say About Us
             </Text>
-            <Text variant={"description"}>
+            <Text variant={"title"}>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </Text>
@@ -295,7 +295,7 @@ const Template = () => {
             <Text variant={"header"} my="2rem" color="#122c6c">
               Latest Blog & Articles
             </Text>
-            <Text variant={"description"} color="black">
+            <Text variant={"title"} color="black">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </Text>

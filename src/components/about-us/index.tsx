@@ -25,7 +25,7 @@ const AboutUs = () => {
           About us
         </Text>
 
-        <Text as="span" variant={"description"}>
+        <Text as="span" variant={"title"}>
           <Text fontWeight={"bold"} as="span" color="#122c6c">
             H&Q Advisory Limited
           </Text>{" "}
@@ -35,7 +35,7 @@ const AboutUs = () => {
           accounting and tax advisory to all economic organizations in various
           sectors on a national scale.
         </Text>
-        <Text as="span" variant={"description"}>
+        <Text as="span" variant={"title"}>
           We are an{" "}
           <Text fontWeight={"bold"} as="span" color="#122c6c">
             Independent Member of Morison Global
@@ -45,13 +45,13 @@ const AboutUs = () => {
           to serve the cross-border accounting, auditing, tax and consulting
           needs of its members’ clients
         </Text>
-        <Text variant={"description"} as="span">
+        <Text variant={"title"} as="span">
           For more:{" "}
           <Link href="https://www.morisonglobal.com/" color="#122c6c">
             https://www.morisonglobal.com/
           </Link>
         </Text>
-        <Text as="span" variant={"description"}>
+        <Text as="span" variant={"title"}>
           We were accredited to be a{" "}
           <Text fontWeight={"bold"} as="span" color="#122c6c">
             Strategic Alliance of Avista Advisory Group (“Avista Advisory”)
@@ -64,7 +64,7 @@ const AboutUs = () => {
           network of financial sponsors and corporates to execute even the most
           complex M&A, Restructuring and Private Finance transactions.
         </Text>
-        <Text variant={"description"} as="span">
+        <Text variant={"title"} as="span">
           For more:{" "}
           <Link href="https://avistaadvisory.com/" color="#122c6c">
             https://avistaadvisory.com/

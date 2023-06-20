@@ -47,5 +47,12 @@ export const linkStyle = {
         color: "rgb(246, 142, 19)",
       },
     },
+    hoverLink: {
+      fontSize: {
+        base: "1.3rem",
+        md: "1.4rem",
+      },
+      color: "var(--blue-color)",
+    },
   },
 };

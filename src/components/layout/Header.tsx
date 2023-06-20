@@ -9,7 +9,6 @@ import {
   Text,
 } from "@chakra-ui/react";
 import MenuListItem from "components/menu/MenuList";
-// import FeatureMenu from "components/menu/FeatureMenu";
 import MenuDrawer from "components/menu/MenuDrawer";
 import { useLocation } from "react-router-dom";
 import { MenuListPage } from "utils/constants";
@@ -39,7 +38,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
       bg={isFixed ? "#fff" : "transparent"}
       transition={"all 0.5s ease"}
       zIndex="10"
-      boxShadow={isFixed ? undefined : "0px 3px 13px 0px rgb(0 0 0 / 26%)"}
+      boxShadow={"0px 3px 13px 0px rgb(0 0 0 / 26%)"}
     >
       <Flex
         w={{ base: "100%", md: "85%" }}
@@ -47,7 +46,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
         h="8rem"
         justifyContent="space-between"
         alignItems={"center"}
-        boxShadow={isFixed ? "0px 3px 13px 0px rgb(0 0 0 / 26%)" : undefined}
+        // boxShadow={isFixed ? "0px 3px 13px 0px rgb(0 0 0 / 26%)" : undefined}
       >
         <Box>
           <Image
@@ -78,6 +77,9 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
                           variant={"linkItem"}
                           href={`/#${sub.url}`}
                           onClick={onClickItem(sub.url)}
+                          _hover={{
+                            color: "var(--orange-color)",
+                          }}
                         >
                           {sub.title}
                         </Link>
@@ -94,85 +96,17 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
                 onClick={onClickItem(el.url)}
                 color={
                   location.pathname === (el.url ?? "temp")
-                    ? "var( --highlight-color)"
-                    : "#252525"
+                    ? "var( --orange-color)"
+                    : "var(--gray-color)"
                 }
+                _hover={{
+                  color: "var(--orange-color)",
+                }}
               >
                 {el.title}
               </Link>
             );
           })}
-          {/* <Link variant={"overlay"} href="#">
-            HOME
-          </Link>
-          <MenuListItem
-            name={
-              <>
-                About us <ChevronDownIcon />
-              </>
-            }
-          >
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                About us
-              </Link>
-            </MenuItem>
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                Our team
-              </Link>
-            </MenuItem>
-
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                Our Pricing
-              </Link>
-            </MenuItem>
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                Portforlio
-              </Link>
-            </MenuItem>
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                Gallery
-              </Link>
-            </MenuItem>
-          </MenuListItem>
-
-          <MenuListItem
-            name={
-              <HStack alignItems="center">
-                <Text>Our services</Text> <ChevronDownIcon />
-              </HStack>
-            }
-          >
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                Corporate Finance
-              </Link>
-            </MenuItem>
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                Financial Advisory Services
-              </Link>
-            </MenuItem>
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                Taxation Services
-              </Link>
-            </MenuItem>
-            <MenuItem>
-              <Link variant={"linkItem"} href="#">
-                Accountancy Services
-              </Link>
-            </MenuItem>
-          </MenuListItem>
-          <Link variant={"overlay"} href="#">
-            BLOG
-          </Link>
-          <FeatureMenu />*/}
-          {/* <Button variant={"btnContact"}>CONTACT</Button> */}
         </HStack>
         <MenuDrawer onClickItem={onClickItem} />
       </Flex>

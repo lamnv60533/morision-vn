@@ -29,7 +29,7 @@ const OurClients = () => {
     },
     {
       image: "7.KonanJapan.jpeg",
-      src: "https://www.hc-kohnan.com/eng/president_message/",
+      src: "https://www.hc-kohnan.com/eng/profile/",
     },
     {
       image: "8.NamAnMarket.jpeg",
@@ -37,7 +37,7 @@ const OurClients = () => {
     },
     {
       image: "9.Auchan.png",
-      src: "https://www.auchan.fr/",
+      src: "https://www.auchan-retail.com/en/",
     },
     {
       image: "10.Ipsen.jpeg",
@@ -45,7 +45,7 @@ const OurClients = () => {
     },
     {
       image: "11.Gintell.jpg",
-      src: "",
+      src: "https://www.gintell.com",
     },
     {
       image: "12.EQUO.png",
@@ -65,11 +65,11 @@ const OurClients = () => {
     },
     {
       image: "16.FusionMaia.png",
-      src: "https://fusionhotelgroup.com/",
+      src: "https://fusionresorts.com",
     },
     {
       image: "17.LifeResortHoiAn.jpg",
-      src: "",
+      src: "https://www.anantara.com/vi/hoi-an",
     },
     {
       image: "18.UtUt.jpeg",
@@ -77,7 +77,7 @@ const OurClients = () => {
     },
     {
       image: "19.MTPEntertainment.jpeg",
-      src: "https://mtptalent.com/#/about-us",
+      src: "https://mtpentertainment.com",
     },
     {
       image: "20.YanNews.jpeg",
@@ -85,11 +85,11 @@ const OurClients = () => {
     },
     {
       image: "21.Blueseed.jpeg",
-      src: "https://blueseed.tv/",
+      src: "https://blueseed.group",
     },
     {
       image: "22.AprilAdvertising.jpeg",
-      src: "#",
+      src: "https://april.com.vn/en/home/",
     },
     {
       image: "23.DataFirst.jpg",
@@ -101,7 +101,7 @@ const OurClients = () => {
     },
     {
       image: "25.Bootloader.jpeg",
-      src: "#",
+      src: "https://bootloader.studio",
     },
     {
       image: "26.Appota.png",

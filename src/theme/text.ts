@@ -8,6 +8,12 @@ export const textStyle = {
         md: "3.8rem",
       },
     },
+    title: {
+      fontSize: {
+        base: "1.6rem",
+        md: "2.5rem",
+      },
+    },
     description: {
       fontSize: {
         base: "1.6rem",

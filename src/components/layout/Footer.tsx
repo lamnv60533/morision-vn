@@ -69,8 +69,9 @@ const Footer = () => {
                 <Flex alignItems={"center"}>
                   <FaAddressCard color="var(--highlight-color)" />{" "}
                   <Text ml="0.5rem">
-                    Adrress: 2nd Floor, Vina Home Building, 39-41 Le Thach,
-                    District 4, Ho Chi Minh City, Vietnam
+                    Adrress: 2<Text as="sup">nd</Text> Floor, Vina Home
+                    Building, 39-41 Le Thach, District 4, Ho Chi Minh City,
+                    Vietnam
                   </Text>
                 </Flex>
               </VStack>

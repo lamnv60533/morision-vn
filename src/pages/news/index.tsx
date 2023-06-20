@@ -66,7 +66,7 @@ const News = () => {
             <VStack py="3rem" alignItems={"flex-start"} spacing="1.5rem">
               {item.header}
               <Link color="#122c6c" href={item.link}>
-                <Text wordBreak={"break-all"} variant={"description"}>
+                <Text wordBreak={"break-all"} variant={"title"}>
                   {item.link}
                 </Text>
               </Link>

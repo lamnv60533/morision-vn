@@ -1,58 +1,99 @@
-import { Box, Center, Image, Stack, Text, VStack } from "@chakra-ui/react";
+import { Box, HStack, Stack, Text, VStack } from "@chakra-ui/react";
 
 const Intro = () => {
   return (
     <Box
       margin="0 auto"
-      py="10rem"
+      py="5rem"
+      pb="10rem"
       w="100%"
       px={{ base: "2rem", md: "7rem" }}
       position={"relative"}
+      // _before={{
+      //   content: "''",
+      //   position: "absolute",
+      //   left: "0",
+      //   top: "50%",
+      //   height: "50%",
+      //   width: "100%",
+      //   backgroundImage: "url(/img/background-3.jpeg)",
+      //   backgroundPosition: "0px 75%",
+      //   backgroundRepeat: "no-repeat",
+      //   backgroundSize: "cover ",
+      //   borderRadius: "1rem",
+      //   zIndex: "-1",
+      // }}
     >
-      <Stack direction={{ md: "row", base: "column" }} spacing={"1rem"}>
+      <Stack
+        direction={{ md: "row", base: "column" }}
+        w="100%"
+        spacing={"1rem"}
+      >
         <VStack alignItems={"flex-start"} spacing="2rem">
           <Text fontSize={"2rem"} fontWeight="bold" color="rgb(246, 142, 19)">
             WE'RE FINANCIAL ADVISORY SERVICES
           </Text>
+
           <Text
-            fontSize={{ base: "5rem", md: "7rem" }}
+            fontSize={{ base: "3rem", md: "5rem" }}
             lineHeight="6.5rem"
             fontWeight="bold"
-            color="var(--primary-text-color)"
+            color="var(--blue-color)"
+            position={"relative"}
+            _before={{
+              content: "''",
+              position: "absolute",
+              left: "0",
+              bottom: "0",
+              top: "calc(100% + 10px)",
+              height: "0.5rem",
+              width: "80%",
+              backgroundColor: "rgb(246, 142, 19) !important",
+            }}
           >
-            H&Q
+            About us
           </Text>
-          <Text variant={"description"}>
-            We are a professional firm providing Strategic Corporate Finance,
-            Financial Advisory Services, M&A, Due Diligence, Accounting and Tax
-            advisory to all economic organizations in various sectors on a
-            national scale.
-          </Text>
-          <Text variant={"description"}>
-            We are an Independent Member of Morison Global, a leading
-            international association of high-quality professional services
-            firms. Underpinned by its values, Morison Global collaborates to
-            serve the cross-border accounting, auditing, tax and consulting
-            needs of its members’ clients.
-          </Text>
+          <HStack w="100%" position="relative" zIndex={1}>
+            <VStack
+              borderRadius={"1.5rem"}
+              border="3px solid var(--orange-color)"
+              alignItems={"flex-start"}
+              spacing="2rem"
+              mt="1rem"
+              w="90%"
+              bg="var(--white-color)"
+              p="3rem"
+            >
+              <Text variant={"title"}>
+                We are a professional firm providing Strategic Corporate
+                Finance, Financial Advisory Services, M&A, Due Diligence,
+                Accounting and Tax advisory to all economic organizations in
+                various sectors on a national scale.
+              </Text>
+              <Text variant={"title"}>
+                We are an Independent Member of Morison Global, a leading
+                international association of high-quality professional services
+                firms. Underpinned by its values, Morison Global collaborates to
+                serve the cross-border accounting, auditing, tax and consulting
+                needs of its members’ clients.
+              </Text>
+              <Text variant={"title"}>
+                We were accredited to be a Strategic Alliance in Vietnam of
+                Avista Advisory Group (“Avista Advisory”), a leading pan-Asian
+                investment bank.
+              </Text>
+            </VStack>
+            <Box
+              w="20%"
+              h="100%"
+              bg="var(--blue-color)"
+              position={"absolute"}
+              top="-3rem"
+              right="0rem"
+              zIndex={-1}
+            ></Box>
+          </HStack>
         </VStack>
-        <Box
-          bgImage={"url(/img/mask.png)"}
-          bgRepeat="no-repeat"
-          bgSize={"contain"}
-          bgPosition="50% 50%"
-          w="100%"
-          height={"100%"}
-          px={{ md: 0, base: "5rem" }}
-        >
-          <Box position="relative" zIndex={1} w="100%">
-            <Box display={"inline-block"} position="relative" w="100%">
-              <Center>
-                <Image src="/img/slider-home.png" className="mask-image" />
-              </Center>
-            </Box>
-          </Box>
-        </Box>
       </Stack>
     </Box>
   );

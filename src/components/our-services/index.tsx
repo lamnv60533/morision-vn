@@ -1,5 +1,5 @@
-import { Box, Grid, GridItem, Image, Stack, Text } from "@chakra-ui/react";
-import CardService from "molecules/CardService";
+import { Box, Grid, GridItem, Stack, Text } from "@chakra-ui/react";
+import ServiceCard from "components/our-services/ServiceCard";
 import { useNavigate } from "react-router-dom";
 import { services } from "utils/constants";
 
@@ -27,7 +27,21 @@ const OurServices = () => {
           <Text fontSize={"1.3rem"} fontWeight="bold" color="rgb(246, 142, 19)">
             OUR SERVICES
           </Text>
-          <Text variant={"header"} color="#122c6c">
+          <Text
+            variant={"header"}
+            color="#122c6c"
+            position={"relative"}
+            _before={{
+              content: "''",
+              position: "absolute",
+              left: "0",
+              bottom: "0",
+              top: "calc(100% + 10px)",
+              height: "0.5rem",
+              width: "50%",
+              backgroundColor: "rgb(246, 142, 19) !important",
+            }}
+          >
             What We Can Do For You
           </Text>
         </Box>
@@ -35,18 +49,20 @@ const OurServices = () => {
 
       <Grid
         templateColumns={{
-          base: "repeat(2, 1fr)",
-          md: "repeat(3, 1fr)",
+          base: "repeat(1, 1fr)",
+          md: "repeat(2, 1fr)",
         }}
-        gap={{ base: 4, sm: 4, md: 6 }}
+        columnGap={{ base: 4, sm: 4, md: 10 }}
+        rowGap={{ base: 8, md: 12 }}
       >
         {services.map((el, index) => (
           <GridItem
             w="100%"
             key={"item" + String(index)}
             onClick={handleNavigate(el.id)}
+            cursor="pointer"
           >
-            <CardService
+            {/* <CardService
               title={el.title}
               icon={
                 <Image
@@ -66,6 +82,11 @@ const OurServices = () => {
               titleProps={{ minH: "unset" }}
               // description={el.descriptions}
               // unorderedList={el.unorderedList}
+            /> */}
+            <ServiceCard
+              title={el.title}
+              src={el.img}
+              description={el.shortDescription}
             />
           </GridItem>
         ))}

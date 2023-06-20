@@ -1,5 +1,4 @@
 import { Flex } from "@chakra-ui/react";
-import AboutUs from "components/about-us";
 import Intro from "components/intro";
 import OurClients from "components/our-clients";
 import OurServices from "components/our-services";
@@ -19,7 +18,6 @@ const Home = () => {
       >
         <OurServices />
         <OurClients />
-        <AboutUs />
       </Flex>
     </>
   );

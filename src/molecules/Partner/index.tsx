@@ -28,6 +28,10 @@ const Partner = ({
       padding="1rem"
       borderRadius={"5px"}
       cursor="pointer"
+      transition="transform .2s"
+      _hover={{
+        transform: "scale(1.05)",
+      }}
       onClick={onNavigate}
     >
       <Box

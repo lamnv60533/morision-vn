@@ -130,6 +130,8 @@ export const services = [
   {
     title: "Corporate Finance",
     img: "/img/services/CorporateFinance.jpeg",
+    shortDescription:
+      "Our core skills allow us to advise our clients on corporate restructuring and debt refinancing projects.",
     descriptions: [
       "Buying a company, putting your own up for sale or listing it on a stock exchange can be challenging but our experts can support you along the way.",
       "Corporate and Financial Restructuring",
@@ -148,6 +150,8 @@ export const services = [
   {
     title: "Financial Advisory Services",
     img: "/img/services/FinancialAdvisoryServices.webp",
+    shortDescription:
+      "We offer consulting and financial outlook and forecasting. Encompassing feasibility studies and valuations; and advice on start-ups.",
     descriptions: [
       "We offer consulting and financial outlook and forecasting. Encompassing feasibility studies and valuations; and advice on start-ups.",
     ],
@@ -162,6 +166,8 @@ export const services = [
   {
     title: "Taxation Services",
     img: "/img/services/TaxationServices.jpeg",
+    shortDescription:
+      "Having a responsive advisory like us will help your business with the delivery of practical, relevant and cost effective solutions.",
     descriptions: [
       "Having a responsive advisory like us will help your business with the delivery of practical, relevant and cost effective solutions.",
     ],
@@ -179,6 +185,8 @@ export const services = [
   {
     title: "Accountancy Services",
     img: "/img/services/AccountancyServices.jpeg",
+    shortDescription:
+      "Our team of experts are also qualified professionals to assist you to prepare complex financial reporting in accordance with VAS and IFRS.",
     descriptions: [
       "Our team of experts are also qualified professionals to assist you to prepare complex financial reporting in accordance with VAS and IFRS.",
       "We will ensure that you are are compliant and that you fulfil your reporting and regulatory requirements, but they will do more. They can provide you with the insight to plan ahead and grow your business.",
@@ -193,6 +201,8 @@ export const services = [
   {
     title: "Payroll Services",
     img: "/img/services/PayrollServices.jpeg",
+    shortDescription:
+      "Payroll calculation requires great concentration and a lot of time to ensure accuracy in all numbers. Our team of Professionals will take care of your people so that you can focus on growing your business.",
     unorderedList: [
       "Prepare and submit initial declaration to the Social Insurance Department;",
       "Prepare and calculate monthly payroll for the Company’s staff;",
@@ -204,6 +214,8 @@ export const services = [
   {
     title: "Business Start Up Services",
     img: "/img/services/BusinessStartUpServices.jpeg",
+    shortDescription:
+      "Providing peace of mind when starting something new and ensuring your new venture runs smoothly from start to finish.",
     descriptions: [
       "Providing peace of mind when starting something new and ensuring your new venture runs smoothly from start to finish.",
     ],
@@ -217,6 +229,8 @@ export const services = [
   {
     title: "Due Dilligence",
     img: "/img/services/DueDilligence.jpeg",
+    shortDescription:
+      "Financial and Tax due diligence help buyers, sellers and investors understand tax structuring options, identifying potential risks and comparing alternative deal structures that could meet each parties’ expectations.",
     unorderedList: [
       "Special comprehensive or limited review of financial and tax requirements of the Investor, in order to serve the process of investment, acquisition and merger of enterprises;",
       "Financial due diligence including analyzing internal control procedures for accounting and financial reporting systems to provide investors with a certain degree of confidence in the financial reports of the business.",
@@ -226,6 +240,8 @@ export const services = [
   {
     title: "Risk Advisory Services",
     img: "/img/services/RiskAdvisoryServices.jpeg",
+    shortDescription:
+      "Helps companies improve process efficiency, fraud detection, internal control and regulatory compliance.",
     descriptions: [
       "Providing peace of mind when starting something new and ensuring your new venture runs smoothly from start to finish.",
     ],
