@@ -330,3 +330,56 @@ const Template = () => {
   );
 };
 export default Template;
+
+// <VStack
+//   w={"100%"}
+//   minW={{ base: "20rem", md: "30rem" }}
+//   h={{ base: "30rem", md: "40rem" }}
+//   bg="white"
+//   boxShadow={"0 20px 70px -10px rgba(8,40,85,.4)"}
+//   color="var(--blue-color)"
+//   position="relative"
+//   alignItems="flex-start"
+//   borderTopRadius={"7rem"}
+//   borderBottomRadius="1.5rem"
+//   border="3px solid var(--orange-color)"
+// >
+//   <Box
+//     position={"absolute"}
+//     h={{ base: "20rem", md: "30rem" }}
+//     w={{ base: "20rem", md: "30rem" }}
+//     top="0%"
+//     transform={"translateY(-50%)"}
+//   >
+//     <Avatar
+//       h={{ base: "20rem", md: "30rem" }}
+//       w={{ base: "20rem", md: "30rem" }}
+//       src={src}
+//       border="2px solid black"
+//     />
+//   </Box>
+
+//   <Flex
+//     flexDirection={"column"}
+//     padding="2rem"
+//     boxSizing="border-box"
+//     flex={1}
+//     w={{ base: "20rem", md: "30rem" }}
+//     pt="20rem"
+//     justifyContent={"center"}
+//   >
+//     <Text
+//       variant="title"
+//       color="var(--blue-color)"
+//       fontWeight={"bold"}
+//       className="service-title"
+//       textAlign={"center"}
+//     >
+//       {name}
+//     </Text>
+
+//     <Text variant={"sub"} flex={1} py="1rem" textAlign={"center"}>
+//       {position}
+//     </Text>
+//   </Flex>
+// </VStack>

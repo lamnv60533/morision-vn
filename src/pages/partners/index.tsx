@@ -1,25 +1,23 @@
 import {
   Box,
   Flex,
-  Grid,
-  GridItem,
   Link,
   Stack,
+  Tab,
+  TabIndicator,
+  TabList,
+  TabPanel,
+  TabPanels,
+  Tabs,
   Text,
   VStack,
 } from "@chakra-ui/react";
-import Partner from "molecules/Partner";
-import { useMemo, useState } from "react";
 
 const OurPartners = () => {
-  const [selected, setSelected] = useState(0);
-  const onSelect = (index: number) => () => {
-    setSelected(index);
-  };
   const partners = [
     {
       title: "Morison Global",
-      img: "/img/partners/morison.png",
+      img: "/img/partners/morisonglobal_logo.svg",
       link: "https://www.morisonglobal.com/",
       description: [
         "Morison Global is a leading international association of high-quality, independently owned and managed professional services firms.",
@@ -31,7 +29,7 @@ const OurPartners = () => {
     },
     {
       title: "Avista Advisory",
-      img: "/img/partners/avista.png",
+      img: "/img/partners/Avista-Logo.png",
       link: "https://avistaadvisory.com/",
       description: [
         "Avista Advisory is a boutique Investment Banking advisory firm, which over the last two decades has established itself as a well-entrenched and proven franchise across India & Southeast Asia. ",
@@ -41,7 +39,7 @@ const OurPartners = () => {
     },
     {
       title: "Viet & Co Auditing",
-      img: "/img/partners/vietco.png",
+      img: "/img/partners/vietco-logo.png",
       link: "http://vnco.com.vn",
       description: [
         "Viet & Co was incorporated as a privately-owned professional service firm providing accounting and auditing, consulting, and tax advisory services to all economic organizations in various sectors on a national scale.	",
@@ -50,31 +48,6 @@ const OurPartners = () => {
       ],
     },
   ];
-
-  const detail = useMemo(() => {
-    const item = partners[selected];
-    return (
-      <VStack py="3rem" alignItems={"flex-start"} spacing="1.5rem">
-        <Text
-          color="var(--primary-text-color)"
-          fontWeight={"bold"}
-          textAlign="center"
-          variant="header"
-        >
-          {item.title}
-        </Text>
-        <Link href={item.link} color="#122c6c" pb="2rem">
-          <Text variant="description">{item.link}</Text>
-        </Link>
-        {item.description.map((el, _index) => (
-          <Text variant={"title"} key={String(_index) + "des"}>
-            {el}
-          </Text>
-        ))}
-      </VStack>
-    );
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selected]);
 
   return (
     <>
@@ -93,7 +66,8 @@ const OurPartners = () => {
             spacing={"1rem"}
             justifyContent="left"
             alignItems={"left"}
-            my="4rem"
+            py="4rem"
+            px="1rem"
           >
             <Box px={{ base: "2rem", md: 0 }}>
               <Text
@@ -103,42 +77,108 @@ const OurPartners = () => {
               >
                 REFERENCES
               </Text>
-              <Text variant={"header"} fontWeight="bold" color="#122c6c">
+              <Text
+                variant={"header"}
+                fontWeight="bold"
+                color="#122c6c"
+                position={"relative"}
+                _before={{
+                  content: "''",
+                  position: "absolute",
+                  left: "0",
+                  bottom: "0",
+                  top: "calc(100% + 10px)",
+                  height: "0.5rem",
+                  width: "10rem",
+                  backgroundColor: "rgb(246, 142, 19) !important",
+                }}
+              >
                 Our Partners
               </Text>
             </Box>
           </Stack>
+          <Tabs isFitted variant="unstyled" mt="4rem">
+            <TabList>
+              {partners.map((item) => (
+                <Tab>
+                  <Box
+                    backgroundImage={`url('${item.img}')`}
+                    backgroundRepeat="no-repeat"
+                    backgroundSize="contain"
+                    backgroundAttachment="scroll"
+                    backgroundPosition="50% 50%"
+                    h={{ base: "5rem", md: "7rem" }}
+                    w="80%"
+                    position={"relative"}
+                  ></Box>
+                </Tab>
+              ))}
+            </TabList>
 
-          <Grid
-            templateColumns={{
-              sm: "repeat(1, 1fr)",
-              md: "repeat(3, 1fr)",
-            }}
-            gap={{ base: 4, sm: 4, md: 10 }}
-          >
-            {partners.map((el, index) => (
-              <GridItem
-                w="100%"
-                cursor={"pointer"}
-                key={String(index)}
-                onClick={onSelect(index)}
-              >
-                <Partner
-                  p="1rem"
-                  w="100%"
-                  h="12rem"
-                  isSelect={index === selected}
-                  overflow={"hidden"}
-                  src={el.img}
-                  imgProps={{
-                    fit: "none",
-                  }}
-                />
-              </GridItem>
-            ))}
-          </Grid>
+            <TabIndicator
+              mt="1.5px"
+              height="0.5rem"
+              bg="var(--orange-color)"
+              borderRadius="1px"
+            />
+            <TabPanels>
+              {partners.map((item) => (
+                <TabPanel>
+                  <VStack py="3rem" alignItems={"flex-start"} spacing="1.5rem">
+                    <Box position={"relative"} w="100%" my="2rem">
+                      <Box
+                        w="100%"
+                        h="1rem"
+                        _before={{
+                          content: "''",
+                          display: "block",
+                          position: "absolute",
+                          left: 0,
+                          right: 0,
+                          bottom: 0,
+                          width: "100%",
+                          height: "4rem",
+                          backgroundImage: "url('/img/dots-bg-repeat.png')",
+                          backgroundRepeat: "repeat-x",
+                          backgroundSize: "contain",
+                        }}
+                      ></Box>
+                    </Box>
+                    <VStack
+                      alignItems={"flex-start"}
+                      spacing="0"
+                      borderLeft="0.5rem solid var(--orange-color)"
+                      pl="1rem"
+                      w="100%"
+                      bg="rgb(237,242,247)"
+                    >
+                      <Text
+                        color="var(--primary-text-color)"
+                        fontWeight={"bold"}
+                        textAlign="center"
+                        variant="header"
+                      >
+                        {item.title}
+                      </Text>
+                      <Link href={item.link} fontStyle="italic" color="#122c6c">
+                        <Text variant="description">{item.link}</Text>
+                      </Link>
+                    </VStack>
 
-          {detail}
+                    {item.description.map((el, _index) => (
+                      <Text
+                        variant={"description"}
+                        color="black"
+                        key={String(_index) + "des"}
+                      >
+                        {el}
+                      </Text>
+                    ))}
+                  </VStack>
+                </TabPanel>
+              ))}
+            </TabPanels>
+          </Tabs>
         </Box>
       </Flex>
     </>

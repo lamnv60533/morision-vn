@@ -24,8 +24,16 @@ const theme = extendTheme({
     },
   },
   breakpoints: {
-    base: "320px",
-    md: "950px",
+    base: "0px",
+    xs: "320px",
+    sm: "375px",
+    "2sm": "700px",
+    md: "850px",
+    lg: "950px",
+    "2lg": "1100px",
+    xl: "1280px",
+    "2xl": "1450px",
+    "3xl": "1536px",
   },
   components: {
     Link: linkStyle,

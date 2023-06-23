@@ -6,10 +6,12 @@ import {
   Collapse,
   Divider,
   Link,
+  LinkProps,
   StackProps,
   useDisclosure,
   VStack,
 } from "@chakra-ui/react";
+import { useLocation } from "react-router-dom";
 
 interface Props {
   title?: string;
@@ -21,8 +23,12 @@ interface Props {
       url?: string;
     }[];
   }[];
+  isOpen?: boolean;
+  hasArrow?: boolean;
   listProps?: StackProps;
   buttonProps?: ButtonProps;
+  linkProps?: LinkProps;
+  onToggle?: () => void;
   onClickItem: (id?: string) => () => void;
 }
 
@@ -30,16 +36,27 @@ const MenuCollapse = ({
   title,
   items,
   listProps,
+  linkProps,
   buttonProps,
+  hasArrow = true,
+  isOpen: _isOpen,
+  onToggle: _onToggle,
   onClickItem,
 }: Props) => {
-  const { isOpen, onToggle } = useDisclosure();
+  const { isOpen, onToggle } = useDisclosure({ defaultIsOpen: _isOpen });
+  const location = useLocation();
 
   return (
     <>
-      <Button variant={"btnCollapse"} onClick={onToggle} {...buttonProps}>
+      <Button
+        variant={"btnCollapse"}
+        onClick={_onToggle ?? onToggle}
+        {...buttonProps}
+      >
         {title}
-        <ChevronDownIcon transform={isOpen ? "unset" : "rotate(-90deg)"} />
+        {hasArrow && (
+          <ChevronDownIcon transform={isOpen ? "unset" : "rotate(-90deg)"} />
+        )}
       </Button>
       <Collapse in={isOpen} animateOpacity>
         <VStack ml="1rem" divider={<Divider />} w="25rem" {...listProps}>
@@ -58,11 +75,16 @@ const MenuCollapse = ({
             return (
               <Link
                 variant={"linkItem"}
-                href={`/#${el.url}`}
                 opacity="0.7"
                 w="100%"
                 key={String(index)}
                 onClick={onClickItem(el.url)}
+                {...linkProps}
+                color={
+                  location.pathname.includes(el.url ?? "temp")
+                    ? "var(--orange-color)"
+                    : linkProps?.color ?? "var(--gray-color)"
+                }
               >
                 {el.title}
               </Link>

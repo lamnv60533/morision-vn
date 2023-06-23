@@ -1,31 +1,12 @@
 import { ChevronDownIcon } from "@chakra-ui/icons";
-import {
-  Box,
-  Flex,
-  HStack,
-  Image,
-  Link,
-  MenuItem,
-  Text,
-} from "@chakra-ui/react";
-import MenuListItem from "components/menu/MenuList";
+import { Flex, HStack, Image, Link, MenuItem, Text } from "@chakra-ui/react";
 import MenuDrawer from "components/menu/MenuDrawer";
+import MenuListItem from "components/menu/MenuList";
 import { useLocation } from "react-router-dom";
 import { MenuListPage } from "utils/constants";
+import { routes } from "utils/routes";
 
 const Header = ({ isFixed }: { isFixed?: boolean }) => {
-  const onClickItem = (id?: string) => () => {
-    const current = document.getElementById(id ?? "id");
-    const container = document.getElementById("root-container");
-    const { top } = current?.getBoundingClientRect() ?? { top: 0 };
-
-    if (current && container)
-      container.scrollTo({
-        top: container?.scrollTop + top,
-        behavior: "smooth",
-      });
-  };
-
   const location = useLocation();
 
   return (
@@ -44,18 +25,17 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
         w={{ base: "100%", md: "100%" }}
         bg={"#fff"}
         h="8rem"
-        px="8.5rem"
+        px={{ md: "8.5rem", base: "1.5rem" }}
         justifyContent="space-between"
         alignItems={"center"}
-        // boxShadow={isFixed ? "0px 3px 13px 0px rgb(0 0 0 / 26%)" : undefined}
       >
-        <Box>
+        <Link href={routes.Home}>
           <Image
             h="4.5rem"
             src="/img/logo-tax-1.png"
             marginLeft={"2rem"}
           ></Image>
-        </Box>
+        </Link>
         <HStack px="1.5rem" display={{ base: "none", md: "flex" }}>
           {MenuListPage.map((el) => {
             if (el.items && el.items.length > 0)
@@ -65,7 +45,14 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
                   <MenuListItem
                     key={el.title}
                     name={
-                      <HStack alignItems={"center"}>
+                      <HStack
+                        alignItems={"center"}
+                        color={
+                          location.pathname.includes(el.url ?? "sup")
+                            ? "var( --orange-color)"
+                            : "var(--gray-color)"
+                        }
+                      >
                         <Text>{el.title} </Text>
                         <ChevronDownIcon />
                       </HStack>
@@ -74,13 +61,17 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
                     {el.items.map((sub) => (
                       <MenuItem>
                         <Link
-                          key={`#${sub.url}`}
+                          key={`${sub.url}`}
                           variant={"linkItem"}
-                          href={`/#${sub.url}`}
-                          onClick={onClickItem(sub.url)}
+                          href={`${el.url}${sub.url}`}
                           _hover={{
                             color: "var(--orange-color)",
                           }}
+                          color={
+                            location.pathname.includes(`${el.url}${sub.url}`)
+                              ? "var( --orange-color)"
+                              : "var(--gray-color)"
+                          }
                         >
                           {sub.title}
                         </Link>
@@ -94,7 +85,6 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
                 key={el.title}
                 variant={"overlay"}
                 href={el.url}
-                onClick={onClickItem(el.url)}
                 color={
                   location.pathname === (el.url ?? "temp")
                     ? "var( --orange-color)"
@@ -109,7 +99,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
             );
           })}
         </HStack>
-        <MenuDrawer onClickItem={onClickItem} />
+        <MenuDrawer />
       </Flex>
     </Flex>
   );

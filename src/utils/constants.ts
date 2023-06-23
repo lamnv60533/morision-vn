@@ -7,13 +7,15 @@ export const MenuListPage = [
   },
   {
     title: "About us",
+    url: routes.AboutUs,
     items: [
-      { title: "About us", url: routes.AboutUs },
+      { title: "About us", url: "/about-us" },
       { title: "Our team", url: routes.AboutTeam },
     ],
   },
   {
     title: "Our services",
+    url: routes.ServiceDetail,
     items: [
       {
         title: "Corporate Finance",

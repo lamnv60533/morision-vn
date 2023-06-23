@@ -1,16 +1,25 @@
-import { Box, BoxProps, Center, Image, ImageProps } from "@chakra-ui/react";
+import {
+  Box,
+  BoxProps,
+  Center,
+  CenterProps,
+  Image,
+  ImageProps,
+} from "@chakra-ui/react";
 
 const Partner = ({
   src,
   isSelect,
   imgProps,
   partnerSite,
+  containerProps,
   ...rest
 }: {
   src: string;
   imgProps?: ImageProps;
   isSelect?: boolean;
   partnerSite?: string;
+  containerProps?: CenterProps;
 } & BoxProps) => {
   const onNavigate = () => {
     if (partnerSite) {
@@ -20,22 +29,15 @@ const Partner = ({
   return (
     <Center
       w="100%"
-      // boxShadow={
-      //   isSelect
-      //     ? "0px 3px 13px 0px var(--highlight-color)"
-      //     : "0px 3px 13px 0px rgb(0 0 0 / 26%)"
-      // }
       h="100%"
       _hover={{
-        boxShadow: isSelect
-          ? "0px 3px 13px 0px var(--highlight-color)"
-          : "0 20px 70px -10px rgba(8,40,85,.4)",
+        boxShadow: "0 0 15px rgba(8,40,85,.4)",
         transform: "scale(1.05)",
       }}
       padding="1rem"
-      // borderRadius={"5px"}
       cursor="pointer"
       transition="transform .2s"
+      {...containerProps}
       onClick={onNavigate}
     >
       <Box

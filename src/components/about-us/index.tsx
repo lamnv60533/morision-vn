@@ -13,7 +13,6 @@ import { routes } from "utils/routes";
 const AboutUs = () => {
   return (
     <Box
-      // bg="var(--primary-bg-color)"
       w={"100%"}
       px={{ base: "2rem", md: "7rem" }}
       pt="2rem"

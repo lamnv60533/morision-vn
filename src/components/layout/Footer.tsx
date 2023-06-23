@@ -18,6 +18,7 @@ import { FaClock, FaLinkedin } from "react-icons/fa";
 
 import { GrMail } from "react-icons/gr";
 import { services } from "utils/constants";
+import { routes } from "utils/routes";
 
 const SocialWraper: React.FC<CenterProps> = ({ children }) => {
   return (
@@ -51,7 +52,7 @@ const Footer = () => {
         px={{ base: "2rem", md: 0 }}
       >
         <Wrap spacing={"1rem"} justify="space-between" w="100%">
-          <WrapItem w={{ base: "90%", md: "calc(50% - 1rem)" }}>
+          <WrapItem w={{ base: "90%", "2lg": "calc(50% - 1rem)" }}>
             <CellFooter
               title="Contact us"
               content={
@@ -84,7 +85,7 @@ const Footer = () => {
               }
             />
           </WrapItem>
-          <WrapItem w={{ base: "90%", md: "20%" }}>
+          <WrapItem w={{ base: "90%", "2lg": "20%" }}>
             <CellFooter
               title="Our services"
               content={
@@ -94,7 +95,7 @@ const Footer = () => {
                       <Link
                         key={el.id}
                         variant={"footerLink"}
-                        href="#"
+                        href={`${routes.ServiceDetail}${el.id}`}
                         color="var(--blue-color)"
                         fontSize={{ base: "1.2rem", md: "1.6rem" }}
                         whiteSpace="nowrap"
@@ -107,7 +108,7 @@ const Footer = () => {
               }
             />
           </WrapItem>
-          <WrapItem flex={"1"}>
+          <WrapItem w={{ base: "90%", "2lg": "28%" }}>
             <Box
               as="iframe"
               src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d244.97612771585491!2d106.70627610798198!3d10.763891857572077!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f697a37d2e7%3A0xde473654665c5f2!2zU-G7kSAzOSwgNDEgTMOqIFRo4bqhY2gsIFBoxrDhu51uZyAxMiwgUXXhuq1uIDQsIFRow6BuaCBwaOG7kSBI4buTIENow60gTWluaCA3MDAwMDAsIFZpZXRuYW0!5e0!3m2!1sen!2sus!4v1687286509111!5m2!1sen!2sus"

@@ -1,6 +1,5 @@
 import { Box, Stack, Text, Wrap, WrapItem } from "@chakra-ui/react";
 import Partner from "molecules/Partner";
-import ShapeDivider from "molecules/ShapeDivider";
 
 const OurClients = () => {
   const partners = [
@@ -150,7 +149,25 @@ const OurClients = () => {
   return (
     <>
       <Box w={"100%"} px={{ base: "2rem", md: "7rem" }} pt="2rem" pb="4rem">
-        <ShapeDivider />
+        <Box position={"relative"} w="100%" my="2rem">
+          <Box
+            w="100%"
+            h="1rem"
+            _before={{
+              content: "''",
+              display: "block",
+              position: "absolute",
+              left: 0,
+              right: 0,
+              bottom: 0,
+              width: "100%",
+              height: "4rem",
+              backgroundImage: "url('/img/dots-bg-repeat.png')",
+              backgroundRepeat: "repeat-x",
+              backgroundSize: "contain",
+            }}
+          ></Box>
+        </Box>
         <Stack
           direction={{ md: "row", base: "column" }}
           spacing={"1rem"}

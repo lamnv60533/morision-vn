@@ -7,24 +7,22 @@ import {
   VStack,
   Image,
 } from "@chakra-ui/react";
-import ShapeDivider from "molecules/ShapeDivider";
 
 const Intro = () => {
   return (
     <Box
       margin="0 auto"
       py="5rem"
-      pb="10rem"
       w="100%"
       px={{ base: "2rem", md: "7rem" }}
       position={"relative"}
     >
-      <ShapeDivider />
       <Stack
         direction={{ md: "row", base: "column" }}
         w="100%"
         spacing={"1rem"}
         alignItems="center"
+        justifyContent={"space-between"}
       >
         <VStack alignItems={"flex-start"} spacing="2rem" w={"100%"}>
           <Text fontSize={"2rem"} fontWeight="bold" color="rgb(246, 142, 19)">
@@ -48,7 +46,7 @@ const Intro = () => {
               backgroundColor: "rgb(246, 142, 19) !important",
             }}
           >
-            About us
+            H&Q Advisory
           </Text>
           <HStack w="100%" position="relative" zIndex={1}>
             <VStack
@@ -80,7 +78,7 @@ const Intro = () => {
           bgRepeat="no-repeat"
           bgSize={"contain"}
           bgPosition="50% 50%"
-          w={{ base: "70%", md: "100%" }}
+          w={{ base: "100%", "2sm": "80%", xl: "70%" }}
           height={"100%"}
         >
           <Box position="relative" zIndex={1} w="100%">
