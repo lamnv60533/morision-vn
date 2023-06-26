@@ -25,10 +25,6 @@ const Intro = () => {
         justifyContent={"space-between"}
       >
         <VStack alignItems={"flex-start"} spacing="2rem" w={"100%"}>
-          <Text fontSize={"2rem"} fontWeight="bold" color="rgb(246, 142, 19)">
-            WE'RE FINANCIAL ADVISORY SERVICES
-          </Text>
-
           <Text
             fontSize={{ base: "3rem", md: "5rem" }}
             lineHeight="6.5rem"
@@ -73,6 +69,8 @@ const Intro = () => {
             </VStack>
           </HStack>
         </VStack>
+        {/* 
+        TBD
         <Box
           bgImage={"url(/img/mask.png)"}
           bgRepeat="no-repeat"
@@ -88,7 +86,7 @@ const Intro = () => {
               </Center>
             </Box>
           </Box>
-        </Box>
+        </Box> */}
       </Stack>
     </Box>
   );

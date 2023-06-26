@@ -57,7 +57,7 @@ const OurTeams = () => {
       ],
     },
     {
-      name: "TUAN NGUYEN L.Q",
+      name: "TUAN NGUYEN",
       src: "/img/profile/Tuan.jpg",
       position: "Advisory Partner",
       description: [

@@ -9,7 +9,7 @@ const News = () => {
       description:
         "Morison Global has further strengthened its representation in Vietnam by welcoming H&Q Advisory, an accounting, corporate finance and consulting firm located in Ho Chi Minh City...",
       link: "https://www.morisonglobal.com/news/morison-global-welcomes-vietnam-firm-h-q-audit-advisory",
-      src: "/img/news/syncrony.avif",
+      src: "/img/partners/morisonglobal_logo.svg",
       newsDate: "2023/03/23",
     },
     {
@@ -18,7 +18,7 @@ const News = () => {
       description:
         "Avista Advisory Group proudly announces its strategic alliance with H&Q Advisory, Vietnam. This strategic alliance will strengthen the resources and mandate execution capabilities of both the companies...  ",
       link: "https://www.linkedin.com/feed/update/urn:li:activity:6946094433268301825/",
-      src: "/img/news/syncrony.avif",
+      src: "/img/partners/Avista-Logo.png",
       newsDate: "2023/03/23",
     },
   ];

@@ -26,6 +26,10 @@ export const MenuListPage = [
         url: routes.FinancialAdvisoryServices,
       },
       {
+        title: "Due Dilligence",
+        url: routes.DueDilligence,
+      },
+      {
         title: "Taxation Services",
         url: routes.TaxationServices,
       },
@@ -41,10 +45,7 @@ export const MenuListPage = [
         title: "Business Start Up Services",
         url: routes.BusinessStartUpServices,
       },
-      {
-        title: "Due Dilligence",
-        url: routes.DueDilligence,
-      },
+
       {
         title: "Risk Advisory Services",
         url: routes.RiskAdvisoryServices,
@@ -135,12 +136,9 @@ export const services = [
     shortDescription:
       "Our core skills allow us to advise our clients on corporate restructuring and debt refinancing projects.",
     descriptions: [
-      "Buying a company, putting your own up for sale or listing it on a stock exchange can be challenging but our experts can support you along the way.",
-      "Corporate and Financial Restructuring",
-      "Our core skills allow us to advise our clients on corporate restructuring and debt refinancing projects. We can work on situations involving:",
-      "Refinancing of existing debt facilities",
-      "Optimization of capital structure",
-      "M&A solutions as part of corporate restructuring, including JV restructuring or dissolution and disposal of businesses and assets",
+      "Our core skills allow us to advise our clients on corporate restructuring and debt refinancing projects.",
+      "We are well positioned globally to help you with your cross-border transactions to ensure that they execute smoothly, ensuring time critical milestones are met and therefore providing you and your investors with confidence.",
+      "We can work on situations involving:",
     ],
     unorderedList: [
       "Refinancing of existing debt facilities",
@@ -161,9 +159,25 @@ export const services = [
       "Planning financial budget, implementing and monitoring the financial activities;",
       "Recurrently analyzing the financial status to verify any strength and weakness;",
       "Researching and raising the capital from investors and funds;",
-      "Optimization of capital structure",
+      "Refinancing of existing debt facilities;",
+      "Optimization of capital structure.",
     ],
     id: routes.FinancialAdvisoryServices,
+  },
+  {
+    title: "Due Dilligence",
+    img: "/img/services/DueDilligence.jpeg",
+    shortDescription:
+      "Financial and Tax due diligence help buyers, sellers and a range of financial institutions and private investors understand current and future tax structuring options, identifying potential risks, and comparing alternative deal structures that could meet each parties’ expectations.",
+    descriptions: [
+      "Financial and Tax due diligence help buyers, sellers and a range of financial institutions and private investors understand current and future tax structuring options, identifying potential risks, and comparing alternative deal structures that could meet each parties’ expectations.",
+    ],
+    unorderedList: [
+      "Special comprehensive or limited review of financial and tax requirements of the Investor, in order to serve the process of investment, acquisition and merger of enterprises;",
+      "Tax health check;",
+      "Financial due diligence including analyzing internal control procedures for accounting and financial reporting systems to provide investors with a certain degree of confidence in the financial reports of the business.",
+    ],
+    id: routes.DueDilligence,
   },
   {
     title: "Taxation Services",
@@ -191,12 +205,12 @@ export const services = [
       "Our team of experts are also qualified professionals to assist you to prepare complex financial reporting in accordance with VAS and IFRS.",
     descriptions: [
       "Our team of experts are also qualified professionals to assist you to prepare complex financial reporting in accordance with VAS and IFRS.",
-      "We will ensure that you are are compliant and that you fulfil your reporting and regulatory requirements, but they will do more. They can provide you with the insight to plan ahead and grow your business.",
+      "We will ensure that you are compliant and that you fulfill your reporting and regulatory requirements, but we will do more. We can provide you with the insight to plan ahead and grow your business.",
     ],
     unorderedList: [
       "Design and implementation of accounting system to meet the Company’s management requirements, specific international requirements of overseas holding company and in accordance with Vietnamese Accounting System and Standards;",
       "Compilation of monthly/quarterly/annually financial statements;",
-      "International and Vietnamese accounting advice and assistance. ",
+      "International and Vietnamese accounting advice and assistance.",
     ],
     id: routes.AccountancyServices,
   },
@@ -205,6 +219,9 @@ export const services = [
     img: "/img/services/PayrollServices.jpeg",
     shortDescription:
       "Payroll calculation requires great concentration and a lot of time to ensure accuracy in all numbers. Our team of Professionals will take care of your people so that you can focus on growing your business.",
+    descriptions: [
+      "Payroll calculation requires great concentration and a lot of time to ensure accuracy in all numbers. Our team of Professionals will take care of your people so that you can focus on growing your business.",
+    ],
     unorderedList: [
       "Prepare and submit initial declaration to the Social Insurance Department;",
       "Prepare and calculate monthly payroll for the Company’s staff;",
@@ -228,28 +245,18 @@ export const services = [
     ],
     id: routes.BusinessStartUpServices,
   },
-  {
-    title: "Due Dilligence",
-    img: "/img/services/DueDilligence.jpeg",
-    shortDescription:
-      "Financial and Tax due diligence help buyers, sellers and investors understand tax structuring options, identifying potential risks and comparing alternative deal structures that could meet each parties’ expectations.",
-    unorderedList: [
-      "Special comprehensive or limited review of financial and tax requirements of the Investor, in order to serve the process of investment, acquisition and merger of enterprises;",
-      "Financial due diligence including analyzing internal control procedures for accounting and financial reporting systems to provide investors with a certain degree of confidence in the financial reports of the business.",
-    ],
-    id: routes.DueDilligence,
-  },
+
   {
     title: "Risk Advisory Services",
     img: "/img/services/Risk_Advisory_Services.jpeg",
     shortDescription:
       "Helps companies improve process efficiency, fraud detection, internal control and regulatory compliance.",
     descriptions: [
-      "Providing peace of mind when starting something new and ensuring your new venture runs smoothly from start to finish.",
+      "Helps companies improve process efficiency, fraud detection, internal control and regulatory compliance.",
     ],
     unorderedList: [
       "Internal audit advisory services on identifying better management practices and implementing effective controls and compliance processes;",
-      "Risk and internal control review services, including the review, design, implementation and maintenance of internal controls relevant to the business operations and the preparation and presentation of the financial statements to prevent fraud.",
+      "Risk and internal control review services, including the review, design, implementation and maintenance of internal controls relevant to the business operations and the preparation of the financial statements to prevent fraud.",
     ],
     id: routes.RiskAdvisoryServices,
   },
