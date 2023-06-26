@@ -12,11 +12,11 @@ const LayoutContainer = () => {
   useEffect(() => {
     const current = contentRef?.current;
     const handleScroll = (e: any) => {
-      if (e.target?.scrollTop > 150) {
+      if (e.target?.scrollTop > 100) {
         setFixed(true);
         return;
       }
-      if (e.target?.scrollTop <= 150) {
+      if (e.target?.scrollTop <= 100) {
         setFixed(false);
         return;
       }
@@ -41,7 +41,7 @@ const LayoutContainer = () => {
       id="root-container"
     >
       <Header isFixed={isFixed} />
-      <Flex flex={1} flexDir="column" position={"relative"}>
+      <Flex flex={1} flexDir="column" position={"relative"} px="1.5rem">
         <Outlet />
       </Flex>
       <Divider />

@@ -27,7 +27,7 @@ const MenuListItem: React.FC<MenuListProps & Props> = ({ name, children }) => {
         padding="0 1.5rem"
         fontSize="1.4rem"
         _hover={{
-          color: "#f68e13",
+          color: "var(--orange-color)",
         }}
         display="flex"
       >

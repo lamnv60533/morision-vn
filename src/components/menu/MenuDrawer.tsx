@@ -15,17 +15,28 @@ import {
 import MenuCollapse from "components/menu/MenuCollapse";
 import React from "react";
 import { MdOutlineMenu } from "react-icons/md";
-import { useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { MenuListPage } from "utils/constants";
 
 const MenuDrawer = ({
   onClickItem,
 }: {
-  onClickItem: (id?: string) => () => void;
+  onClickItem?: (id?: string) => () => void;
 }) => {
   const { isOpen, onOpen, onClose } = useDisclosure();
   const location = useLocation();
   const btnRef = React.useRef(null);
+  const navigate = useNavigate();
+
+  const handleClickMenu = (id: string) => () => {
+    onClose();
+    setTimeout(() => {
+      if (onClickItem) onClickItem(id)();
+      else navigate(id);
+    }, 300);
+
+    // ;
+  };
   return (
     <Box display={{ base: "flex", md: "none !important" }}>
       <Button
@@ -66,7 +77,9 @@ const MenuDrawer = ({
                       <MenuCollapse
                         title={el.title}
                         items={el.items}
-                        onClickItem={onClickItem}
+                        onClickItem={(id) => () => {
+                          handleClickMenu(`${el.url}${id}`)();
+                        }}
                       />
                     )
                   );
@@ -75,7 +88,7 @@ const MenuDrawer = ({
                     key={el.title}
                     variant={"linkDrawer"}
                     href={el.url}
-                    onClick={onClickItem(el.url)}
+                    onClick={handleClickMenu(el.url)}
                     color={
                       location.pathname === (el.url ?? "temp")
                         ? "var( --highlight-color)"
