@@ -105,14 +105,17 @@ const OurClients = () => {
     },
     {
       image: "23.DataFirst.jpg",
-      src: "https://www.datafirst.com/",
+      src: "",
       imgWrapProps: {
         width: "100%",
       },
     },
     {
-      image: "24.Cienco5Land.png",
-      src: "http://cienco5land.com.vn/",
+      image: "24.ADVA.png",
+      src: "https://advahealthsolutions.com",
+      imgWrapProps: {
+        width: "100%",
+      },
     },
     {
       image: "25.Bootloader.jpeg",
@@ -176,13 +179,6 @@ const OurClients = () => {
           mb="4rem"
         >
           <Box px={{ base: "2rem", md: 0 }}>
-            <Text
-              fontSize={"1.3rem"}
-              fontWeight="bold"
-              color="rgb(246, 142, 19)"
-            >
-              REFERENCES
-            </Text>
             <Text variant={"header"} fontWeight="bold" color="#122c6c">
               Our Major Clients
             </Text>

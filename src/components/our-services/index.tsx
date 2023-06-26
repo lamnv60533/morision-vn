@@ -38,9 +38,6 @@ const OurServices = () => {
         mb="4rem"
       >
         <Box w={{ md: "47%", base: "100%" }}>
-          <Text fontSize={"1.3rem"} fontWeight="bold" color="rgb(246, 142, 19)">
-            OUR SERVICES
-          </Text>
           <Text
             variant={"header"}
             color="#122c6c"

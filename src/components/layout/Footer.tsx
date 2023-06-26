@@ -17,19 +17,22 @@ import React from "react";
 import { FaClock, FaLinkedin } from "react-icons/fa";
 
 import { GrMail } from "react-icons/gr";
-import { services } from "utils/constants";
+import { MenuListPage, services } from "utils/constants";
 import { routes } from "utils/routes";
 
 const SocialWraper: React.FC<CenterProps> = ({ children }) => {
   return (
     <Center
-      h="3.8rem"
-      w="3.8rem"
-      bg="var(--secondary-text-color)"
+      h="3rem"
+      w="3rem"
+      bg="transparent"
+      color="var(--gray-color)"
+      border="1px solid var(--gray-color)"
       _hover={{
-        bg: "var(--highlight-color)",
+        color: "var(--highlight-color)",
+        border: "1px solid var(--highlight-color)",
       }}
-      borderRadius={"50%"}
+      borderRadius={"0.5rem"}
     >
       {children}
     </Center>
@@ -61,7 +64,7 @@ const Footer = () => {
                     w="100%"
                     alignItems={"flex-start"}
                     spacing="1.5rem"
-                    fontSize={{ base: "1.2rem", md: "1.6rem" }}
+                    fontSize={{ base: "1.2rem", md: "1.5rem" }}
                     color="var(--blue-color)"
                   >
                     <Flex alignItems={"center"}>
@@ -75,11 +78,27 @@ const Footer = () => {
                         Working hours: 8:30 - 17:30, Monday - Friday
                       </Text>
                     </Flex>
-                    <Text ml="0.5rem">
-                      Adrress: 2<Text as="sup">nd</Text> Floor, Vina Home
+                    <Text>
+                      Vietnam office: 2<Text as="sup">nd</Text> Floor, Vina Home
                       Building, 39-41 Le Thach, District 4, Ho Chi Minh City,
                       Vietnam
                     </Text>
+                    <Text>
+                      Singapore office: 10 Anson Road, International Plaza,
+                      Singapore
+                    </Text>
+                    <HStack w="100%" justifyContent={"flex-start"}>
+                      <Text>Follow us: </Text>
+                      <Link
+                        href="https://www.linkedin.com/company/h&qadvisory/posts/?feedView=all&viewAsMember=true"
+                        color="var(--white-color)"
+                        display={"flex"}
+                      >
+                        <SocialWraper>
+                          <FaLinkedin size={"2rem"} />
+                        </SocialWraper>
+                      </Link>
+                    </HStack>
                   </VStack>
                 </>
               }
@@ -91,13 +110,13 @@ const Footer = () => {
               content={
                 <>
                   <VStack spacing={"1rem"} w="100%" alignItems={"flex-start"}>
-                    {services.map((el, index) => (
+                    {MenuListPage[2].items?.map((el, index) => (
                       <Link
-                        key={el.id}
+                        key={el.url}
                         variant={"footerLink"}
-                        href={`${routes.ServiceDetail}${el.id}`}
+                        href={`${routes.ServiceDetail}${el.url}`}
                         color="var(--blue-color)"
-                        fontSize={{ base: "1.2rem", md: "1.6rem" }}
+                        fontSize={{ base: "1.2rem", md: "1.5rem" }}
                         whiteSpace="nowrap"
                       >
                         {el.title}
@@ -127,14 +146,6 @@ const Footer = () => {
             src="/img/logo-tax-1.png"
             marginLeft={"2rem"}
           ></Image>
-          <Link
-            href="https://www.linkedin.com/company/h&qadvisory/posts/?feedView=all&viewAsMember=true"
-            color="var(--white-color)"
-          >
-            <SocialWraper>
-              <FaLinkedin size={"2rem"} />
-            </SocialWraper>
-          </Link>
         </HStack>
       </VStack>
     </Flex>

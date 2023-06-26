@@ -82,8 +82,14 @@ const Services = () => {
             alignItems="flex-start"
             color="black"
           >
-            {item.descriptions?.map((el) => (
-              <Text variant={"description"} lineHeight={"2.2rem"} key={el}>
+            {item.descriptions?.map((el, index) => (
+              <Text
+                variant={"description"}
+                lineHeight={"2.2rem"}
+                color={index === 0 ? "var(--blue-color)" : "black"}
+                fontWeight={index === 0 ? "bold" : "normal"}
+                key={el}
+              >
                 {el}
               </Text>
             ))}

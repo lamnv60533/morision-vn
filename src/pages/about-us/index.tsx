@@ -38,7 +38,7 @@ const AboutUsPage = () => {
             w="100%"
             alignItems={"flex-start"}
             spacing="2rem"
-            minH="40rem"
+            minH="25rem"
           >
             <VStack
               h="100%"
@@ -104,6 +104,7 @@ const AboutUsPage = () => {
                 For more
               </Button>
             </VStack>
+            {/* TBD 
             <Box
               backgroundImage="url('/img/banner.jpeg')"
               backgroundRepeat="no-repeat"
@@ -113,7 +114,7 @@ const AboutUsPage = () => {
               h="100%"
               w="50%"
               position={"relative"}
-            ></Box>
+            ></Box> */}
           </HStack>
           <Box position={"relative"} w="100%" mt="2rem">
             <Box

@@ -5,14 +5,21 @@ import {
   MenuListProps,
   useDisclosure,
 } from "@chakra-ui/react";
+import { useNavigate } from "react-router-dom";
 
 interface Props {
   name: string | React.ReactNode;
   value?: string;
+  url?: string;
 }
 
-const MenuListItem: React.FC<MenuListProps & Props> = ({ name, children }) => {
+const MenuListItem: React.FC<MenuListProps & Props> = ({
+  name,
+  children,
+  url,
+}) => {
   const { isOpen, onOpen, onClose } = useDisclosure();
+  const navigate = useNavigate();
   return (
     <Menu isOpen={isOpen}>
       <MenuButton
@@ -30,6 +37,9 @@ const MenuListItem: React.FC<MenuListProps & Props> = ({ name, children }) => {
           color: "var(--orange-color)",
         }}
         display="flex"
+        onClick={() => {
+          if (url) navigate(url);
+        }}
       >
         {name}
       </MenuButton>

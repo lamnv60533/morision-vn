@@ -1,5 +1,5 @@
 import { ArrowForwardIcon } from "@chakra-ui/icons";
-import { Box, Button, Flex, HStack, Image, Text } from "@chakra-ui/react";
+import { Box, Button, Flex, Image, Stack, Text } from "@chakra-ui/react";
 
 const ServiceCard = ({
   src,
@@ -11,7 +11,7 @@ const ServiceCard = ({
   description?: string;
 }) => {
   return (
-    <HStack
+    <Stack
       w={"100%"}
       h="100%"
       minH="25rem"
@@ -34,8 +34,14 @@ const ServiceCard = ({
       }}
       position="relative"
       alignItems="flex-start"
+      direction={{ base: "column", xl: "row" }}
     >
-      <Box w="50%" h="100%" overflow={"hidden"}>
+      <Box
+        w={{ base: "100%", xl: "50%" }}
+        maxH={{ base: "23rem", xl: "unset" }}
+        h="100%"
+        overflow={"hidden"}
+      >
         <Image
           className="service-img"
           transform="scale(1)"
@@ -76,7 +82,7 @@ const ServiceCard = ({
           Read more...
         </Button>
       </Flex>
-    </HStack>
+    </Stack>
   );
 };
 

@@ -44,6 +44,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
                 el.items.length > 0 && (
                   <MenuListItem
                     key={el.title}
+                    url={`${el.url}${el.items[0].url}`}
                     name={
                       <HStack
                         alignItems={"center"}
