@@ -72,6 +72,7 @@ const News = () => {
                 description={item.description}
                 key={item.link}
                 newsDate={item.newsDate}
+                link={item.link}
               />
             </VStack>
           ))}

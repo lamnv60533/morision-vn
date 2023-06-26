@@ -215,7 +215,7 @@ export const services = [
   },
   {
     title: "Business Start Up Services",
-    img: "/img/services/BusinessStartUpServices.jpeg",
+    img: "/img/services/Business_StartUp_Services.jpeg",
     shortDescription:
       "Providing peace of mind when starting something new and ensuring your new venture runs smoothly from start to finish.",
     descriptions: [
@@ -241,7 +241,7 @@ export const services = [
   },
   {
     title: "Risk Advisory Services",
-    img: "/img/services/RiskAdvisoryServices.jpeg",
+    img: "/img/services/Risk_Advisory_Services.jpeg",
     shortDescription:
       "Helps companies improve process efficiency, fraud detection, internal control and regulatory compliance.",
     descriptions: [

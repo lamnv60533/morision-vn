@@ -5,6 +5,7 @@ import moment from "moment";
 const NewsItem = ({
   src,
   title,
+  link,
   newsDate,
   description,
 }: {
@@ -12,6 +13,7 @@ const NewsItem = ({
   title: string;
   description?: string;
   newsDate?: string;
+  link?: string;
 }) => {
   return (
     <Stack
@@ -93,6 +95,9 @@ const NewsItem = ({
             fontWeight="medium"
             bg="white"
             fontStyle={"italic"}
+            onClick={() => {
+              window.open(link, "_blank");
+            }}
           >
             Read more...
           </Button>
