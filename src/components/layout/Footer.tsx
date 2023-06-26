@@ -17,7 +17,7 @@ import React from "react";
 import { FaClock, FaLinkedin } from "react-icons/fa";
 
 import { GrMail } from "react-icons/gr";
-import { MenuListPage, services } from "utils/constants";
+import { MenuListPage } from "utils/constants";
 import { routes } from "utils/routes";
 
 const SocialWraper: React.FC<CenterProps> = ({ children }) => {

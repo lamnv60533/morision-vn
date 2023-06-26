@@ -175,10 +175,11 @@ const OurTeams = () => {
           alignSelf={"center"}
           my="5rem"
           templateColumns={{
-            base: "repeat(2, 1fr)",
+            base: "repeat(1, 1fr)",
+            md: "repeat(2, 1fr)",
           }}
-          rowGap={{ base: 180, "2lg": 20 }}
-          columnGap={20}
+          rowGap={20}
+          columnGap={15}
         >
           {ourAdvisoryBoard.map((item) => (
             <GridItem maxW={"35rem"}>

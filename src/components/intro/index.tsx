@@ -1,12 +1,4 @@
-import {
-  Box,
-  Center,
-  HStack,
-  Stack,
-  Text,
-  VStack,
-  Image,
-} from "@chakra-ui/react";
+import { Box, HStack, Stack, Text, VStack } from "@chakra-ui/react";
 
 const Intro = () => {
   return (
