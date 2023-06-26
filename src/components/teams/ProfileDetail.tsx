@@ -75,7 +75,8 @@ const ProfileDetail = ({
       <Flex
         w={{ base: "100%", lg: "70%" }}
         flexDirection={"column"}
-        padding="2rem"
+        py="2rem"
+        px={{ md: "2rem", base: "0" }}
       >
         <VStack
           w="100%"
