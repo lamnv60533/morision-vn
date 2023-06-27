@@ -143,7 +143,7 @@ const Footer = () => {
         <HStack w="100%" justifyContent={"space-between"}>
           <Image
             h="4.5rem"
-            src="/img/logo-tax-1.png"
+            src="/img/H_Q_Morison_Logo.png"
             marginLeft={"2rem"}
           ></Image>
         </HStack>
