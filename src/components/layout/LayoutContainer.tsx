@@ -4,6 +4,7 @@ import Header from "components/layout/Header";
 import { useRef, useState } from "react";
 import { useEffect } from "react";
 import { Outlet } from "react-router-dom";
+import { RiArrowUpSLine } from "react-icons/ri";
 
 const LayoutContainer = () => {
   const contentRef = useRef<HTMLDivElement>(null);
@@ -27,6 +28,15 @@ const LayoutContainer = () => {
     };
   }, []);
 
+  const onScrollToTop = () => {
+    const current = contentRef?.current;
+    if (current)
+      current.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+  };
+
   return (
     <Flex
       h="100vh"
@@ -46,6 +56,25 @@ const LayoutContainer = () => {
       </Flex>
       <Divider />
       <Footer />
+      {isFixed && (
+        <Flex
+          w="5rem"
+          h="5rem"
+          borderRadius={"50%"}
+          bg="var(--orange-color)"
+          color="white"
+          justifyContent={"center"}
+          alignItems="center"
+          cursor={"pointer"}
+          position="fixed"
+          bottom={"10rem"}
+          right="5rem"
+          zIndex={1000}
+          onClick={onScrollToTop}
+        >
+          <RiArrowUpSLine size={"3rem"} />
+        </Flex>
+      )}
     </Flex>
   );
 };

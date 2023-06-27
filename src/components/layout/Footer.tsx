@@ -2,10 +2,8 @@ import {
   Box,
   Center,
   CenterProps,
-  Divider,
   Flex,
   HStack,
-  Image,
   Link,
   Text,
   VStack,
@@ -15,7 +13,6 @@ import {
 import CellFooter from "molecules/CellFooter";
 import React from "react";
 import { FaClock, FaLinkedin } from "react-icons/fa";
-
 import { GrMail } from "react-icons/gr";
 import { MenuListPage } from "utils/constants";
 import { routes } from "utils/routes";
@@ -26,12 +23,8 @@ const SocialWraper: React.FC<CenterProps> = ({ children }) => {
       h="3rem"
       w="3rem"
       bg="transparent"
-      color="var(--gray-color)"
-      border="1px solid var(--gray-color)"
-      _hover={{
-        color: "var(--highlight-color)",
-        border: "1px solid var(--highlight-color)",
-      }}
+      color="#0a66c2"
+      border="1px solid #0a66c2"
       borderRadius={"0.5rem"}
     >
       {children}
@@ -91,8 +84,9 @@ const Footer = () => {
                       <Text>Follow us: </Text>
                       <Link
                         href="https://www.linkedin.com/company/h&qadvisory/posts/?feedView=all&viewAsMember=true"
-                        color="var(--white-color)"
+                        color="#0a66c2"
                         display={"flex"}
+                        target="_blank"
                       >
                         <SocialWraper>
                           <FaLinkedin size={"2rem"} />
@@ -137,16 +131,6 @@ const Footer = () => {
             ></Box>
           </WrapItem>
         </Wrap>
-
-        <Divider my="1.5rem" />
-
-        <HStack w="100%" justifyContent={"space-between"}>
-          <Image
-            h="4.5rem"
-            src="/img/H_Q_Morison_Logo.png"
-            marginLeft={"2rem"}
-          ></Image>
-        </HStack>
       </VStack>
     </Flex>
   );

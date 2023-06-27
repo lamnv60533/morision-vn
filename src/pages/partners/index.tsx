@@ -71,13 +71,6 @@ const OurPartners = () => {
           >
             <Box px={{ base: "2rem", md: 0 }}>
               <Text
-                fontSize={"1.3rem"}
-                fontWeight="bold"
-                color="rgb(246, 142, 19)"
-              >
-                REFERENCES
-              </Text>
-              <Text
                 variant={"header"}
                 fontWeight="bold"
                 color="#122c6c"
