@@ -1,21 +1,29 @@
 import {
   Box,
+  Button,
   Center,
   CenterProps,
   Flex,
+  FormControl,
   HStack,
+  Input,
+  InputGroup,
+  InputLeftElement,
   Link,
+  Stack,
   Text,
+  Textarea,
+  useToast,
   VStack,
-  Wrap,
-  WrapItem,
 } from "@chakra-ui/react";
+import emailjs from "@emailjs/browser";
+import { Field, Formik } from "formik";
 import CellFooter from "molecules/CellFooter";
-import React from "react";
+import React, { useRef } from "react";
+import { AiOutlineMail, AiOutlineUser } from "react-icons/ai";
 import { FaClock, FaLinkedin } from "react-icons/fa";
 import { GrMail } from "react-icons/gr";
-import { MenuListPage } from "utils/constants";
-import { routes } from "utils/routes";
+import { configs } from "utils/app";
 
 const SocialWraper: React.FC<CenterProps> = ({ children }) => {
   return (
@@ -33,6 +41,9 @@ const SocialWraper: React.FC<CenterProps> = ({ children }) => {
 };
 
 const Footer = () => {
+  const form = useRef<HTMLFormElement>(null);
+  const toast = useToast();
+
   return (
     <Flex
       w={"100%"}
@@ -47,90 +58,280 @@ const Footer = () => {
         w={{ base: "100%", md: "85%" }}
         px={{ base: "2rem", md: 0 }}
       >
-        <Wrap spacing={"1rem"} justify="space-between" w="100%">
-          <WrapItem w={{ base: "90%", "2lg": "calc(50% - 1rem)" }}>
-            <CellFooter
-              title="Contact us"
-              content={
-                <>
-                  <VStack
-                    w="100%"
-                    alignItems={"flex-start"}
-                    spacing="1.5rem"
-                    fontSize={{ base: "1.2rem", md: "1.5rem" }}
-                    color="var(--blue-color)"
-                  >
-                    <Flex alignItems={"center"}>
-                      <GrMail />{" "}
-                      <Text ml="0.5rem">Email: hello@hqco.com.vn</Text>
-                    </Flex>
+        <Stack
+          w="100%"
+          direction={{ base: "column", xl: "row" }}
+          spacing="2rem"
+        >
+          <CellFooter
+            title="Contact us"
+            content={
+              <>
+                <VStack
+                  w="100%"
+                  alignItems={"flex-start"}
+                  spacing="1.5rem"
+                  fontSize={{ base: "1.2rem", md: "1.5rem" }}
+                  color="var(--blue-color)"
+                >
+                  <Flex alignItems={"center"}>
+                    <GrMail /> <Text ml="0.5rem">Email: hello@hqco.com.vn</Text>
+                  </Flex>
 
-                    <Flex alignItems={"center"}>
-                      <FaClock />{" "}
-                      <Text ml="0.5rem">
-                        Working hours: 8:30 - 17:30, Monday - Friday
-                      </Text>
-                    </Flex>
-                    <Text>
-                      Vietnam office: 2<Text as="sup">nd</Text> Floor, Vina Home
-                      Building, 39-41 Le Thach, District 4, Ho Chi Minh City,
-                      Vietnam
+                  <Flex alignItems={"center"}>
+                    <FaClock />{" "}
+                    <Text ml="0.5rem">
+                      Working hours: 8:30 - 17:30, Monday - Friday
                     </Text>
-                    <Text>
-                      Singapore office: 10 Anson Road, International Plaza,
-                      Singapore
-                    </Text>
-                    <HStack w="100%" justifyContent={"flex-start"}>
-                      <Text>Follow us: </Text>
-                      <Link
-                        href="https://www.linkedin.com/company/h&qadvisory/posts/?feedView=all&viewAsMember=true"
-                        color="#0a66c2"
-                        display={"flex"}
-                        target="_blank"
-                      >
-                        <SocialWraper>
-                          <FaLinkedin size={"2rem"} />
-                        </SocialWraper>
-                      </Link>
-                    </HStack>
-                  </VStack>
-                </>
-              }
-            />
-          </WrapItem>
-          <WrapItem w={{ base: "90%", "2lg": "20%" }}>
-            <CellFooter
-              title="Our services"
-              content={
-                <>
-                  <VStack spacing={"1rem"} w="100%" alignItems={"flex-start"}>
-                    {MenuListPage[2].items?.map((el, index) => (
-                      <Link
-                        key={el.url}
-                        variant={"footerLink"}
-                        href={`${routes.ServiceDetail}${el.url}`}
+                  </Flex>
+                  <Text as="span">
+                    Vietnam Office:{" "}
+                    <Link
+                      href="https://goo.gl/maps/p8LpdRmr7Fs6Atzx9"
+                      isExternal
+                    >
+                      <Text
+                        as="span"
+                        fontStyle={"italic"}
                         color="var(--blue-color)"
-                        fontSize={{ base: "1.2rem", md: "1.5rem" }}
-                        whiteSpace="nowrap"
+                        textDecoration={"underline"}
                       >
-                        {el.title}
-                      </Link>
-                    ))}
-                  </VStack>
-                </>
-              }
-            />
-          </WrapItem>
-          <WrapItem w={{ base: "90%", "2lg": "28%" }}>
-            <Box
-              as="iframe"
-              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d244.97612771585491!2d106.70627610798198!3d10.763891857572077!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f697a37d2e7%3A0xde473654665c5f2!2zU-G7kSAzOSwgNDEgTMOqIFRo4bqhY2gsIFBoxrDhu51uZyAxMiwgUXXhuq1uIDQsIFRow6BuaCBwaOG7kSBI4buTIENow60gTWluaCA3MDAwMDAsIFZpZXRuYW0!5e0!3m2!1sen!2sus!4v1687286509111!5m2!1sen!2sus"
-              width="100%"
-              height="70%"
-              alignSelf={"center"}
-            ></Box>
-          </WrapItem>
-        </Wrap>
+                        2<Text as="sup">nd</Text> Floor, Vina Home Building,
+                        39-41 Le Thach, District 4, Ho Chi Minh City, Vietnam
+                      </Text>
+                    </Link>
+                  </Text>
+
+                  <Text as="span">
+                    Singapore Office:{" "}
+                    <Link
+                      href="https://goo.gl/maps/fPj5EuJSqtXnQwRA7"
+                      isExternal
+                    >
+                      <Text
+                        as="span"
+                        fontStyle={"italic"}
+                        color="var(--blue-color)"
+                        textDecoration={"underline"}
+                      >
+                        10 Anson Road, International Plaza, Singapore
+                      </Text>
+                    </Link>
+                  </Text>
+
+                  <HStack justifyContent={"flex-start"}>
+                    <Text>Follow us: </Text>
+                    <Link
+                      href="https://www.linkedin.com/company/h&qadvisory/posts/?feedView=all&viewAsMember=true"
+                      color="#0a66c2"
+                      display={"flex"}
+                      target="_blank"
+                    >
+                      <SocialWraper>
+                        <FaLinkedin size={"2rem"} />
+                      </SocialWraper>
+                    </Link>
+                  </HStack>
+                </VStack>
+              </>
+            }
+            flex={1}
+          />
+          <CellFooter
+            title=""
+            content={
+              <>
+                <VStack
+                  w={"70%"}
+                  alignItems={"flex-start"}
+                  spacing="1.5rem"
+                  fontSize={{ base: "1.2rem", md: "1.5rem" }}
+                  color="var(--blue-color)"
+                  alignSelf={{ base: "center", xl: "flex-end" }}
+                >
+                  <Formik
+                    initialValues={{
+                      email: "",
+                      name: "",
+                      message: "",
+                    }}
+                    onSubmit={() => {
+                      const current = form.current;
+                      if (current) {
+                        emailjs
+                          .sendForm(
+                            configs.serviceId,
+                            configs.templateId,
+                            current,
+                            configs.publicId,
+                          )
+                          .then(
+                            (result) => {
+                              toast({
+                                title: (
+                                  <Text
+                                    fontSize={"1.4rem"}
+                                    color="white"
+                                    h="3rem"
+                                  >
+                                    Success
+                                  </Text>
+                                ),
+                                description: (
+                                  <Text fontSize={"1.4rem"}>
+                                    Thank you for contacting us
+                                  </Text>
+                                ),
+                                status: "success",
+                                duration: 3000,
+                                isClosable: true,
+                              });
+                              current.reset();
+                            },
+                            (error) => {
+                              //
+                              console.log(error);
+                            },
+                          );
+                      }
+                    }}
+                  >
+                    {({ handleSubmit, errors, touched }) => (
+                      <Box
+                        as="form"
+                        ref={form}
+                        onSubmit={handleSubmit}
+                        w="100%"
+                      >
+                        <VStack w="100%" spacing={"2rem"}>
+                          <FormControl
+                            isInvalid={!!errors.name && touched.name}
+                          >
+                            <Field
+                              name="name"
+                              size={"lg"}
+                              h="4rem"
+                              as={InputGroup}
+                              validate={(value: string) => {
+                                let error;
+
+                                if (!value) {
+                                  error = "invalid name";
+                                }
+
+                                return error;
+                              }}
+                            >
+                              <InputLeftElement pointerEvents="none" h="100%">
+                                <AiOutlineUser
+                                  size={"1.5rem"}
+                                  color="var(--blue-color)"
+                                />
+                              </InputLeftElement>
+                              <Input
+                                placeholder="Name"
+                                fontSize={"1.6rem"}
+                                h="100%"
+                                name="name"
+                                boxShadow={"none !important"}
+                              />
+                            </Field>
+                          </FormControl>
+                          <FormControl
+                            isInvalid={!!errors.email && touched.email}
+                          >
+                            <Field
+                              name="email"
+                              size={"lg"}
+                              h="4rem"
+                              type="email"
+                              as={InputGroup}
+                              validate={(value: string) => {
+                                let error;
+
+                                if (
+                                  !value ||
+                                  !/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}$/i.test(
+                                    value,
+                                  )
+                                ) {
+                                  error = "invalid email";
+                                }
+
+                                return error;
+                              }}
+                            >
+                              <InputLeftElement pointerEvents="none" h="100%">
+                                <AiOutlineMail
+                                  size={"1.5rem"}
+                                  color="var(--blue-color)"
+                                />
+                              </InputLeftElement>
+                              <Input
+                                placeholder="Email"
+                                fontSize={"1.6rem"}
+                                h="100%"
+                                name="email"
+                                boxShadow={"none !important"}
+                              />
+                            </Field>
+                          </FormControl>
+                          <FormControl
+                            isInvalid={!!errors.email && touched.email}
+                          >
+                            <Field
+                              name="message"
+                              size={"lg"}
+                              type="message"
+                              as={InputGroup}
+                              validate={(value: string) => {
+                                let error;
+
+                                if (!value) {
+                                  error = "message is required";
+                                }
+
+                                return error;
+                              }}
+                            >
+                              <Textarea
+                                rows={5}
+                                placeholder="Message"
+                                fontSize={"1.6rem"}
+                                name="message"
+                                boxShadow={"none !important"}
+                              />
+                            </Field>
+                          </FormControl>
+
+                          <Button
+                            variant="outline"
+                            borderRadius={0}
+                            h="4rem"
+                            w="15rem"
+                            borderColor={"var(--orange-color)"}
+                            color="var(--orange-color)"
+                            fontSize={"1.6rem"}
+                            fontWeight="medium"
+                            bg="white"
+                            _hover={{
+                              bg: "var(--orange-color)",
+                              color: "white",
+                            }}
+                            type="submit"
+                          >
+                            Send message
+                          </Button>
+                        </VStack>
+                      </Box>
+                    )}
+                  </Formik>
+                </VStack>
+              </>
+            }
+            flex={1}
+          />
+        </Stack>
       </VStack>
     </Flex>
   );

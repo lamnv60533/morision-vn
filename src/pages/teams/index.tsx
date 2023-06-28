@@ -1,8 +1,11 @@
 import { Box, Flex, Grid, GridItem, Text, VStack } from "@chakra-ui/react";
 import ProfileCard from "components/teams/ProfileCard";
 import ProfileDetail from "components/teams/ProfileDetail";
+import { useMemo, useRef, useState } from "react";
 
 const OurTeams = () => {
+  const [userIndex, setUserIndex] = useState<number>();
+  const ref = useRef<HTMLDivElement>(null);
   const teams = [
     {
       name: "HOANG NGUYEN (KING)",
@@ -19,7 +22,7 @@ const OurTeams = () => {
     },
     {
       name: "MINH NGUYEN",
-      src: "/img/profile/Minh.jpg",
+      src: "/img/profile/Minh.jpeg",
       position: "Managing Partner, MBA",
       description: [
         "Mr. Minh has over 16 years of experience in the profession of corporate finance, financial advisory, tax and accounting advisory. Mr. Minh's extensive experience affords him the ability to assist the clients in the area of maximizing tax benefits and minimizing clients’ tax obligation. He also concentrates on finance management and M&A processes.",
@@ -28,7 +31,7 @@ const OurTeams = () => {
     },
     {
       name: "HUNG DANG",
-      src: "/img/profile/Hung.jpg",
+      src: "/img/profile/Hung.jpeg",
       position: "Partner, MBA",
       description: [
         "Mr. Hung has over 15 years of experience in financial services with experience across due diligence, strategic corporate finance, M&A, financial restructuring and business advisory.",
@@ -49,7 +52,7 @@ const OurTeams = () => {
   const ourAdvisoryBoard = [
     {
       name: "VAN LUONG",
-      src: "/img/profile/Van.jpg",
+      src: "/img/profile/VanLuong2.jpg",
       position: "Advisory Partner",
       description: [
         "Ms. Van has more than 20 years of experience in training, organizational restructuring, company operation and investment consulting in the field of real estate. Experienced many positions such as international training manager, mainly responsible for Southeast Asia, South Asia for Target Corporation (USA), Lecturer at RMIT University _ Saigon South, and Deputy Director at Thu Thiem Real.",
@@ -58,7 +61,7 @@ const OurTeams = () => {
     },
     {
       name: "TUAN NGUYEN",
-      src: "/img/profile/Tuan.jpg",
+      src: "/img/profile/Tuan.jpeg",
       position: "Advisory Partner",
       description: [
         "Mr. Tuan is an experienced professional with 20+ years of expertise in estate strategy, investment consulting, and transaction structuring.",
@@ -67,6 +70,25 @@ const OurTeams = () => {
       ],
     },
   ];
+
+  const handleSelectUser = (index: number) => {
+    setUserIndex(index);
+    ref.current?.scrollIntoView({
+      behavior: "smooth",
+      block: "center",
+    });
+  };
+
+  const info = useMemo(() => {
+    if (undefined === userIndex) return;
+
+    if (userIndex > teams.length - 1) {
+      return ourAdvisoryBoard[userIndex - teams.length];
+    }
+    return teams[userIndex];
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [userIndex]);
+
   return (
     <Flex
       w={"100%"}
@@ -114,8 +136,8 @@ const OurTeams = () => {
           rowGap={20}
           columnGap={15}
         >
-          {teams.map((item) => (
-            <GridItem>
+          {teams.map((item, index) => (
+            <GridItem onClick={() => handleSelectUser(index)}>
               <ProfileCard {...item} />
             </GridItem>
           ))}
@@ -139,19 +161,7 @@ const OurTeams = () => {
             }}
           ></Box>
         </Box>
-        <VStack mt="5rem" spacing={"3rem"}>
-          {teams.map((item, index) => (
-            <GridItem>
-              <ProfileDetail
-                {...item}
-                index={index}
-                flexDirection={index % 2 === 0 ? "row" : "row-reverse"}
-              />
-            </GridItem>
-          ))}
-        </VStack>
-
-        <Box px={{ base: "2rem", md: 0 }} pt="5rem">
+        <Box px={{ base: "2rem", md: 0 }} pt="2rem">
           <Text
             variant={"header"}
             fontWeight="bold"
@@ -181,8 +191,11 @@ const OurTeams = () => {
           rowGap={20}
           columnGap={15}
         >
-          {ourAdvisoryBoard.map((item) => (
-            <GridItem maxW={"35rem"}>
+          {ourAdvisoryBoard.map((item, index) => (
+            <GridItem
+              maxW={"35rem"}
+              onClick={() => handleSelectUser(teams.length + index)}
+            >
               <ProfileCard {...item} />
             </GridItem>
           ))}
@@ -206,17 +219,9 @@ const OurTeams = () => {
             }}
           ></Box>
         </Box>
-        <VStack mt="5rem" spacing={"3rem"}>
-          {ourAdvisoryBoard.map((item, index) => (
-            <GridItem>
-              <ProfileDetail
-                {...item}
-                index={index}
-                flexDirection={index % 2 === 0 ? "row" : "row-reverse"}
-              />
-            </GridItem>
-          ))}
-        </VStack>
+        <Box mt="5rem" ref={ref}>
+          {info && <ProfileDetail {...info} index={0} flexDirection={"row"} />}
+        </Box>
       </VStack>
     </Flex>
   );
