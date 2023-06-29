@@ -13,15 +13,19 @@ const CellFooter = ({
     <Flex flexDirection={"column"} w={"100%"} {...rest}>
       <Text
         as="h3"
-        _before={{
-          content: "''",
-          position: "absolute",
-          left: "0",
-          bottom: "0",
-          height: "2px",
-          width: "70px",
-          backgroundColor: "rgb(246, 142, 19) !important",
-        }}
+        _before={
+          title
+            ? {
+                content: "''",
+                position: "absolute",
+                left: "0",
+                bottom: "0",
+                height: "2px",
+                width: "70px",
+                backgroundColor: "rgb(246, 142, 19) !important",
+              }
+            : {}
+        }
         fontSize="1.9rem"
         fontWeight={"bold"}
         pb="2rem"

@@ -40,7 +40,7 @@ const ProfileDetail = ({
       transition=".5s ease-in-out"
       p="3rem"
       minH="40rem"
-      boxShadow={"0 20px 70px -10px rgba(8,40,85,.4)"}
+      // boxShadow={"0 20px 70px -10px rgba(8,40,85,.4)"}
     >
       <Stack
         flex={1}
