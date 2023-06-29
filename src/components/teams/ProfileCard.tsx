@@ -4,10 +4,12 @@ const ProfileCard = ({
   src,
   name,
   position,
+  isSelected,
 }: {
   name: string;
   src: string;
   position?: string;
+  isSelected?: boolean;
 }) => {
   return (
     <VStack
@@ -17,6 +19,8 @@ const ProfileCard = ({
       overflow={"hidden"}
       boxShadow="0 0 15px rgba(8,40,85,.4)"
       transition=".5s ease-in-out"
+      border={isSelected ? "1px solid var(--orange-color)" : undefined}
+      boxSizing="border-box"
       _hover={{
         cursor: "pointer",
         transform: "scale(1.05) !important",

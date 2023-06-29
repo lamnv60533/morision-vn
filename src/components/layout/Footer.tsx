@@ -142,7 +142,7 @@ const Footer = () => {
             content={
               <>
                 <VStack
-                  w={"70%"}
+                  w={{ base: "100%", md: "70%" }}
                   alignItems={"flex-start"}
                   spacing="1.5rem"
                   fontSize={{ base: "1.2rem", md: "1.5rem" }}

@@ -15,15 +15,15 @@ const ProfileDetail = ({
   description,
   unorderedList,
   position,
-  index,
+  index = 0,
 }: {
-  src: string;
-  name: string;
-  position: string;
+  src?: string;
+  name?: string;
+  position?: string;
   description?: string[];
   unorderedList?: string[];
   flexDirection?: StackDirection;
-  index: number;
+  index?: number;
 }) => {
   return (
     <Stack

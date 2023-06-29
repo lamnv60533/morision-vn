@@ -1,11 +1,21 @@
-import { Box, Flex, Grid, GridItem, Text, VStack } from "@chakra-ui/react";
+import {
+  Box,
+  Collapse,
+  Flex,
+  Grid,
+  GridItem,
+  Text,
+  VStack,
+} from "@chakra-ui/react";
 import ProfileCard from "components/teams/ProfileCard";
 import ProfileDetail from "components/teams/ProfileDetail";
 import { useMemo, useRef, useState } from "react";
 
 const OurTeams = () => {
   const [userIndex, setUserIndex] = useState<number>();
+  const [advisoryIndex, setAdvisoryIndex] = useState<number>();
   const ref = useRef<HTMLDivElement>(null);
+  const advisoryRef = useRef<HTMLDivElement>(null);
   const teams = [
     {
       name: "HOANG NGUYEN (KING)",
@@ -72,22 +82,39 @@ const OurTeams = () => {
   ];
 
   const handleSelectUser = (index: number) => {
-    setUserIndex(index);
-    ref.current?.scrollIntoView({
-      behavior: "smooth",
-      block: "center",
-    });
+    setUserIndex(index !== userIndex ? index : undefined);
+    setAdvisoryIndex(undefined);
+    setTimeout(() => {
+      ref.current?.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+      });
+    }, 100);
+  };
+
+  const handleSelectAdvisory = (index: number) => {
+    setAdvisoryIndex(index !== advisoryIndex ? index : undefined);
+    setUserIndex(undefined);
+    setTimeout(() => {
+      advisoryRef.current?.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+      });
+    }, 100);
   };
 
   const info = useMemo(() => {
     if (undefined === userIndex) return;
 
-    if (userIndex > teams.length - 1) {
-      return ourAdvisoryBoard[userIndex - teams.length];
-    }
     return teams[userIndex];
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [userIndex]);
+  const advisoryIndo = useMemo(() => {
+    if (undefined === advisoryIndex) return;
+
+    return ourAdvisoryBoard[advisoryIndex];
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [advisoryIndex]);
 
   return (
     <Flex
@@ -138,10 +165,15 @@ const OurTeams = () => {
         >
           {teams.map((item, index) => (
             <GridItem onClick={() => handleSelectUser(index)}>
-              <ProfileCard {...item} />
+              <ProfileCard {...item} isSelected={index === userIndex} />
             </GridItem>
           ))}
         </Grid>
+        <Box ref={ref}>
+          <Collapse in={info ? true : false} animateOpacity>
+            <ProfileDetail {...info} index={0} flexDirection={"row"} />
+          </Collapse>
+        </Box>
         <Box position={"relative"} w="100%" mt="2rem">
           <Box
             w="100%"
@@ -194,12 +226,18 @@ const OurTeams = () => {
           {ourAdvisoryBoard.map((item, index) => (
             <GridItem
               maxW={"35rem"}
-              onClick={() => handleSelectUser(teams.length + index)}
+              onClick={() => handleSelectAdvisory(index)}
             >
-              <ProfileCard {...item} />
+              <ProfileCard {...item} isSelected={index === advisoryIndex} />
             </GridItem>
           ))}
         </Grid>
+
+        <Box ref={advisoryRef}>
+          <Collapse in={advisoryIndo ? true : false} animateOpacity>
+            <ProfileDetail {...advisoryIndo} index={0} flexDirection={"row"} />
+          </Collapse>
+        </Box>
         <Box position={"relative"} w="100%" mt="2rem">
           <Box
             w="100%"
@@ -218,9 +256,6 @@ const OurTeams = () => {
               backgroundSize: "contain",
             }}
           ></Box>
-        </Box>
-        <Box mt="5rem" ref={ref}>
-          {info && <ProfileDetail {...info} index={0} flexDirection={"row"} />}
         </Box>
       </VStack>
     </Flex>
