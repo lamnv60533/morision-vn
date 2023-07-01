@@ -128,6 +128,12 @@ const Services = () => {
   const service = MenuListPage[2];
 
   useEffect(() => {
+    const newId = id ? `/${id}` : undefined;
+    if (newId && newId !== currentId) setCurrentId(newId);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [id]);
+
+  useEffect(() => {
     const container = document.getElementById("root-container");
     container?.scrollTo({
       top: 0,
