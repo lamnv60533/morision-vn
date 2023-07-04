@@ -16,6 +16,7 @@ const ProfileDetail = ({
   unorderedList,
   position,
   index = 0,
+  className,
 }: {
   src?: string;
   name?: string;
@@ -24,6 +25,7 @@ const ProfileDetail = ({
   unorderedList?: string[];
   flexDirection?: StackDirection;
   index?: number;
+  className?: string;
 }) => {
   return (
     <Stack
@@ -70,6 +72,7 @@ const ProfileDetail = ({
           src={src}
           alignSelf="flex-start"
           border="5px solid var(--orange-color)"
+          className={className}
         />
       </Stack>
       <Flex
