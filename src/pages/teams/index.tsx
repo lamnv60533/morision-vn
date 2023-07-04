@@ -171,7 +171,12 @@ const OurTeams = () => {
         </Grid>
         <Box ref={ref}>
           <Collapse in={info ? true : false} animateOpacity>
-            <ProfileDetail {...info} index={0} flexDirection={"row"} />
+            <ProfileDetail
+              {...info}
+              index={0}
+              flexDirection={"row"}
+              className="round-profile"
+            />
           </Collapse>
         </Box>
         <Box position={"relative"} w="100%" mt="2rem">

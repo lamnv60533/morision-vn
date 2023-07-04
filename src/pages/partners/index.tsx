@@ -26,7 +26,6 @@ const OurPartners = () => {
         "Morison Global’s firms are leaders in their professional communities. They aim to constantly improve their firms and strengthen their clients’ position. We are proud of our community’s culture: supportive, inclusive, professional and always friendly.",
         "With members in over 75 countries, Morison Global is truly international. From well-established market leaders in key economic centres to dynamic, young, forward-thinking firms in newly developed markets – Morison Global is a rich, diverse and dynamic community able to meet complex global client requirements.",
       ],
-      width: { xl: "70%", base: "80%" },
     },
     {
       title: "Avista Advisory",
@@ -37,6 +36,7 @@ const OurPartners = () => {
         "Avista Advisory has successfully combined their deep domain expertise, understanding of business and cultural dynamics and their robust network of financial sponsors and corporates to execute even the most complex M&A, Restructuring and Private Finance transactions;",
         "Our teams in H&Q and Avista Advisory are together to have a strong track record and experience in commitments to bring profitable investment transactions and execution to Vietnam.",
       ],
+      height: { base: "5rem", md: "9rem" },
     },
     {
       title: "Viet & Co Auditing",
@@ -47,7 +47,7 @@ const OurPartners = () => {
         "Viet & Co was founded by several qualified auditors on finance, accounting, taxation, and management. Viet & Co have 2 partners, 5 directors and professional staff strength of about 35.",
         "Viet & Co has been an Independent Member of Morison Global since 2009.",
       ],
-      height: { base: "7rem", md: "10rem" },
+      height: { base: "7rem", md: "12rem" },
     },
   ];
 
@@ -102,8 +102,8 @@ const OurPartners = () => {
                     backgroundSize="contain"
                     backgroundAttachment="scroll"
                     backgroundPosition="50% 50%"
-                    h={item.height ?? { base: "5rem", md: "7rem" }}
-                    w={item.width ?? "80%"}
+                    h={item.height ?? { base: "5rem", md: "10rem" }}
+                    w={"80%"}
                     position={"relative"}
                   ></Box>
                 </Tab>
