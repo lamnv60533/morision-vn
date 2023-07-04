@@ -26,6 +26,7 @@ const OurPartners = () => {
         "Morison Global’s firms are leaders in their professional communities. They aim to constantly improve their firms and strengthen their clients’ position. We are proud of our community’s culture: supportive, inclusive, professional and always friendly.",
         "With members in over 75 countries, Morison Global is truly international. From well-established market leaders in key economic centres to dynamic, young, forward-thinking firms in newly developed markets – Morison Global is a rich, diverse and dynamic community able to meet complex global client requirements.",
       ],
+      width: { xl: "70%", base: "80%" },
     },
     {
       title: "Avista Advisory",
@@ -39,13 +40,14 @@ const OurPartners = () => {
     },
     {
       title: "Viet & Co Auditing",
-      img: "/img/partners/vietco-logo.png",
+      img: "/img/partners/NewVietCo.png",
       link: "http://vnco.com.vn",
       description: [
         "Viet & Co was incorporated as a privately-owned professional service firm providing accounting and auditing, consulting, and tax advisory services to all economic organizations in various sectors on a national scale.	",
         "Viet & Co was founded by several qualified auditors on finance, accounting, taxation, and management. Viet & Co have 2 partners, 5 directors and professional staff strength of about 35.",
         "Viet & Co has been an Independent Member of Morison Global since 2009.",
       ],
+      height: { base: "7rem", md: "10rem" },
     },
   ];
 
@@ -100,8 +102,8 @@ const OurPartners = () => {
                     backgroundSize="contain"
                     backgroundAttachment="scroll"
                     backgroundPosition="50% 50%"
-                    h={{ base: "5rem", md: "7rem" }}
-                    w="80%"
+                    h={item.height ?? { base: "5rem", md: "7rem" }}
+                    w={item.width ?? "80%"}
                     position={"relative"}
                   ></Box>
                 </Tab>
