@@ -34,7 +34,7 @@ const News = () => {
         flexDirection="column"
         alignItems={"center"}
       >
-        <Box w={"100%"} px={{ base: "2rem", md: "7rem" }} pt="2rem" pb="4rem">
+        <Box w={"100%"} px={{ base: "0rem", md: "7rem" }} pt="2rem" pb="4rem">
           <Stack
             direction={{ md: "row", base: "column" }}
             spacing={"1rem"}

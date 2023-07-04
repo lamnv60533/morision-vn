@@ -12,9 +12,9 @@ const AboutUsPage = () => {
       flexDirection="column"
       alignItems={"center"}
     >
-      <Box w={"100%"} px={{ base: "2rem", md: "7rem" }} pt="2rem" pb="4rem">
+      <Box w={"100%"} px={{ base: "0rem", md: "7rem" }} pt="2rem" pb="4rem">
         <VStack w="100%" h="100%" alignItems={"flex-start"} spacing="5rem">
-          <Box px={{ base: "2rem", md: 0 }} position="relative" w="100%">
+          <Box position="relative" w="100%">
             <Text
               variant={"header"}
               fontWeight="bold"

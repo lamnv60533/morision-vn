@@ -19,7 +19,7 @@ const OurTeams = () => {
   const teams = [
     {
       name: "HOANG NGUYEN (KING)",
-      src: "/img/profile/Hoang.jpg",
+      src: "/img/profile/NewHoang.jpg",
       position: "Chairman, MIntA (Australia), CPA",
       description: [
         "Mr. King Nguyen has over 22 years of experience in the profession of strategic corporate finance and auditing. He has a Master of International Accounting and Finance from Swinburne University of Technology.",
@@ -32,7 +32,7 @@ const OurTeams = () => {
     },
     {
       name: "MINH NGUYEN",
-      src: "/img/profile/Minh.jpeg",
+      src: "/img/profile/NewMinh.jpg",
       position: "Managing Partner, MBA",
       description: [
         "Mr. Minh has over 16 years of experience in the profession of corporate finance, financial advisory, tax and accounting advisory. Mr. Minh's extensive experience affords him the ability to assist the clients in the area of maximizing tax benefits and minimizing clients’ tax obligation. He also concentrates on finance management and M&A processes.",
@@ -41,7 +41,7 @@ const OurTeams = () => {
     },
     {
       name: "HUNG DANG",
-      src: "/img/profile/Hung.jpeg",
+      src: "/img/profile/NewHung.jpg",
       position: "Partner, MBA",
       description: [
         "Mr. Hung has over 15 years of experience in financial services with experience across due diligence, strategic corporate finance, M&A, financial restructuring and business advisory.",
@@ -50,7 +50,7 @@ const OurTeams = () => {
     },
     {
       name: "PHUONG ANH TRAN",
-      src: "/img/profile/PhuongAnh.jpg",
+      src: "/img/profile/NewPhuongAnh.png",
       position: "Director",
       description: [
         "Ms. Phuong Anh worked for Tax, Transfer Pricing and Deal Diligence services for more than 5 years. By leveraging her experience in various industries, she has provided solutions for many international companies and helped them address major challenges.",
@@ -128,7 +128,7 @@ const OurTeams = () => {
     >
       <VStack
         w={"100%"}
-        px={{ base: "2rem", md: "7rem" }}
+        px={{ base: "0", xl: "0", "2xl": "5rem" }}
         py="4rem"
         alignItems={"flex-start"}
       >

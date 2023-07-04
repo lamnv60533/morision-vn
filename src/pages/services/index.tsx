@@ -184,7 +184,7 @@ const Services = () => {
           flexDirection="column"
           alignItems={"center"}
         >
-          <Box w={"100%"} px={"2rem"}>
+          <Box w={"100%"} px={{ base: "0rem", md: "2rem" }}>
             {detail}
           </Box>
         </Flex>

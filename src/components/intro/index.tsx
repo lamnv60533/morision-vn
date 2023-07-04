@@ -6,7 +6,7 @@ const Intro = () => {
       margin="0 auto"
       py="5rem"
       w="100%"
-      px={{ base: "2rem", md: "7rem" }}
+      px={{ base: "0rem", md: "7rem" }}
       position={"relative"}
     >
       <Stack

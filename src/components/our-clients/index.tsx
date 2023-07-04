@@ -151,7 +151,7 @@ const OurClients = () => {
   // get all file name in folder /pubic/img/partners
   return (
     <>
-      <Box w={"100%"} px={{ base: "2rem", md: "7rem" }} pt="2rem" pb="4rem">
+      <Box w={"100%"} px={{ base: "0rem", md: "7rem" }} pt="2rem" pb="4rem">
         <Box position={"relative"} w="100%" my="2rem">
           <Box
             w="100%"

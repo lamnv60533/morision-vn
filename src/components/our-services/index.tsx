@@ -10,7 +10,7 @@ const OurServices = () => {
     navigate(`${routes.ServiceDetail}${id}`);
   };
   return (
-    <Box px={{ base: "2rem", md: "7rem" }} pb="4rem" w={"100%"}>
+    <Box px={{ base: "0rem", md: "7rem" }} pb="4rem" w={"100%"}>
       <Box position={"relative"} w="100%" my="2rem">
         <Box
           w="100%"
