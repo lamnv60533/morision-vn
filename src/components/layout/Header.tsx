@@ -25,7 +25,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
         w={{ base: "100%", md: "100%" }}
         bg={"#fff"}
         h="8rem"
-        px={{ md: "8.5rem", base: "1.5rem" }}
+        px={{ md: "5rem", lg: "8.5rem", base: "1.5rem" }}
         justifyContent="space-between"
         alignItems={"center"}
       >
@@ -53,6 +53,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
                             ? "var( --orange-color)"
                             : "var(--gray-color)"
                         }
+                        whiteSpace="nowrap"
                       >
                         <Text>{el.title} </Text>
                         <ChevronDownIcon />
@@ -94,6 +95,7 @@ const Header = ({ isFixed }: { isFixed?: boolean }) => {
                 _hover={{
                   color: "var(--orange-color)",
                 }}
+                whiteSpace="nowrap"
               >
                 {el.title}
               </Link>

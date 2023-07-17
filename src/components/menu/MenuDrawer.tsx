@@ -64,7 +64,7 @@ const MenuDrawer = ({
         <DrawerContent minWidth={"30rem"}>
           <DrawerCloseButton />
           <DrawerHeader>
-            <Image h="4.5rem" src="/img/logo-tax-1.png"></Image>
+            <Image h="4.5rem" src="/img/H_Q_Morison_Logo.png"></Image>
           </DrawerHeader>
 
           <DrawerBody>

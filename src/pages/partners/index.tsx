@@ -155,7 +155,12 @@ const OurPartners = () => {
                       >
                         {item.title}
                       </Text>
-                      <Link href={item.link} fontStyle="italic" color="#122c6c">
+                      <Link
+                        href={item.link}
+                        target="_blank"
+                        fontStyle="italic"
+                        color="#122c6c"
+                      >
                         <Text variant="description">{item.link}</Text>
                       </Link>
                     </VStack>
