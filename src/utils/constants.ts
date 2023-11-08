@@ -261,3 +261,42 @@ export const services = [
     id: routes.RiskAdvisoryServices,
   },
 ];
+
+export const completedProject = [
+  {
+    subject: "Entertainment",
+    category: "Financial Advisor",
+    title: "Private Placement of Equity",
+    status: "(closed in September 2023)",
+    location: "Vietnamese Family Office",
+    src: "/img/services/CorporateFinance.jpeg",
+    isCompleted: true,
+  },
+  {
+    subject: "Entertainment",
+    category: "Financial Advisor",
+    title: "Private Placement of Equity",
+    status: "(closed in July 2022)",
+    location: "Vietnamese Family Office",
+    src: "/img/07.jpeg",
+    isCompleted: true,
+  },
+  {
+    subject: "Fashion Retail",
+    category: "Sellside Advisor",
+    title: "Private Placement of Equity",
+    status: "(closed in 2019 & 2020)",
+    location: "Japanese Fund",
+    src: "/img/services/DueDilligence.jpeg",
+    isCompleted: true,
+  },
+  {
+    subject: "Bakery",
+    category: "Sellside Advisor",
+    title: "Private Placement of Equity",
+    status: "(closed in 2018)",
+    location: "Singapore Fund",
+    src: "/img/services/Business_StartUp_Services.jpeg",
+    isCompleted: true,
+  },
+];
