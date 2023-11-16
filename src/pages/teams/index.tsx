@@ -17,23 +17,23 @@ const OurTeams = () => {
   const ref = useRef<HTMLDivElement>(null);
   const advisoryRef = useRef<HTMLDivElement>(null);
   const teams = [
-    {
-      name: "HOANG NGUYEN (KING)",
-      src: "/img/profile/MrKing.png",
-      position: "Chairman, MIntA (Australia), CPA",
-      description: [
-        "Mr. King Nguyen has over 22 years of experience in the profession of strategic corporate finance and auditing. He has a Master of International Accounting and Finance from Swinburne University of Technology.",
-        "He derives great satisfaction from helping clients establish investment and financial objectives. His selected job-done are as follows:",
-      ],
-      unorderedList: [
-        "Advisory on 5 real estate projects owned by Vina Capital (period from 2015-2020).",
-        "Assisted Ibus B.V Group in the sale of its assets in Vietnam to Minor International in 2013. The assets are now (1) Anantara Hoi An Resort (formerly Life Heritage Resort Hoi An), (2) Anantara Quy Nhon Villas (formerly Life Wellness Resort Quy Nhon).",
-      ],
-    },
+    // {
+    //   name: "HOANG NGUYEN (KING)",
+    //   src: "/img/profile/MrKing.png",
+    //   position: "Chairman, MIntA (Australia), CPA",
+    //   description: [
+    //     "Mr. King Nguyen has over 22 years of experience in the profession of strategic corporate finance and auditing. He has a Master of International Accounting and Finance from Swinburne University of Technology.",
+    //     "He derives great satisfaction from helping clients establish investment and financial objectives. His selected job-done are as follows:",
+    //   ],
+    //   unorderedList: [
+    //     "Advisory on 5 real estate projects owned by Vina Capital (period from 2015-2020).",
+    //     "Assisted Ibus B.V Group in the sale of its assets in Vietnam to Minor International in 2013. The assets are now (1) Anantara Hoi An Resort (formerly Life Heritage Resort Hoi An), (2) Anantara Quy Nhon Villas (formerly Life Wellness Resort Quy Nhon).",
+    //   ],
+    // },
     {
       name: "MINH NGUYEN",
       src: "/img/profile/MrMinh.png",
-      position: "Managing Partner, MBA",
+      position: "Chairman",
       description: [
         "Mr. Minh has over 16 years of experience in the profession of corporate finance, financial advisory, tax and accounting advisory. Mr. Minh's extensive experience affords him the ability to assist the clients in the area of maximizing tax benefits and minimizing clients’ tax obligation. He also concentrates on finance management and M&A processes.",
         "The typical clients he has engaged in financial advisory services include the investments of VinaCapital Group (Dai Phuoc Lotus projects, Phu Hoi City projects, Vinacapital Hoi An Resort), DHL Global Vietnam Corporation, Anantara Resorts Group (formerly Life Resorts Group), Fusion Maia Resort, and the retail chains such as The Coffee House, Ut Ut Restaurant, West Way Dental Clinics.",
@@ -42,7 +42,7 @@ const OurTeams = () => {
     {
       name: "HUNG DANG",
       src: "/img/profile/MrHung.png",
-      position: "Partner, MBA",
+      position: "Vice Chairman",
       description: [
         "Mr. Hung has over 15 years of experience in financial services with experience across due diligence, strategic corporate finance, M&A, financial restructuring and business advisory.",
         "Mr. Hung has been the CFO and member of the Board of Directors of our clients. He is able to be involved in strategic structure in capital and fund raising to meet their financial and business goals. In addition, he has been working closely with the investors and financial sponsors so that he is able to understand their interests in the relevant industries and to help our client’s earn the valuable investment and funding.",
@@ -157,8 +157,7 @@ const OurTeams = () => {
           my="5rem"
           templateColumns={{
             base: "repeat(1, 1fr)",
-            md: "repeat(2, 1fr)",
-            xl: "repeat(4, 1fr)",
+            lg: "repeat(3, 1fr)",
           }}
           rowGap={20}
           columnGap={15}

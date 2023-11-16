@@ -261,3 +261,76 @@ export const services = [
     id: routes.RiskAdvisoryServices,
   },
 ];
+
+export const completedProject = [
+  {
+    subject: "Entertainment",
+    category: "Financial Advisor",
+    title: "Private Placement of Equity",
+    status: "(closed in September 2023)",
+    location: "Vietnamese Family Office",
+    src: "/img/services/CorporateFinance.jpeg",
+    isCompleted: true,
+  },
+  {
+    subject: "Entertainment",
+    category: "Financial Advisor",
+    title: "Private Placement of Equity",
+    status: "(closed in July 2022)",
+    location: "Vietnamese Family Office",
+    src: "/img/07.jpeg",
+    isCompleted: true,
+  },
+  {
+    subject: "Hi-End Food Stores",
+    category: "Financial Advisor",
+    title: "Fund Raising",
+    status: "",
+    location: "",
+    src: "/img/07.jpeg",
+  },
+  {
+    subject: "Healthcare Services",
+    category: "Financial Advisor",
+    title: "Private Placement of Equity",
+    status: "(closed in September 2023)",
+    location: "Singapore Family Office",
+    src: "/img/services/CorporateFinance.jpeg",
+
+    isCompleted: true,
+  },
+
+  {
+    subject: "Top 10 Residential Developer (listed)",
+    category: "Financial Advisor",
+    title: "Private Share Issuance/ Secondary Share Transfer",
+    status: "",
+    location: "",
+    src: "/img/services/CorporateFinance.jpeg",
+  },
+  {
+    subject: "Top 10 Residential Developer (unlisted)",
+    category: "Financial Advisor",
+    title: "Debt Financing",
+    status: "",
+    location: "",
+    src: "/img/services/CorporateFinance.jpeg",
+  },
+  {
+    subject: "Luxury Lifestyle Resort Developer",
+    category: "Financial Advisor",
+    title: "Private Placement of Equity/Fund Raising",
+    status: "",
+    location: "",
+    src: "/img/services/CorporateFinance.jpeg",
+  },
+  {
+    subject: "Rooftop Solar",
+    category: "Sellside Advisor",
+    title: "Private Placement of Equity",
+    status: "(closed in July 2022)",
+    location: "Vietnamese Family Office",
+    src: "/img/services/CorporateFinance.jpeg",
+    isCompleted: true,
+  },
+];

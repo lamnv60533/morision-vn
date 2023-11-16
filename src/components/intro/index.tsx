@@ -4,7 +4,6 @@ const Intro = () => {
   return (
     <Box
       margin="0 auto"
-      py="5rem"
       w="100%"
       px={{ base: "0rem", md: "7rem" }}
       position={"relative"}
