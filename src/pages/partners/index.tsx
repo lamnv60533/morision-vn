@@ -52,7 +52,7 @@ const OurPartners = () => {
     {
       title: "HP Advisory",
       img: "/img/partners/hpLogo.png",
-      link: "https://hp-web-kappa.vercel.app/",
+      link: "https://www.hp-advisory.com/",
       description: [
         "HP Advisory Pte. Ltd. (“HP Advisory”) is a financial advisory firm in Singapore led by Mr. Paul Wan and Mr. Nguyen Huy Hoang (King Nguyen), with our mainly focus in Vietnam;",
         "We also owned and managing a local advisory firm in Vietnam - H&Q Advisory Company Limited (“H&Q Advisory”). H&Q Advisory was founded in November 2014 and is an Independent Member of Morison Global;",

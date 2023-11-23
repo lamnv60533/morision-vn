@@ -1,10 +1,9 @@
 import { Divider, Flex } from "@chakra-ui/react";
 import Footer from "components/layout/Footer";
 import Header from "components/layout/Header";
-import { useRef, useState } from "react";
-import { useEffect } from "react";
-import { Outlet } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
 import { RiArrowUpSLine } from "react-icons/ri";
+import { Outlet } from "react-router-dom";
 
 const LayoutContainer = () => {
   const contentRef = useRef<HTMLDivElement>(null);
@@ -67,8 +66,8 @@ const LayoutContainer = () => {
           alignItems="center"
           cursor={"pointer"}
           position="fixed"
-          bottom={"10rem"}
-          right="5rem"
+          bottom={{ base: "5rem", md: "10rem" }}
+          right={{ base: "2rem", md: "5rem" }}
           zIndex={1000}
           onClick={onScrollToTop}
         >
