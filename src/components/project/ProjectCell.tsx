@@ -64,7 +64,7 @@ const ProjectCell = ({
         color={"var(--blue-color)"}
       >
         <HStack justifyContent={"center"} alignItems={"center"}>
-          <Text fontWeight={"bold"} fontSize="2.5rem">
+          <Text fontWeight={"bold"} variant={"title"} color="var(--blue-color)">
             {subject}
           </Text>
           <Badge
@@ -80,9 +80,11 @@ const ProjectCell = ({
           </Badge>
         </HStack>
 
-        <Text fontWeight={"bold"}>{title}</Text>
+        <Text fontWeight={"bold"} variant={"head"}>
+          {title}
+        </Text>
         {status && (
-          <Text fontWeight={"bold"} fontSize="1.4rem">
+          <Text fontWeight={"bold"} variant={"project"}>
             {status}
           </Text>
         )}
@@ -93,7 +95,7 @@ const ProjectCell = ({
             alignItems={"center"}
             justifyContent="center"
           >
-            <IoLocationOutline /> <Text>{location}</Text>
+            <IoLocationOutline /> <Text variant={"project"}>{location}</Text>
           </HStack>
         )}
       </VStack>

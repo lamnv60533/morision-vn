@@ -27,5 +27,17 @@ export const textStyle = {
         md: "1.6rem",
       },
     },
+    project: {
+      fontSize: {
+        base: "1.2rem",
+        md: "1.4rem",
+      },
+    },
+    head: {
+      fontSize: {
+        base: "1.4rem",
+        md: "1.8rem",
+      },
+    },
   },
 };
