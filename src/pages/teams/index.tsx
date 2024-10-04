@@ -69,16 +69,6 @@ const OurTeams = () => {
         "In addition, she is the Founder and CEO of Mogin Holdings, Founder of Mogin Institute. Most recently, Ms. Van became the Advisory Partner of H&Q Advisory and participated in consulting programs on corporate restructuring, mergers and acquisitions.",
       ],
     },
-    {
-      name: "TUAN NGUYEN",
-      src: "/img/profile/MrTuan.png",
-      position: "Advisory Partner",
-      description: [
-        "Mr. Tuan is an experienced professional with 20+ years of expertise in estate strategy, investment consulting, and transaction structuring.",
-        "He has an MBA from Solvay Brussels School and has worked with renowned developers like CapitaLand Vietnam and VietCapital Real Estate with a track record of successfully completing real estate M&A transactions valued at over US$200 million and deploying retail chains such as McDonald's and 7-Eleven. He also managed a private corporation operating a solar farm and rooftop installations with a capacity of up to 100MWp.",
-        "Recently, Mr. Tuan joined H&Q Advisory as an Advisory Partner, specializing in corporate restructuring, mergers and acquisitions, and fundraising consulting programs.",
-      ],
-    },
   ];
 
   const handleSelectUser = (index: number) => {
@@ -222,7 +212,7 @@ const OurTeams = () => {
           my="5rem"
           templateColumns={{
             base: "repeat(1, 1fr)",
-            md: "repeat(2, 1fr)",
+            md: "repeat(1, 1fr)",
           }}
           rowGap={20}
           columnGap={15}
