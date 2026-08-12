@@ -87,7 +87,7 @@ const Footer = () => {
                   <Text as="span">
                     Vietnam Office:{" "}
                     <Link
-                      href="https://goo.gl/maps/p8LpdRmr7Fs6Atzx9"
+                      href="https://maps.app.goo.gl/qxFBAVnYswnSQd8t8"
                       isExternal
                     >
                       <Text
@@ -96,8 +96,8 @@ const Footer = () => {
                         color="var(--blue-color)"
                         textDecoration={"underline"}
                       >
-                        2<Text as="sup">nd</Text> Floor, Vina Home Building,
-                        39-41 Le Thach, District 4, Ho Chi Minh City, Vietnam
+                        15 Truong Dinh, Xuan Hoa Ward, Ho Chi Minh City,
+                        Vietnam
                       </Text>
                     </Link>
                   </Text>

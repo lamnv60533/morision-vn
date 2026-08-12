@@ -48,15 +48,6 @@ const OurTeams = () => {
         "Mr. Hung has been the CFO and member of the Board of Directors of our clients. He is able to be involved in strategic structure in capital and fund raising to meet their financial and business goals. In addition, he has been working closely with the investors and financial sponsors so that he is able to understand their interests in the relevant industries and to help our client’s earn the valuable investment and funding.",
       ],
     },
-    {
-      name: "PHUONG ANH TRAN",
-      src: "/img/profile/MsAnh.png",
-      position: "Director",
-      description: [
-        "Ms. Phuong Anh worked for Tax, Transfer Pricing and Deal Diligence services for more than 5 years. By leveraging her experience in various industries, she has provided solutions for many international companies and helped them address major challenges.",
-        "The goal of H&Q’s transfer pricing advisory is to help companies manage risks by aligning practical transfer pricing solutions with their overall business operations and objectives, assist with strategic documentation to support their transfer pricing practices, and resolve disputes efficiently.",
-      ],
-    },
   ];
 
   const ourAdvisoryBoard = [
@@ -144,10 +135,11 @@ const OurTeams = () => {
         </Box>
         <Grid
           alignSelf={"center"}
+          justifyContent={"center"}
           my="5rem"
           templateColumns={{
             base: "repeat(1, 1fr)",
-            lg: "repeat(3, 1fr)",
+            lg: "repeat(2, minmax(0, 33rem))",
           }}
           rowGap={20}
           columnGap={15}

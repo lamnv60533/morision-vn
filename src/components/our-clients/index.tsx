@@ -38,6 +38,10 @@ const OurClients = () => {
       src: "https://www.hc-kohnan.com/eng/profile/",
     },
     {
+      image: "31.Kamereo.jpg",
+      src: "https://kamereo.vn/",
+    },
+    {
       image: "8.NamAnMarket.jpeg",
       src: "https://namanmarket.com/",
     },
@@ -52,10 +56,6 @@ const OurClients = () => {
     {
       image: "11.Gintell.jpg",
       src: "https://www.gintell.com",
-    },
-    {
-      image: "12.EQUO.png",
-      src: "https://shopequo.com/vi",
     },
     {
       image: "13.TheCoffeeHouse.jpeg",
@@ -92,6 +92,10 @@ const OurClients = () => {
       src: "https://mtpentertainment.com",
     },
     {
+      image: "32.Ogilvy.jpg",
+      src: "https://www.ogilvy.com/",
+    },
+    {
       image: "20.YanNews.jpeg",
       src: "https://www.yan.vn/",
     },
@@ -106,13 +110,6 @@ const OurClients = () => {
     {
       image: "23.DataFirst.jpg",
       src: "",
-      imgWrapProps: {
-        width: "100%",
-      },
-    },
-    {
-      image: "24.ADVA.png",
-      src: "https://advahealthsolutions.com",
       imgWrapProps: {
         width: "100%",
       },
@@ -143,6 +140,17 @@ const OurClients = () => {
     {
       image: "30.Giaohangnhanh.webp",
       src: "https://ghn.vn/",
+      imgWrapProps: {
+        width: "100%",
+      },
+    },
+    {
+      image: "12.EQUO.png",
+      src: "https://shopequo.com/vi",
+    },
+    {
+      image: "24.ADVA.png",
+      src: "https://advahealthsolutions.com",
       imgWrapProps: {
         width: "100%",
       },

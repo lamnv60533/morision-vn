@@ -17,14 +17,17 @@ const OurPartners = () => {
   const partners = [
     {
       title: "Morison Global",
-      img: "/img/partners/morisonglobal_logo.svg",
+      img: "/img/partners/morison-logo.jpg",
       link: "https://www.morisonglobal.com/",
       description: [
-        "Morison Global is a leading international association of high-quality, independently owned and managed professional services firms.",
-        "Morison Global’s objective is to provide its members and their clients with comprehensive access to high-quality professional services in key markets around the world. Its global reputation brings trust and confidence to the markets in which it serves.",
-        "Members provide core services of accounting, audit and tax and have capabilities in complementary services such as corporate finance, advisory, consulting and law",
-        "Morison Global’s firms are leaders in their professional communities. They aim to constantly improve their firms and strengthen their clients’ position. We are proud of our community’s culture: supportive, inclusive, professional and always friendly.",
-        "With members in over 75 countries, Morison Global is truly international. From well-established market leaders in key economic centres to dynamic, young, forward-thinking firms in newly developed markets – Morison Global is a rich, diverse and dynamic community able to meet complex global client requirements.",
+        "Morison Global is a top-10 global Association of experienced, vetted and compatible firms across the globe, offering specialist depth and service breadth in strategically significant locations. It links professional services firms with talented and strategic peers across the globe by fostering authentic connections that add value and create impact.",
+        "Morison Global’s members deliver services and advice across accounting, audit, and tax, while also offering practices specialising in management consulting, corporate finance, IT, and legal services. Membership of Morison Global allows independent firms to expand their reach, capacity, and bandwidth, as well as provide the support they need to achieve their ambitions.",
+        "Morison Global is proud to have built a successful culture founded on real relationships between its member firms. Morison Global:",
+        "• Is COLLABORATIVE, bringing people together who understand the context for professional services today, know the challenges and opportunities ahead, and who will share the journey as they build and grow.",
+        "• Puts QUALITY AT THE HEART of the Association, recognising that by bringing strategic leaders and partners together, it can better support clients and drive success.",
+        "• Values TRUST — between its firms and the trust of their clients. It strives to repay that trust by always looking to the horizon, investing in market intelligence and the scalable systems members need to plan, adapt and respond to changing conditions.",
+        "Together these values create new opportunities for its members and clients – and helps them make their impact.",
+        "Morison Global is an international Association of independently owned and operated professional firms. Professional services are provided by individual member firms. Morison Global does not provide professional services in its own right. No member firm has liability for the acts or omissions of any other member firm arising from its membership of Morison Global.",
       ],
     },
     {

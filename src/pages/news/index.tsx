@@ -9,7 +9,7 @@ const News = () => {
       description:
         "Morison Global has further strengthened its representation in Vietnam by welcoming H&Q Advisory, an accounting, corporate finance and consulting firm located in Ho Chi Minh City...",
       link: "https://www.morisonglobal.com/news/morison-global-welcomes-vietnam-firm-h-q-audit-advisory",
-      src: "/img/partners/morisonglobal_logo.svg",
+      src: "/img/partners/morison-logo.jpg",
       newsDate: "2023/03/23",
     },
     {
