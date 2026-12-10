@@ -48,7 +48,7 @@ const OurPartners = () => {
       description: [
         "FINE was incorporated as a limited liability professional services firm providing auditing, accounting, taxation and financial advisory services to economic organizations across all sectors.",
         "Leveraging deep professional expertise and an integrity-driven approach, FINE goes beyond service delivery to commit as a trusted strategic partner, supporting clients in achieving sustainable growth and long-term value creation.",
-        "FINE mission is to deliver trusted, high-quality financial solutions that enable clients to make informed decisions, drive sustainable growth, and create long-term value. FINE operations are guided by three core values: Integrity - Fortunate - Everlasting",
+        "FINE’s mission is to deliver trusted, high-quality financial solutions that enable clients to make informed decisions, drive sustainable growth, and create long-term value. FINE’s operations are guided by three core values: Integrity - Fortunate - Everlasting",
       ],
       height: { base: "7rem", md: "12rem" },
     },
