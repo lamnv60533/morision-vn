@@ -34,6 +34,10 @@ const OurClients = () => {
       src: "https://trungthuy.com/",
     },
     {
+      image: "34.Gemadept.png",
+      src: "https://www.gemadept.com.vn/en/",
+    },
+    {
       image: "7.KonanJapan.jpeg",
       src: "https://www.hc-kohnan.com/eng/profile/",
     },
@@ -94,6 +98,10 @@ const OurClients = () => {
     {
       image: "32.Ogilvy.jpg",
       src: "https://www.ogilvy.com/",
+    },
+    {
+      image: "33.VML.svg",
+      src: "https://www.vml.com/",
     },
     {
       image: "20.YanNews.jpeg",
